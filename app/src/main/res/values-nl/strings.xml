@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sport Balls</string>
+    <string name="l10n_000" formatted="false">Instellingen</string>
+    <string name="l10n_001" formatted="false">Spelmodi</string>
+    <string name="l10n_002" formatted="false">Voer een wedstrijd uit</string>
+    <string name="l10n_003" formatted="false">Neem 5 strafschoppen</string>
+    <string name="l10n_004" formatted="false">Niveaustatistieken</string>
+    <string name="l10n_005" formatted="false">Bekijk alles</string>
+    <string name="l10n_006" formatted="false">Kies niveau</string>
+    <string name="l10n_007" formatted="false">Wedstrijden</string>
+    <string name="l10n_008" formatted="false">wint</string>
+    <string name="l10n_009" formatted="false">Doelpunten gescoord</string>
+    <string name="l10n_010" formatted="false">Strafschoppen</string>
+    <string name="l10n_011" formatted="false">Terug</string>
+    <string name="l10n_012" formatted="false">Privacybeleid</string>
+    <string name="l10n_013" formatted="false">Privacy</string>
+    <string name="l10n_014" formatted="false">Niveaus</string>
+    <string name="l10n_015" formatted="false">Geselecteerd</string>
+    <string name="l10n_016" formatted="false">Selecteer niveau</string>
+    <string name="l10n_017" formatted="false">Simulatie van voetbalwedstrijden</string>
+    <string name="l10n_018" formatted="false">Winstpercentage</string>
+    <string name="l10n_019" formatted="false">Trekt</string>
+    <string name="l10n_020" formatted="false">Wedstrijd nederlagen</string>
+    <string name="l10n_021" formatted="false">Wedstrijden gespeeld</string>
+    <string name="l10n_022" formatted="false">Doelpunten gescoord</string>
+    <string name="l10n_023" formatted="false">Doelpunten tegen</string>
+    <string name="l10n_024" formatted="false">Wedstrijden zonder een doelpunt tegen te krijgen</string>
+    <string name="l10n_025" formatted="false">Schoten op doel</string>
+    <string name="l10n_026" formatted="false">Gemiddeld bezit</string>
+    <string name="l10n_027" formatted="false">Gescoord</string>
+    <string name="l10n_028" formatted="false">Gered door doelman</string>
+    <string name="l10n_029" formatted="false">Het doel gemist</string>
+    <string name="l10n_030" formatted="false">Rondes gespeeld</string>
+    <string name="l10n_031" formatted="false">Strafschoppen genomen</string>
+    <string name="l10n_032" formatted="false">Beste ronde</string>
+    <string name="l10n_033" formatted="false">Perfecte rondes</string>
+    <string name="l10n_034" formatted="false">Geschiedenis</string>
+    <string name="l10n_035" formatted="false">Allemaal</string>
+    <string name="l10n_036" formatted="false">Nog geen resultaten</string>
+    <string name="l10n_037" formatted="false">Voltooi een spel om hier je resultaten te zien.</string>
+    <string name="l10n_038" formatted="false">Speel nu</string>
+    <string name="l10n_039" formatted="false">Tegenstander</string>
+    <string name="l10n_040" formatted="false">Bezit</string>
+    <string name="l10n_041" formatted="false">Samenvouwen</string>
+    <string name="l10n_042" formatted="false">Details</string>
+    <string name="l10n_043" formatted="false">Wedstrijdsnelheid</string>
+    <string name="l10n_044" formatted="false">Haptische feedback</string>
+    <string name="l10n_045" formatted="false">Voel elk schot en doelpunt.</string>
+    <string name="l10n_046" formatted="false">Hoe te spelen</string>
+    <string name="l10n_047" formatted="false">Beheer de Strikers gedurende 90 minuten. Val aan om kansen te creëren ten koste van het laten van gaten, of verdedig om je voorsprong te beschermen. Verander op elk moment van tactiek.</string>
+    <string name="l10n_048" formatted="false">Tik in het doel of sleep om te richten en laat los om te schieten. Houd de keeper in de gaten en richt op de open kant. Je krijgt vijf schoten per ronde.</string>
+    <string name="l10n_049" formatted="false">Niveaugegevens</string>
+    <string name="l10n_050" formatted="false">Alle resultaten voor dit niveau worden definitief verwijderd.</string>
+    <string name="l10n_051" formatted="false">Opnieuw instellen</string>
+    <string name="l10n_052" formatted="false">Annuleer</string>
+    <string name="l10n_053" formatted="false">Richt op het voetbaldoel</string>
+    <string name="l10n_054" formatted="false">Schop de bal naar links</string>
+    <string name="l10n_055" formatted="false">Schop de bal naar het midden</string>
+    <string name="l10n_056" formatted="false">Schop de bal naar rechts</string>
+    <string name="l10n_057" formatted="false">Tik op het doel om de bal te schoppen</string>
+    <string name="l10n_058" formatted="false">Of sleep om te richten en laat los om te schieten.</string>
+    <string name="l10n_059" formatted="false">Perfecte ronde</string>
+    <string name="l10n_060" formatted="false">Rond compleet</string>
+    <string name="l10n_061" formatted="false">Conversie</string>
+    <string name="l10n_062" formatted="false">Niveau beste</string>
+    <string name="l10n_063" formatted="false">Schot kaart</string>
+    <string name="l10n_064" formatted="false">Verander de snelheid</string>
+    <string name="l10n_065" formatted="false">Schoten op doel</string>
+    <string name="l10n_066" formatted="false">Schoten op doel</string>
+    <string name="l10n_067" formatted="false">Doelman redt</string>
+    <string name="l10n_068" formatted="false">Teamtactiek</string>
+    <string name="l10n_069" formatted="false">Duw naar voren en riskeer een tegenaanval.</string>
+    <string name="l10n_070" formatted="false">Blijf compact en beperk de kansen aan beide kanten.</string>
+    <string name="l10n_071" formatted="false">Breng scoringskansen en defensieve dekking in evenwicht.</string>
+    <string name="l10n_072" formatted="false">Wedstrijd pauzeren</string>
+    <string name="l10n_073" formatted="false">Wedstrijd starten</string>
+    <string name="l10n_074" formatted="false">Wedstrijd hervatten</string>
+    <string name="l10n_075" formatted="false">Blijf spelen</string>
+    <string name="l10n_076" formatted="false">Vertrekken</string>
+    <string name="l10n_077" formatted="false">Speel opnieuw</string>
+    <string name="l10n_078" formatted="false">Terug naar huis</string>
+    <string name="l10n_079" formatted="false">Aanvallers</string>
+    <string name="l10n_080" formatted="false">WEDSTRIJD BEËINDIGD</string>
+    <string name="l10n_081" formatted="false">Kan de dienst niet bereiken</string>
+    <string name="l10n_082" formatted="false">Controleer uw verbinding en probeer het opnieuw. De service is mogelijk tijdelijk offline.</string>
+    <string name="l10n_083" formatted="false">Probeer het opnieuw</string>
+    <string name="l10n_084" formatted="false">Smaragdpark</string>
+    <string name="l10n_085" formatted="false">Rookie</string>
+    <string name="l10n_086" formatted="false">Rovers</string>
+    <string name="l10n_087" formatted="false">Azuurblauwe Baai</string>
+    <string name="l10n_088" formatted="false">Vaardig</string>
+    <string name="l10n_089" formatted="false">Haaien</string>
+    <string name="l10n_090" formatted="false">Zonsondergang Ridge</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Blaas</string>
+    <string name="l10n_093" formatted="false">Violette piek</string>
+    <string name="l10n_094" formatted="false">Elite</string>
+    <string name="l10n_095" formatted="false">Koningshuizen</string>
+    <string name="l10n_096" formatted="false">Verdedig</string>
+    <string name="l10n_097" formatted="false">Evenwichtig</string>
+    <string name="l10n_098" formatted="false">Aanval</string>
+    <string name="l10n_099" formatted="false">Kies een tactiek om aan de slag te gaan</string>
+    <string name="l10n_100" formatted="false">Halftijds</string>
+    <string name="l10n_101" formatted="false">Overwinning</string>
+    <string name="l10n_102" formatted="false">nederlaag</string>
+    <string name="l10n_103" formatted="false">Teken</string>
+    <string name="l10n_104" formatted="false">Doel gescoord!</string>
+    <string name="l10n_105" formatted="false">NIVEAU 987654321</string>
+    <string name="l10n_106" formatted="false">Wis wedstrijd- en strafresultaten voor 987654321. Je andere niveaus blijven ongewijzigd.</string>
+    <string name="l10n_107" formatted="false">Reset 987654321</string>
+    <string name="l10n_108" formatted="false">987654321 opnieuw instellen\?</string>
+    <string name="l10n_109" formatted="false">Deze wedstrijd verlaten\?</string>
+    <string name="l10n_110" formatted="false">Deze ronde verlaten\?</string>
+    <string name="l10n_111" formatted="false">Deze onvoltooide wedstrijd telt niet mee voor je statistieken.</string>
+    <string name="l10n_112" formatted="false">Deze onvoltooide ronde telt niet mee voor je statistieken.</string>
+    <string name="l10n_113" formatted="false">LIVE 987654321′</string>
+    <string name="l10n_114" formatted="false">PAUZE 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% scoorde</string>
+    <string name="l10n_116" formatted="false">987654321 duw naar voren</string>
+    <string name="l10n_117" formatted="false">987654321 wint een hoekschop</string>
+    <string name="l10n_118" formatted="false">987654321 breek de vleugel af</string>
+    <string name="l10n_119" formatted="false">987654321 druk hoog</string>
+    <string name="l10n_120" formatted="false">Doel voor 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 schot gered</string>
+    <string name="l10n_122" formatted="false">987654321 schiet breed</string>
+    <string name="l10n_123" formatted="false">Bestand downloaden...</string>
+    <string name="l10n_124" formatted="false">Downloaden gestart: 987654321</string>
+    <string name="l10n_125" formatted="false">Downloaden mislukt</string>
+    <string name="l10n_126" formatted="false">Bestandsbeheer niet gevonden</string>
+    <string name="l10n_127" formatted="false">Er is opslagtoestemming nodig om dit bestand op te slaan</string>
+    <string name="l10n_128" formatted="false">Thuis</string>
+    <string name="l10n_129" formatted="false">Statistieken</string>
+</resources>

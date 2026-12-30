@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">Configuració</string>
+    <string name="l10n_001" formatted="false">Modes de joc</string>
+    <string name="l10n_002" formatted="false">Fes un partit</string>
+    <string name="l10n_003" formatted="false">Feu 5 tirs de penal</string>
+    <string name="l10n_004" formatted="false">Estadístiques de nivell</string>
+    <string name="l10n_005" formatted="false">Veure-ho tot</string>
+    <string name="l10n_006" formatted="false">Trieu el nivell</string>
+    <string name="l10n_007" formatted="false">Partits</string>
+    <string name="l10n_008" formatted="false">Guanya</string>
+    <string name="l10n_009" formatted="false">Gols marcats</string>
+    <string name="l10n_010" formatted="false">Tirs de penal</string>
+    <string name="l10n_011" formatted="false">Enrere</string>
+    <string name="l10n_012" formatted="false">Política de privadesa</string>
+    <string name="l10n_013" formatted="false">Privadesa</string>
+    <string name="l10n_014" formatted="false">Nivells</string>
+    <string name="l10n_015" formatted="false">Seleccionat</string>
+    <string name="l10n_016" formatted="false">Seleccioneu el nivell</string>
+    <string name="l10n_017" formatted="false">Simulació de partits de futbol</string>
+    <string name="l10n_018" formatted="false">Percentatge de guanys</string>
+    <string name="l10n_019" formatted="false">Empates</string>
+    <string name="l10n_020" formatted="false">Derrotes del partit</string>
+    <string name="l10n_021" formatted="false">Partits jugats</string>
+    <string name="l10n_022" formatted="false">Gols marcats</string>
+    <string name="l10n_023" formatted="false">Gols encaixats</string>
+    <string name="l10n_024" formatted="false">Partits sense encaixar gol</string>
+    <string name="l10n_025" formatted="false">Tirs a porteria</string>
+    <string name="l10n_026" formatted="false">Possessió mitjana</string>
+    <string name="l10n_027" formatted="false">Puntuat</string>
+    <string name="l10n_028" formatted="false">Salvat pel porter</string>
+    <string name="l10n_029" formatted="false">Va fallar el gol</string>
+    <string name="l10n_030" formatted="false">Rondes jugades</string>
+    <string name="l10n_031" formatted="false">Penals executats</string>
+    <string name="l10n_032" formatted="false">Millor ronda</string>
+    <string name="l10n_033" formatted="false">Rondes perfectes</string>
+    <string name="l10n_034" formatted="false">Història</string>
+    <string name="l10n_035" formatted="false">Tots</string>
+    <string name="l10n_036" formatted="false">Encara no hi ha resultats</string>
+    <string name="l10n_037" formatted="false">Acaba un joc per veure els teus resultats aquí.</string>
+    <string name="l10n_038" formatted="false">Juga ara</string>
+    <string name="l10n_039" formatted="false">Oponent</string>
+    <string name="l10n_040" formatted="false">Possessió</string>
+    <string name="l10n_041" formatted="false">Col·lapse</string>
+    <string name="l10n_042" formatted="false">Detalls</string>
+    <string name="l10n_043" formatted="false">Velocitat del partit</string>
+    <string name="l10n_044" formatted="false">Feedback hàptic</string>
+    <string name="l10n_045" formatted="false">Sent cada tir i gol.</string>
+    <string name="l10n_046" formatted="false">Com jugar</string>
+    <string name="l10n_047" formatted="false">Gestiona els Strikers durant 90 minuts. Ataca per crear oportunitats a costa de deixar buits o defensa per protegir el teu lideratge. Canvia de tàctica en qualsevol moment.</string>
+    <string name="l10n_048" formatted="false">Toca dins de la porteria o arrossega per apuntar i deixa anar per disparar. Observa el porter i apunta al costat obert. Rebreu cinc trets per ronda.</string>
+    <string name="l10n_049" formatted="false">Dades de nivell</string>
+    <string name="l10n_050" formatted="false">Tots els resultats d\'aquest nivell se suprimiran permanentment.</string>
+    <string name="l10n_051" formatted="false">Restableix</string>
+    <string name="l10n_052" formatted="false">Cancel·la</string>
+    <string name="l10n_053" formatted="false">Apunta a la porteria de futbol</string>
+    <string name="l10n_054" formatted="false">Patear la pilota a l\'esquerra</string>
+    <string name="l10n_055" formatted="false">Patear la pilota al centre</string>
+    <string name="l10n_056" formatted="false">Patear la pilota cap a la dreta</string>
+    <string name="l10n_057" formatted="false">Toca la porteria per llançar la pilota</string>
+    <string name="l10n_058" formatted="false">O arrossegueu per apuntar i deixeu anar per disparar.</string>
+    <string name="l10n_059" formatted="false">Ronda perfecta</string>
+    <string name="l10n_060" formatted="false">Ronda completa</string>
+    <string name="l10n_061" formatted="false">Conversió</string>
+    <string name="l10n_062" formatted="false">Millor nivell</string>
+    <string name="l10n_063" formatted="false">Mapa de tir</string>
+    <string name="l10n_064" formatted="false">Canvia la velocitat</string>
+    <string name="l10n_065" formatted="false">Tirs a porteria</string>
+    <string name="l10n_066" formatted="false">Tirs a porteria</string>
+    <string name="l10n_067" formatted="false">Parada del porter</string>
+    <string name="l10n_068" formatted="false">Tàctiques d\'equip</string>
+    <string name="l10n_069" formatted="false">Avançar i arriscar-se a un contraatac.</string>
+    <string name="l10n_070" formatted="false">Mantingueu-vos compactes i limiteu les possibilitats d\'ambdós costats.</string>
+    <string name="l10n_071" formatted="false">Equilibra les oportunitats de gol i la cobertura defensiva.</string>
+    <string name="l10n_072" formatted="false">Posa en pausa la coincidència</string>
+    <string name="l10n_073" formatted="false">Comença el partit</string>
+    <string name="l10n_074" formatted="false">Reprèn el partit</string>
+    <string name="l10n_075" formatted="false">Segueix jugant</string>
+    <string name="l10n_076" formatted="false">marxar</string>
+    <string name="l10n_077" formatted="false">Torna a jugar</string>
+    <string name="l10n_078" formatted="false">Tornada a casa</string>
+    <string name="l10n_079" formatted="false">Vaguistes</string>
+    <string name="l10n_080" formatted="false">PARTIT ACABAT</string>
+    <string name="l10n_081" formatted="false">No es pot accedir al servei</string>
+    <string name="l10n_082" formatted="false">Comprova la teva connexió i torna-ho a provar. El servei pot estar temporalment fora de línia.</string>
+    <string name="l10n_083" formatted="false">Torna-ho a provar</string>
+    <string name="l10n_084" formatted="false">Parc Esmeralda</string>
+    <string name="l10n_085" formatted="false">Novetat</string>
+    <string name="l10n_086" formatted="false">Rovers</string>
+    <string name="l10n_087" formatted="false">Badia Azure</string>
+    <string name="l10n_088" formatted="false">Hàbil</string>
+    <string name="l10n_089" formatted="false">Taurons</string>
+    <string name="l10n_090" formatted="false">Sunset Ridge</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Blaze</string>
+    <string name="l10n_093" formatted="false">Cim Violeta</string>
+    <string name="l10n_094" formatted="false">Elit</string>
+    <string name="l10n_095" formatted="false">Reials</string>
+    <string name="l10n_096" formatted="false">Defensar</string>
+    <string name="l10n_097" formatted="false">Equilibrat</string>
+    <string name="l10n_098" formatted="false">Atacar</string>
+    <string name="l10n_099" formatted="false">Trieu una tàctica per començar</string>
+    <string name="l10n_100" formatted="false">Mitja temps</string>
+    <string name="l10n_101" formatted="false">Victòria</string>
+    <string name="l10n_102" formatted="false">Derrota</string>
+    <string name="l10n_103" formatted="false">Dibuixa</string>
+    <string name="l10n_104" formatted="false">Gol marcat!</string>
+    <string name="l10n_105" formatted="false">NIVELL 987654321</string>
+    <string name="l10n_106" formatted="false">Esborra els resultats del partit i de les penalitzacions per al 987654321. Els altres nivells es mantindran sense canvis.</string>
+    <string name="l10n_107" formatted="false">Restableix el 987654321</string>
+    <string name="l10n_108" formatted="false">Restablir 987654321\?</string>
+    <string name="l10n_109" formatted="false">Deixar aquest partit\?</string>
+    <string name="l10n_110" formatted="false">Deixar aquesta ronda\?</string>
+    <string name="l10n_111" formatted="false">Aquesta partida inacabada no comptarà per a les teves estadístiques.</string>
+    <string name="l10n_112" formatted="false">Aquesta ronda inacabada no comptarà per a les teves estadístiques.</string>
+    <string name="l10n_113" formatted="false">EN DIRECTE 987654321′</string>
+    <string name="l10n_114" formatted="false">PAUSA 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% anotats</string>
+    <string name="l10n_116" formatted="false">987654321 empènyer endavant</string>
+    <string name="l10n_117" formatted="false">987654321 guanyar un córner</string>
+    <string name="l10n_118" formatted="false">987654321 trencar l\'ala</string>
+    <string name="l10n_119" formatted="false">987654321 premeu alt</string>
+    <string name="l10n_120" formatted="false">Objectiu per al 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 tir desat</string>
+    <string name="l10n_122" formatted="false">987654321 dispara ample</string>
+    <string name="l10n_123" formatted="false">S\'està baixant el fitxer...</string>
+    <string name="l10n_124" formatted="false">Descàrrega començada: 987654321</string>
+    <string name="l10n_125" formatted="false">La baixada ha fallat</string>
+    <string name="l10n_126" formatted="false">No s\'ha trobat el gestor de fitxers</string>
+    <string name="l10n_127" formatted="false">Cal permís d\'emmagatzematge per desar aquest fitxer</string>
+    <string name="l10n_128" formatted="false">Casa</string>
+    <string name="l10n_129" formatted="false">Estadístiques</string>
+</resources>

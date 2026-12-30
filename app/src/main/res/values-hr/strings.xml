@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">postavke</string>
+    <string name="l10n_001" formatted="false">Načini igre</string>
+    <string name="l10n_002" formatted="false">Vodite utakmicu</string>
+    <string name="l10n_003" formatted="false">Izvedite 5 kaznenih udaraca</string>
+    <string name="l10n_004" formatted="false">Statistika razine</string>
+    <string name="l10n_005" formatted="false">Pogledaj sve</string>
+    <string name="l10n_006" formatted="false">Odaberite razinu</string>
+    <string name="l10n_007" formatted="false">Šibice</string>
+    <string name="l10n_008" formatted="false">Pobjede</string>
+    <string name="l10n_009" formatted="false">Postignuti golovi</string>
+    <string name="l10n_010" formatted="false">Jedanaesterci</string>
+    <string name="l10n_011" formatted="false">natrag</string>
+    <string name="l10n_012" formatted="false">Politika privatnosti</string>
+    <string name="l10n_013" formatted="false">Privatnost</string>
+    <string name="l10n_014" formatted="false">Razine</string>
+    <string name="l10n_015" formatted="false">Odabrano</string>
+    <string name="l10n_016" formatted="false">Odaberite razinu</string>
+    <string name="l10n_017" formatted="false">Simulacija nogometne utakmice</string>
+    <string name="l10n_018" formatted="false">Stopa pobjede</string>
+    <string name="l10n_019" formatted="false">Neriješeno</string>
+    <string name="l10n_020" formatted="false">Porazi utakmica</string>
+    <string name="l10n_021" formatted="false">Odigrane utakmice</string>
+    <string name="l10n_022" formatted="false">Postignuti golovi</string>
+    <string name="l10n_023" formatted="false">Primljeni golovi</string>
+    <string name="l10n_024" formatted="false">Utakmice bez primljenog gola</string>
+    <string name="l10n_025" formatted="false">Udarci na gol</string>
+    <string name="l10n_026" formatted="false">Prosječan posjed</string>
+    <string name="l10n_027" formatted="false">Zabio</string>
+    <string name="l10n_028" formatted="false">Spasio vratar</string>
+    <string name="l10n_029" formatted="false">Promašio gol</string>
+    <string name="l10n_030" formatted="false">Odigrane runde</string>
+    <string name="l10n_031" formatted="false">Izvođeni jedanaesterci</string>
+    <string name="l10n_032" formatted="false">Najbolja runda</string>
+    <string name="l10n_033" formatted="false">Savršene runde</string>
+    <string name="l10n_034" formatted="false">Povijest</string>
+    <string name="l10n_035" formatted="false">sve</string>
+    <string name="l10n_036" formatted="false">Još nema rezultata</string>
+    <string name="l10n_037" formatted="false">Završite igru da vidite svoje rezultate ovdje.</string>
+    <string name="l10n_038" formatted="false">Igrajte sada</string>
+    <string name="l10n_039" formatted="false">protivnik</string>
+    <string name="l10n_040" formatted="false">Posjedovanje</string>
+    <string name="l10n_041" formatted="false">Sažimanje</string>
+    <string name="l10n_042" formatted="false">pojedinosti</string>
+    <string name="l10n_043" formatted="false">Brzina utakmice</string>
+    <string name="l10n_044" formatted="false">Taktilna povratna informacija</string>
+    <string name="l10n_045" formatted="false">Osjetite svaki udarac i gol.</string>
+    <string name="l10n_046" formatted="false">Kako igrati</string>
+    <string name="l10n_047" formatted="false">Upravljajte Strikersima 90 minuta. Napadajte kako biste stvorili prilike po cijenu ostavljanja praznina ili se branite kako biste zaštitili svoje vodstvo. Promijenite taktiku u bilo kojem trenutku.</string>
+    <string name="l10n_048" formatted="false">Dodirnite unutar gola ili povucite za ciljanje i otpustite za pucanje. Gledajte vratara i ciljajte na otvorenu stranu. Dobivate pet udaraca po rundi.</string>
+    <string name="l10n_049" formatted="false">Podaci o razini</string>
+    <string name="l10n_050" formatted="false">Svi rezultati za ovu razinu bit će trajno izbrisani.</string>
+    <string name="l10n_051" formatted="false">Resetiraj</string>
+    <string name="l10n_052" formatted="false">Odustani</string>
+    <string name="l10n_053" formatted="false">Ciljajte na nogometni gol</string>
+    <string name="l10n_054" formatted="false">Šutnuti loptu ulijevo</string>
+    <string name="l10n_055" formatted="false">Šutnuti loptu u centar</string>
+    <string name="l10n_056" formatted="false">Šutnuti loptu udesno</string>
+    <string name="l10n_057" formatted="false">Dodirnite gol da udarite loptu</string>
+    <string name="l10n_058" formatted="false">Ili povucite za ciljanje i otpustite za pucanje.</string>
+    <string name="l10n_059" formatted="false">Savršena okrugla</string>
+    <string name="l10n_060" formatted="false">Krug kompletan</string>
+    <string name="l10n_061" formatted="false">Pretvorba</string>
+    <string name="l10n_062" formatted="false">Najbolja razina</string>
+    <string name="l10n_063" formatted="false">Karta snimanja</string>
+    <string name="l10n_064" formatted="false">Promjena brzine</string>
+    <string name="l10n_065" formatted="false">Udarci na gol</string>
+    <string name="l10n_066" formatted="false">Udarci na gol</string>
+    <string name="l10n_067" formatted="false">Vratar spašava</string>
+    <string name="l10n_068" formatted="false">Timska taktika</string>
+    <string name="l10n_069" formatted="false">Gurnite naprijed i riskirajte protunapad.</string>
+    <string name="l10n_070" formatted="false">Ostanite kompaktni i ograničite šanse s obje strane.</string>
+    <string name="l10n_071" formatted="false">Uravnotežite šanse za postizanje pogotka i obrambenu zaštitu.</string>
+    <string name="l10n_072" formatted="false">Pauziraj utakmicu</string>
+    <string name="l10n_073" formatted="false">Započni utakmicu</string>
+    <string name="l10n_074" formatted="false">Nastavi utakmicu</string>
+    <string name="l10n_075" formatted="false">Nastavi igrati</string>
+    <string name="l10n_076" formatted="false">Otiđi</string>
+    <string name="l10n_077" formatted="false">Igrajte ponovno</string>
+    <string name="l10n_078" formatted="false">Povratak kući</string>
+    <string name="l10n_079" formatted="false">Štrajkaši</string>
+    <string name="l10n_080" formatted="false">UTAKMICA ZAVRŠENA</string>
+    <string name="l10n_081" formatted="false">Nije moguće doći do usluge</string>
+    <string name="l10n_082" formatted="false">Provjerite vezu i pokušajte ponovno. Usluga može biti privremeno izvan mreže.</string>
+    <string name="l10n_083" formatted="false">Pokušajte ponovno</string>
+    <string name="l10n_084" formatted="false">Smaragdni park</string>
+    <string name="l10n_085" formatted="false">početnik</string>
+    <string name="l10n_086" formatted="false">Roversi</string>
+    <string name="l10n_087" formatted="false">Azurni zaljev</string>
+    <string name="l10n_088" formatted="false">Vješt</string>
+    <string name="l10n_089" formatted="false">Morski psi</string>
+    <string name="l10n_090" formatted="false">Sunset Ridge</string>
+    <string name="l10n_091" formatted="false">profesionalac</string>
+    <string name="l10n_092" formatted="false">Blaze</string>
+    <string name="l10n_093" formatted="false">Violet Peak</string>
+    <string name="l10n_094" formatted="false">Elita</string>
+    <string name="l10n_095" formatted="false">Kraljevske obitelji</string>
+    <string name="l10n_096" formatted="false">braniti</string>
+    <string name="l10n_097" formatted="false">Uravnotežena</string>
+    <string name="l10n_098" formatted="false">Napadaj</string>
+    <string name="l10n_099" formatted="false">Odaberite taktiku za početak</string>
+    <string name="l10n_100" formatted="false">Poluvrijeme</string>
+    <string name="l10n_101" formatted="false">Pobjeda</string>
+    <string name="l10n_102" formatted="false">poraz</string>
+    <string name="l10n_103" formatted="false">Crtajte</string>
+    <string name="l10n_104" formatted="false">Postignut gol!</string>
+    <string name="l10n_105" formatted="false">RAZINA 987654321</string>
+    <string name="l10n_106" formatted="false">Očisti rezultate utakmica i kazne za 987654321. Vaše ostale razine ostat će nepromijenjene.</string>
+    <string name="l10n_107" formatted="false">Resetiraj 987654321</string>
+    <string name="l10n_108" formatted="false">Resetirati 987654321\?</string>
+    <string name="l10n_109" formatted="false">Napustiti ovu utakmicu\?</string>
+    <string name="l10n_110" formatted="false">Napustiti ovu rundu\?</string>
+    <string name="l10n_111" formatted="false">Ovaj nedovršeni meč neće se računati u vašu statistiku.</string>
+    <string name="l10n_112" formatted="false">Ova nedovršena runda neće se računati u vašu statistiku.</string>
+    <string name="l10n_113" formatted="false">UŽIVO 987654321′</string>
+    <string name="l10n_114" formatted="false">PAUZIRANO 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% bodova</string>
+    <string name="l10n_116" formatted="false">987654321 gurnite naprijed</string>
+    <string name="l10n_117" formatted="false">987654321 osvojiti korner</string>
+    <string name="l10n_118" formatted="false">987654321 razbiti krilo</string>
+    <string name="l10n_119" formatted="false">987654321 pritisnite visoko</string>
+    <string name="l10n_120" formatted="false">Gol za 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 hitac spašen</string>
+    <string name="l10n_122" formatted="false">987654321 pucati široko</string>
+    <string name="l10n_123" formatted="false">Preuzimanje datoteke...</string>
+    <string name="l10n_124" formatted="false">Preuzimanje počelo: 987654321</string>
+    <string name="l10n_125" formatted="false">Preuzimanje nije uspjelo</string>
+    <string name="l10n_126" formatted="false">Upravitelj datoteka nije pronađen</string>
+    <string name="l10n_127" formatted="false">Za spremanje ove datoteke potrebna je dozvola za pohranu</string>
+    <string name="l10n_128" formatted="false">Dom</string>
+    <string name="l10n_129" formatted="false">Statistika</string>
+</resources>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">設定</string>
+    <string name="l10n_001" formatted="false">ゲームモード</string>
+    <string name="l10n_002" formatted="false">試合を実行する</string>
+    <string name="l10n_003" formatted="false">ペナルティキックを5回行う</string>
+    <string name="l10n_004" formatted="false">レベル統計</string>
+    <string name="l10n_005" formatted="false">すべて見る</string>
+    <string name="l10n_006" formatted="false">レベルを選択してください</string>
+    <string name="l10n_007" formatted="false">一致</string>
+    <string name="l10n_008" formatted="false">勝利</string>
+    <string name="l10n_009" formatted="false">得点数</string>
+    <string name="l10n_010" formatted="false">ペナルティキック</string>
+    <string name="l10n_011" formatted="false">戻る</string>
+    <string name="l10n_012" formatted="false">プライバシーポリシー</string>
+    <string name="l10n_013" formatted="false">プライバシー</string>
+    <string name="l10n_014" formatted="false">レベル</string>
+    <string name="l10n_015" formatted="false">選択済み</string>
+    <string name="l10n_016" formatted="false">レベルの選択</string>
+    <string name="l10n_017" formatted="false">サッカーの試合シミュレーション</string>
+    <string name="l10n_018" formatted="false">勝率</string>
+    <string name="l10n_019" formatted="false">ドロー</string>
+    <string name="l10n_020" formatted="false">試合の敗北</string>
+    <string name="l10n_021" formatted="false">行われた試合</string>
+    <string name="l10n_022" formatted="false">得点数</string>
+    <string name="l10n_023" formatted="false">失点数</string>
+    <string name="l10n_024" formatted="false">無失点試合</string>
+    <string name="l10n_025" formatted="false">ゴール上のシュート</string>
+    <string name="l10n_026" formatted="false">平均ポゼッション</string>
+    <string name="l10n_027" formatted="false">得点</string>
+    <string name="l10n_028" formatted="false">保存したユーザー： ゴールキーパー</string>
+    <string name="l10n_029" formatted="false">ゴールを外した</string>
+    <string name="l10n_030" formatted="false">プレーしたラウンド数</string>
+    <string name="l10n_031" formatted="false">ペナルティキックが行われた</string>
+    <string name="l10n_032" formatted="false">ベストラウンド</string>
+    <string name="l10n_033" formatted="false">完全な円形</string>
+    <string name="l10n_034" formatted="false">歴史</string>
+    <string name="l10n_035" formatted="false">すべて</string>
+    <string name="l10n_036" formatted="false">まだ結果はありません</string>
+    <string name="l10n_037" formatted="false">ゲームを終了すると、ここで結果が表示されます。</string>
+    <string name="l10n_038" formatted="false">今すぐプレイ</string>
+    <string name="l10n_039" formatted="false">相手</string>
+    <string name="l10n_040" formatted="false">占有</string>
+    <string name="l10n_041" formatted="false">崩壊する</string>
+    <string name="l10n_042" formatted="false">詳細</string>
+    <string name="l10n_043" formatted="false">マッチスピード</string>
+    <string name="l10n_044" formatted="false">触覚フィードバック</string>
+    <string name="l10n_045" formatted="false">それぞれのショットとゴールを感じてください。</string>
+    <string name="l10n_046" formatted="false">遊び方</string>
+    <string name="l10n_047" formatted="false">ストライカーズを90分間指揮する。ギャップを残してチャンスを作るために攻撃するか、リードを守るために防御するか。いつでも戦術を変更できます。</string>
+    <string name="l10n_048" formatted="false">ゴール内をタップするかドラッグして狙いを定め、放してシュートします。キーパーを見てオープンサイドを狙う。 1ラウンドあたり5発のショットが得られます。</string>
+    <string name="l10n_049" formatted="false">レベルデータ</string>
+    <string name="l10n_050" formatted="false">このレベルのすべての結果は完全に削除されます。</string>
+    <string name="l10n_051" formatted="false">リセット</string>
+    <string name="l10n_052" formatted="false">キャンセル</string>
+    <string name="l10n_053" formatted="false">サッカーゴールを目指して</string>
+    <string name="l10n_054" formatted="false">ボールを左に蹴る</string>
+    <string name="l10n_055" formatted="false">ボールを中央に蹴り出す</string>
+    <string name="l10n_056" formatted="false">ボールを右に蹴る</string>
+    <string name="l10n_057" formatted="false">ゴールをタップしてボールを蹴ります</string>
+    <string name="l10n_058" formatted="false">または、ドラッグして狙いを定め、放して射撃します。</string>
+    <string name="l10n_059" formatted="false">完全な円形</string>
+    <string name="l10n_060" formatted="false">ラウンド完了</string>
+    <string name="l10n_061" formatted="false">変換</string>
+    <string name="l10n_062" formatted="false">レベル最高</string>
+    <string name="l10n_063" formatted="false">ショットマップ</string>
+    <string name="l10n_064" formatted="false">速度を変更する</string>
+    <string name="l10n_065" formatted="false">ゴール上のシュート</string>
+    <string name="l10n_066" formatted="false">ゴール上のシュート</string>
+    <string name="l10n_067" formatted="false">ゴールキーパーがセーブ</string>
+    <string name="l10n_068" formatted="false">チーム戦術</string>
+    <string name="l10n_069" formatted="false">前進して反撃の危険を冒してください。</string>
+    <string name="l10n_070" formatted="false">コンパクトに保ち、双方のチャンスを制限します。</string>
+    <string name="l10n_071" formatted="false">得点チャンスと守備カバーのバランスをとります。</string>
+    <string name="l10n_072" formatted="false">試合を一時停止する</string>
+    <string name="l10n_073" formatted="false">試合開始</string>
+    <string name="l10n_074" formatted="false">試合を再開する</string>
+    <string name="l10n_075" formatted="false">遊び続けてください</string>
+    <string name="l10n_076" formatted="false">休暇を取る</string>
+    <string name="l10n_077" formatted="false">もう一度プレイしてください</string>
+    <string name="l10n_078" formatted="false">家に戻る</string>
+    <string name="l10n_079" formatted="false">ストライカーズ</string>
+    <string name="l10n_080" formatted="false">試合終了</string>
+    <string name="l10n_081" formatted="false">サービスにアクセスできません</string>
+    <string name="l10n_082" formatted="false">接続を確認して、もう一度試してください。サービスが一時的にオフラインになっている可能性があります。</string>
+    <string name="l10n_083" formatted="false">もう一度試してください</string>
+    <string name="l10n_084" formatted="false">エメラルド パーク</string>
+    <string name="l10n_085" formatted="false">ルーキー</string>
+    <string name="l10n_086" formatted="false">ローバーズ</string>
+    <string name="l10n_087" formatted="false">アズール ベイ</string>
+    <string name="l10n_088" formatted="false">熟練した</string>
+    <string name="l10n_089" formatted="false">サメ</string>
+    <string name="l10n_090" formatted="false">サンセットリッジ</string>
+    <string name="l10n_091" formatted="false">プロ</string>
+    <string name="l10n_092" formatted="false">ブレイズ</string>
+    <string name="l10n_093" formatted="false">バイオレット ピーク</string>
+    <string name="l10n_094" formatted="false">エリート</string>
+    <string name="l10n_095" formatted="false">ロイヤルズ</string>
+    <string name="l10n_096" formatted="false">守る</string>
+    <string name="l10n_097" formatted="false">バランスの取れた</string>
+    <string name="l10n_098" formatted="false">攻撃</string>
+    <string name="l10n_099" formatted="false">開始するには戦術を選択してください</string>
+    <string name="l10n_100" formatted="false">ハーフタイム</string>
+    <string name="l10n_101" formatted="false">勝利</string>
+    <string name="l10n_102" formatted="false">敗北</string>
+    <string name="l10n_103" formatted="false">描く</string>
+    <string name="l10n_104" formatted="false">ゴールが決まりました！</string>
+    <string name="l10n_105" formatted="false">レベル 987654321</string>
+    <string name="l10n_106" formatted="false">987654321 の試合とペナルティの結果をクリアします。他のレベルは変更されません。</string>
+    <string name="l10n_107" formatted="false">リセット 987654321</string>
+    <string name="l10n_108" formatted="false">987654321 をリセットしますか\?</string>
+    <string name="l10n_109" formatted="false">この試合を辞めますか\?</string>
+    <string name="l10n_110" formatted="false">このラウンドを終了しますか\?</string>
+    <string name="l10n_111" formatted="false">この未完了の試合は統計にカウントされません。</string>
+    <string name="l10n_112" formatted="false">この未完了のラウンドは統計にカウントされません。</string>
+    <string name="l10n_113" formatted="false">ライブ 987654321\'</string>
+    <string name="l10n_114" formatted="false">一時停止中 987654321\'</string>
+    <string name="l10n_115" formatted="false">987654321% スコア</string>
+    <string name="l10n_116" formatted="false">987654321 前に進んでください</string>
+    <string name="l10n_117" formatted="false">987654321 コーナーを獲得</string>
+    <string name="l10n_118" formatted="false">987654321 翼を壊して</string>
+    <string name="l10n_119" formatted="false">987654321 高く押してください</string>
+    <string name="l10n_120" formatted="false">目標は987654321！</string>
+    <string name="l10n_121" formatted="false">987654321 ショットが保存されました</string>
+    <string name="l10n_122" formatted="false">987654321 ワイドに撮影してください</string>
+    <string name="l10n_123" formatted="false">ファイルをダウンロード中...</string>
+    <string name="l10n_124" formatted="false">ダウンロード開始: 987654321</string>
+    <string name="l10n_125" formatted="false">ダウンロードに失敗しました</string>
+    <string name="l10n_126" formatted="false">ファイルマネージャーが見つかりません</string>
+    <string name="l10n_127" formatted="false">このファイルを保存するにはストレージ権限が必要です</string>
+    <string name="l10n_128" formatted="false">ホーム</string>
+    <string name="l10n_129" formatted="false">統計</string>
+</resources>

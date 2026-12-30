@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">Nastavení</string>
+    <string name="l10n_001" formatted="false">Herní režimy</string>
+    <string name="l10n_002" formatted="false">Spustit zápas</string>
+    <string name="l10n_003" formatted="false">Udělejte 5 pokutových kopů</string>
+    <string name="l10n_004" formatted="false">Statistiky úrovně</string>
+    <string name="l10n_005" formatted="false">Zobrazit vše</string>
+    <string name="l10n_006" formatted="false">Vyberte úroveň</string>
+    <string name="l10n_007" formatted="false">Zápasy</string>
+    <string name="l10n_008" formatted="false">Vyhrává</string>
+    <string name="l10n_009" formatted="false">Vstřelené branky</string>
+    <string name="l10n_010" formatted="false">Pokutové kopy</string>
+    <string name="l10n_011" formatted="false">Zpět</string>
+    <string name="l10n_012" formatted="false">Zásady ochrany osobních údajů</string>
+    <string name="l10n_013" formatted="false">soukromí</string>
+    <string name="l10n_014" formatted="false">úrovně</string>
+    <string name="l10n_015" formatted="false">Vybráno</string>
+    <string name="l10n_016" formatted="false">Vyberte úroveň</string>
+    <string name="l10n_017" formatted="false">Simulace fotbalového zápasu</string>
+    <string name="l10n_018" formatted="false">Míra výhry</string>
+    <string name="l10n_019" formatted="false">Kreslí</string>
+    <string name="l10n_020" formatted="false">Porážky v zápasech</string>
+    <string name="l10n_021" formatted="false">Odehrané zápasy</string>
+    <string name="l10n_022" formatted="false">Vstřelené branky</string>
+    <string name="l10n_023" formatted="false">Inkasované góly</string>
+    <string name="l10n_024" formatted="false">Zápasy bez inkasovaného gólu</string>
+    <string name="l10n_025" formatted="false">Střely na branku</string>
+    <string name="l10n_026" formatted="false">Průměrné držení</string>
+    <string name="l10n_027" formatted="false">Skóroval</string>
+    <string name="l10n_028" formatted="false">Zachránil brankář</string>
+    <string name="l10n_029" formatted="false">Minul cíl</string>
+    <string name="l10n_030" formatted="false">Odehraná kola</string>
+    <string name="l10n_031" formatted="false">Byly provedeny pokutové kopy</string>
+    <string name="l10n_032" formatted="false">Nejlepší kolo</string>
+    <string name="l10n_033" formatted="false">Perfektní kola</string>
+    <string name="l10n_034" formatted="false">Historie</string>
+    <string name="l10n_035" formatted="false">všechny</string>
+    <string name="l10n_036" formatted="false">Zatím žádné výsledky</string>
+    <string name="l10n_037" formatted="false">Dokončete hru, abyste zde viděli své výsledky.</string>
+    <string name="l10n_038" formatted="false">Hrajte nyní</string>
+    <string name="l10n_039" formatted="false">Soupeř</string>
+    <string name="l10n_040" formatted="false">Vlastnictví</string>
+    <string name="l10n_041" formatted="false">kolaps</string>
+    <string name="l10n_042" formatted="false">Podrobnosti</string>
+    <string name="l10n_043" formatted="false">Rychlost zápasu</string>
+    <string name="l10n_044" formatted="false">Haptická zpětná vazba</string>
+    <string name="l10n_045" formatted="false">Cítit každou střelu a gól.</string>
+    <string name="l10n_046" formatted="false">Jak hrát</string>
+    <string name="l10n_047" formatted="false">Spravujte Strikery po dobu 90 minut. Útokem si vytvářejte šance za cenu zanechání mezer nebo se obraňte, abyste si chránili náskok. Změňte taktiku kdykoli.</string>
+    <string name="l10n_048" formatted="false">Klepnutím do branky nebo tažením zamiřte a uvolněním vystřelte. Sledujte brankáře a zamiřte na otevřenou stranu. Dostanete pět ran za kolo.</string>
+    <string name="l10n_049" formatted="false">Údaje o úrovni</string>
+    <string name="l10n_050" formatted="false">Všechny výsledky pro tuto úroveň budou trvale smazány.</string>
+    <string name="l10n_051" formatted="false">Resetovat</string>
+    <string name="l10n_052" formatted="false">Zrušit</string>
+    <string name="l10n_053" formatted="false">Zamiřte na fotbalovou branku</string>
+    <string name="l10n_054" formatted="false">Kopněte míč doleva</string>
+    <string name="l10n_055" formatted="false">Kopněte míč do středu</string>
+    <string name="l10n_056" formatted="false">Kopněte míč doprava</string>
+    <string name="l10n_057" formatted="false">Klepnutím na branku kopněte míč</string>
+    <string name="l10n_058" formatted="false">Nebo tažením zamiřte a uvolněním vystřelte.</string>
+    <string name="l10n_059" formatted="false">Perfektní kolo</string>
+    <string name="l10n_060" formatted="false">Kolo dokončeno</string>
+    <string name="l10n_061" formatted="false">Konverze</string>
+    <string name="l10n_062" formatted="false">Úroveň nejlépe</string>
+    <string name="l10n_063" formatted="false">Zastřelená mapa</string>
+    <string name="l10n_064" formatted="false">Změňte rychlost</string>
+    <string name="l10n_065" formatted="false">Střely na branku</string>
+    <string name="l10n_066" formatted="false">Střely na branku</string>
+    <string name="l10n_067" formatted="false">Brankář zachraňuje</string>
+    <string name="l10n_068" formatted="false">Týmová taktika</string>
+    <string name="l10n_069" formatted="false">Tlačte se dopředu a riskujte protiútok.</string>
+    <string name="l10n_070" formatted="false">Zůstaňte kompaktní a omezte šance na obou stranách.</string>
+    <string name="l10n_071" formatted="false">Vyvážené šance na skórování a defenzivní kryt.</string>
+    <string name="l10n_072" formatted="false">Pozastavit zápas</string>
+    <string name="l10n_073" formatted="false">Zahájit zápas</string>
+    <string name="l10n_074" formatted="false">Obnovit zápas</string>
+    <string name="l10n_075" formatted="false">Hrajte dál</string>
+    <string name="l10n_076" formatted="false">Odejít</string>
+    <string name="l10n_077" formatted="false">Hrát znovu</string>
+    <string name="l10n_078" formatted="false">Zpátky domů</string>
+    <string name="l10n_079" formatted="false">Útočníci</string>
+    <string name="l10n_080" formatted="false">ZÁPAS DOKONČENÝ</string>
+    <string name="l10n_081" formatted="false">Nelze se spojit se službou</string>
+    <string name="l10n_082" formatted="false">Zkontrolujte připojení a zkuste to znovu. Služba může být dočasně offline.</string>
+    <string name="l10n_083" formatted="false">Zkuste to znovu</string>
+    <string name="l10n_084" formatted="false">Smaragdový park</string>
+    <string name="l10n_085" formatted="false">Nováček</string>
+    <string name="l10n_086" formatted="false">Rovery</string>
+    <string name="l10n_087" formatted="false">Azure Bay</string>
+    <string name="l10n_088" formatted="false">Kvalifikovaný</string>
+    <string name="l10n_089" formatted="false">Žraloci</string>
+    <string name="l10n_090" formatted="false">Hřeben západu slunce</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Blaze</string>
+    <string name="l10n_093" formatted="false">Violet Peak</string>
+    <string name="l10n_094" formatted="false">Elitní</string>
+    <string name="l10n_095" formatted="false">Royals</string>
+    <string name="l10n_096" formatted="false">Bránit se</string>
+    <string name="l10n_097" formatted="false">Vyvážený</string>
+    <string name="l10n_098" formatted="false">Útok</string>
+    <string name="l10n_099" formatted="false">Pro začátek zvolte taktiku</string>
+    <string name="l10n_100" formatted="false">Poločas</string>
+    <string name="l10n_101" formatted="false">Vítězství</string>
+    <string name="l10n_102" formatted="false">Porážka</string>
+    <string name="l10n_103" formatted="false">Kreslit</string>
+    <string name="l10n_104" formatted="false">Gól vstřelen!</string>
+    <string name="l10n_105" formatted="false">LEVEL 987654321</string>
+    <string name="l10n_106" formatted="false">Vymažte výsledky zápasů a penalizací pro 987654321. Vaše ostatní úrovně zůstanou nezměněny.</string>
+    <string name="l10n_107" formatted="false">Resetovat 987654321</string>
+    <string name="l10n_108" formatted="false">Resetovat 987654321\?</string>
+    <string name="l10n_109" formatted="false">Opustit tento zápas\?</string>
+    <string name="l10n_110" formatted="false">Opustit toto kolo\?</string>
+    <string name="l10n_111" formatted="false">Tento nedokončený zápas se nezapočítá do vašich statistik.</string>
+    <string name="l10n_112" formatted="false">Toto nedokončené kolo se nebude započítávat do vašich statistik.</string>
+    <string name="l10n_113" formatted="false">LIVE 987654321′</string>
+    <string name="l10n_114" formatted="false">POZASTAVENO 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321 % bodů</string>
+    <string name="l10n_116" formatted="false">987654321 zatlačte dopředu</string>
+    <string name="l10n_117" formatted="false">987654321 vyhrajte rohový kop</string>
+    <string name="l10n_118" formatted="false">987654321 rozebrat křídlo</string>
+    <string name="l10n_119" formatted="false">987654321 lis vysoko</string>
+    <string name="l10n_120" formatted="false">Gól pro 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 záběr uložen</string>
+    <string name="l10n_122" formatted="false">987654321 střílet na šířku</string>
+    <string name="l10n_123" formatted="false">Stahování souboru...</string>
+    <string name="l10n_124" formatted="false">Stahování zahájeno: 987654321</string>
+    <string name="l10n_125" formatted="false">Stahování se nezdařilo</string>
+    <string name="l10n_126" formatted="false">Správce souborů nenalezen</string>
+    <string name="l10n_127" formatted="false">K uložení tohoto souboru je potřeba oprávnění k úložišti</string>
+    <string name="l10n_128" formatted="false">Domů</string>
+    <string name="l10n_129" formatted="false">Statistiky</string>
+</resources>

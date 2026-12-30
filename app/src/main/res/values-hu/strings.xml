@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">Beállítások elemre</string>
+    <string name="l10n_001" formatted="false">Játékmódok</string>
+    <string name="l10n_002" formatted="false">Fuss egy meccset</string>
+    <string name="l10n_003" formatted="false">Végezzen 5 büntetőrúgást</string>
+    <string name="l10n_004" formatted="false">Szintstatisztikák</string>
+    <string name="l10n_005" formatted="false">Az összes megtekintése</string>
+    <string name="l10n_006" formatted="false">Válasszon szintet</string>
+    <string name="l10n_007" formatted="false">Gyufák</string>
+    <string name="l10n_008" formatted="false">Győzelem</string>
+    <string name="l10n_009" formatted="false">Kapott gólok</string>
+    <string name="l10n_010" formatted="false">Büntetőrúgások</string>
+    <string name="l10n_011" formatted="false">Vissza</string>
+    <string name="l10n_012" formatted="false">Adatvédelmi szabályzat</string>
+    <string name="l10n_013" formatted="false">Adatvédelem</string>
+    <string name="l10n_014" formatted="false">Szintek</string>
+    <string name="l10n_015" formatted="false">Kiválasztva</string>
+    <string name="l10n_016" formatted="false">Válassza ki a szintet</string>
+    <string name="l10n_017" formatted="false">Futballmérkőzés szimuláció</string>
+    <string name="l10n_018" formatted="false">Nyerési arány</string>
+    <string name="l10n_019" formatted="false">Döntetlen</string>
+    <string name="l10n_020" formatted="false">Mérkőzési vereségek</string>
+    <string name="l10n_021" formatted="false">Lejátszott mérkőzések</string>
+    <string name="l10n_022" formatted="false">Kapott gólok</string>
+    <string name="l10n_023" formatted="false">Kapott gólok</string>
+    <string name="l10n_024" formatted="false">Kapott gól nélküli mérkőzések</string>
+    <string name="l10n_025" formatted="false">Kapura lövések</string>
+    <string name="l10n_026" formatted="false">Átlagos birtoklás</string>
+    <string name="l10n_027" formatted="false">Pontozott</string>
+    <string name="l10n_028" formatted="false">A kapus megmentette</string>
+    <string name="l10n_029" formatted="false">Elmaradt a gól</string>
+    <string name="l10n_030" formatted="false">Lejátszott fordulók</string>
+    <string name="l10n_031" formatted="false">Elvégzett büntetőrúgások</string>
+    <string name="l10n_032" formatted="false">A legjobb kör</string>
+    <string name="l10n_033" formatted="false">Tökéletes körök</string>
+    <string name="l10n_034" formatted="false">Történelem</string>
+    <string name="l10n_035" formatted="false">Mind</string>
+    <string name="l10n_036" formatted="false">Még nincs eredmény</string>
+    <string name="l10n_037" formatted="false">Fejezzen be egy játékot, hogy itt lássa az eredményeket.</string>
+    <string name="l10n_038" formatted="false">Játssz most</string>
+    <string name="l10n_039" formatted="false">Ellenfél</string>
+    <string name="l10n_040" formatted="false">Birtoklás</string>
+    <string name="l10n_041" formatted="false">Összeomlás</string>
+    <string name="l10n_042" formatted="false">Részletek</string>
+    <string name="l10n_043" formatted="false">Match sebesség</string>
+    <string name="l10n_044" formatted="false">Haptikus visszajelzés</string>
+    <string name="l10n_045" formatted="false">Érezz minden egyes lövést és gólt.</string>
+    <string name="l10n_046" formatted="false">Hogyan kell játszani</string>
+    <string name="l10n_047" formatted="false">Irányítsd a Strikers-t 90 percig. Támadj, hogy esélyeket teremts azzal az árral, hogy réseket hagysz, vagy védekezz, hogy megvédd az előnyödet. Bármikor taktikát válthat.</string>
+    <string name="l10n_048" formatted="false">Érintse meg a cél belsejét, vagy húzza a célzáshoz, majd engedje el a lőéshez. Figyeld a kapust, és célozd meg a nyitott oldalt. Körönként öt lövést kapsz.</string>
+    <string name="l10n_049" formatted="false">Szintadatok</string>
+    <string name="l10n_050" formatted="false">Az ehhez a szinthez tartozó összes eredmény véglegesen törlődik.</string>
+    <string name="l10n_051" formatted="false">Reset</string>
+    <string name="l10n_052" formatted="false">Mégse</string>
+    <string name="l10n_053" formatted="false">Célozzon a futballkapura</string>
+    <string name="l10n_054" formatted="false">Rúgd a labdát balra</string>
+    <string name="l10n_055" formatted="false">Rúgd középre a labdát</string>
+    <string name="l10n_056" formatted="false">Rúgd a labdát jobbra</string>
+    <string name="l10n_057" formatted="false">Érintse meg a célt, hogy rúgja a labdát</string>
+    <string name="l10n_058" formatted="false">Vagy húzza a célzáshoz, és engedje el a lövéshez.</string>
+    <string name="l10n_059" formatted="false">Tökéletes kör</string>
+    <string name="l10n_060" formatted="false">A kör teljes</string>
+    <string name="l10n_061" formatted="false">Konverzió</string>
+    <string name="l10n_062" formatted="false">Szint a legjobb</string>
+    <string name="l10n_063" formatted="false">Lövés térkép</string>
+    <string name="l10n_064" formatted="false">Változtassa meg a sebességet</string>
+    <string name="l10n_065" formatted="false">Kapura lövések</string>
+    <string name="l10n_066" formatted="false">Kapura lövések</string>
+    <string name="l10n_067" formatted="false">A kapus hárít</string>
+    <string name="l10n_068" formatted="false">Csapattaktika</string>
+    <string name="l10n_069" formatted="false">Nyomj előre, és kockáztass egy ellentámadást.</string>
+    <string name="l10n_070" formatted="false">Maradjon kompakt, és korlátozza az esélyeket mindkét oldalon.</string>
+    <string name="l10n_071" formatted="false">Egyensúly gólszerzési lehetőségek és védőburkolat.</string>
+    <string name="l10n_072" formatted="false">Egyezés szüneteltetése</string>
+    <string name="l10n_073" formatted="false">Indítsa el a mérkőzést</string>
+    <string name="l10n_074" formatted="false">A mérkőzés folytatása</string>
+    <string name="l10n_075" formatted="false">Játssz tovább</string>
+    <string name="l10n_076" formatted="false">Hagyja</string>
+    <string name="l10n_077" formatted="false">Játssz újra</string>
+    <string name="l10n_078" formatted="false">Vissza haza</string>
+    <string name="l10n_079" formatted="false">Csatárok</string>
+    <string name="l10n_080" formatted="false">A MÉRKŐZÉS VÉGZETT</string>
+    <string name="l10n_081" formatted="false">Nem lehet elérni a szolgáltatást</string>
+    <string name="l10n_082" formatted="false">Ellenőrizze a kapcsolatot, és próbálja újra. Előfordulhat, hogy a szolgáltatás átmenetileg offline állapotban van.</string>
+    <string name="l10n_083" formatted="false">Próbáld újra</string>
+    <string name="l10n_084" formatted="false">Smaragd Park</string>
+    <string name="l10n_085" formatted="false">Újonc</string>
+    <string name="l10n_086" formatted="false">Rovers</string>
+    <string name="l10n_087" formatted="false">Azure Bay</string>
+    <string name="l10n_088" formatted="false">Képzett</string>
+    <string name="l10n_089" formatted="false">Cápák</string>
+    <string name="l10n_090" formatted="false">Sunset Ridge</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Blaze</string>
+    <string name="l10n_093" formatted="false">Violet Peak</string>
+    <string name="l10n_094" formatted="false">Elit</string>
+    <string name="l10n_095" formatted="false">Királyiak</string>
+    <string name="l10n_096" formatted="false">Megvédeni</string>
+    <string name="l10n_097" formatted="false">Kiegyensúlyozott</string>
+    <string name="l10n_098" formatted="false">Támadás</string>
+    <string name="l10n_099" formatted="false">A kezdéshez válasszon taktikát</string>
+    <string name="l10n_100" formatted="false">Félidőben</string>
+    <string name="l10n_101" formatted="false">Győzelem</string>
+    <string name="l10n_102" formatted="false">Vereség</string>
+    <string name="l10n_103" formatted="false">Rajzolj</string>
+    <string name="l10n_104" formatted="false">Gól született!</string>
+    <string name="l10n_105" formatted="false">SZINT 987654321</string>
+    <string name="l10n_106" formatted="false">Törölje a 987654321 mérkőzés és a büntetés eredményeit. A többi szint változatlan marad.</string>
+    <string name="l10n_107" formatted="false">Reset 987654321</string>
+    <string name="l10n_108" formatted="false">Reset 987654321\?</string>
+    <string name="l10n_109" formatted="false">Kihagyja ezt a meccset\?</string>
+    <string name="l10n_110" formatted="false">Hagyja ezt a kört\?</string>
+    <string name="l10n_111" formatted="false">Ez a befejezetlen meccs nem számít bele a statisztikákba.</string>
+    <string name="l10n_112" formatted="false">Ez a befejezetlen kör nem számít bele a statisztikákba.</string>
+    <string name="l10n_113" formatted="false">ÉLŐ 987654321′</string>
+    <string name="l10n_114" formatted="false">SZÜNETELT 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% szerzett</string>
+    <string name="l10n_116" formatted="false">987654321 tolja előre</string>
+    <string name="l10n_117" formatted="false">987654321 nyerj egy szögletet</string>
+    <string name="l10n_118" formatted="false">987654321 törje le a szárnyat</string>
+    <string name="l10n_119" formatted="false">987654321 magasan nyomja meg</string>
+    <string name="l10n_120" formatted="false">Cél: 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 lövés mentve</string>
+    <string name="l10n_122" formatted="false">987654321 lő szélesen</string>
+    <string name="l10n_123" formatted="false">Fájl letöltése...</string>
+    <string name="l10n_124" formatted="false">Letöltés megkezdődött: 987654321</string>
+    <string name="l10n_125" formatted="false">Letöltés sikertelen</string>
+    <string name="l10n_126" formatted="false">A fájlkezelő nem található</string>
+    <string name="l10n_127" formatted="false">A fájl mentéséhez tárolási engedély szükséges</string>
+    <string name="l10n_128" formatted="false">Otthon</string>
+    <string name="l10n_129" formatted="false">Statisztika</string>
+</resources>

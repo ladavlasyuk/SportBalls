@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">Ρυθμίσεις</string>
+    <string name="l10n_001" formatted="false">Λειτουργίες παιχνιδιού</string>
+    <string name="l10n_002" formatted="false">Εκτελέστε έναν αγώνα</string>
+    <string name="l10n_003" formatted="false">Εκτέλεση 5 πέναλτι</string>
+    <string name="l10n_004" formatted="false">Στατιστικά επιπέδου</string>
+    <string name="l10n_005" formatted="false">Προβολή όλων</string>
+    <string name="l10n_006" formatted="false">Επιλέξτε επίπεδο</string>
+    <string name="l10n_007" formatted="false">Αγώνες</string>
+    <string name="l10n_008" formatted="false">Κερδίζει</string>
+    <string name="l10n_009" formatted="false">Γκολ που σημειώθηκαν</string>
+    <string name="l10n_010" formatted="false">Πέναλτι</string>
+    <string name="l10n_011" formatted="false">Πίσω</string>
+    <string name="l10n_012" formatted="false">Πολιτική Απορρήτου</string>
+    <string name="l10n_013" formatted="false">Απόρρητο</string>
+    <string name="l10n_014" formatted="false">Επίπεδα</string>
+    <string name="l10n_015" formatted="false">Επιλεγμένο</string>
+    <string name="l10n_016" formatted="false">Επιλέξτε επίπεδο</string>
+    <string name="l10n_017" formatted="false">Προσομοίωση αγώνα ποδοσφαίρου</string>
+    <string name="l10n_018" formatted="false">Ποσοστό νίκης</string>
+    <string name="l10n_019" formatted="false">Ισοπαλίες</string>
+    <string name="l10n_020" formatted="false">Αγωνιστικές ήττες</string>
+    <string name="l10n_021" formatted="false">Αγώνες που έγιναν</string>
+    <string name="l10n_022" formatted="false">Γκολ που σημειώθηκαν</string>
+    <string name="l10n_023" formatted="false">Γκολ που δέχθηκαν</string>
+    <string name="l10n_024" formatted="false">Αγώνες χωρίς να δεχθούμε γκολ</string>
+    <string name="l10n_025" formatted="false">Σουτ στο τέρμα</string>
+    <string name="l10n_026" formatted="false">Μέση κατοχή</string>
+    <string name="l10n_027" formatted="false">Σκόραρε</string>
+    <string name="l10n_028" formatted="false">Σώθηκε από τερματοφύλακα</string>
+    <string name="l10n_029" formatted="false">Έχασε το γκολ</string>
+    <string name="l10n_030" formatted="false">Γύροι που παίχτηκαν</string>
+    <string name="l10n_031" formatted="false">Εκτελεσμένα λακτίσματα πέναλτι</string>
+    <string name="l10n_032" formatted="false">Ο καλύτερος γύρος</string>
+    <string name="l10n_033" formatted="false">Τέλειοι γύροι</string>
+    <string name="l10n_034" formatted="false">Ιστορία</string>
+    <string name="l10n_035" formatted="false">Όλα</string>
+    <string name="l10n_036" formatted="false">Δεν υπάρχουν ακόμη αποτελέσματα</string>
+    <string name="l10n_037" formatted="false">Ολοκληρώστε ένα παιχνίδι για να δείτε τα αποτελέσματά σας εδώ.</string>
+    <string name="l10n_038" formatted="false">Παίξτε τώρα</string>
+    <string name="l10n_039" formatted="false">Αντίπαλος</string>
+    <string name="l10n_040" formatted="false">Κατοχή</string>
+    <string name="l10n_041" formatted="false">Κατάρρευση</string>
+    <string name="l10n_042" formatted="false">Λεπτομέρειες</string>
+    <string name="l10n_043" formatted="false">Ταχύτητα αγώνα</string>
+    <string name="l10n_044" formatted="false">Απτική ανατροφοδότηση</string>
+    <string name="l10n_045" formatted="false">Νιώστε κάθε σουτ και γκολ.</string>
+    <string name="l10n_046" formatted="false">Πώς να παίξετε</string>
+    <string name="l10n_047" formatted="false">Διαχειριστείτε τους Strikers για 90 λεπτά. Επιτεθείτε για να δημιουργήσετε ευκαιρίες με τίμημα να αφήσετε κενά ή αμυνθείτε για να προστατέψετε το προβάδισμά σας. Αλλάξτε τακτική ανά πάσα στιγμή.</string>
+    <string name="l10n_048" formatted="false">Πατήστε μέσα στο στόχο ή σύρετε για να στοχεύσετε και αφήστε το για να πυροβολήσετε. Παρακολουθήστε τον τερματοφύλακα και βάλτε στόχο την ανοιχτή πλευρά. Λαμβάνετε πέντε βολές ανά γύρο.</string>
+    <string name="l10n_049" formatted="false">Δεδομένα επιπέδου</string>
+    <string name="l10n_050" formatted="false">Όλα τα αποτελέσματα για αυτό το επίπεδο θα διαγραφούν οριστικά.</string>
+    <string name="l10n_051" formatted="false">Επαναφορά</string>
+    <string name="l10n_052" formatted="false">Ακύρωση</string>
+    <string name="l10n_053" formatted="false">Στοχεύστε στον ποδοσφαιρικό στόχο</string>
+    <string name="l10n_054" formatted="false">Κλώτσησε την μπάλα προς τα αριστερά</string>
+    <string name="l10n_055" formatted="false">Κλώτσησε την μπάλα στο κέντρο</string>
+    <string name="l10n_056" formatted="false">Κλώτσησε τη μπάλα στα δεξιά</string>
+    <string name="l10n_057" formatted="false">Πατήστε το γκολ για να κλωτσήσετε την μπάλα</string>
+    <string name="l10n_058" formatted="false">Ή σύρετε για να στοχεύσετε και αφήστε το για να πυροβολήσετε.</string>
+    <string name="l10n_059" formatted="false">Τέλειος γύρος</string>
+    <string name="l10n_060" formatted="false">Στρογγυλή πλήρης</string>
+    <string name="l10n_061" formatted="false">Μετατροπή</string>
+    <string name="l10n_062" formatted="false">Επίπεδο καλύτερο</string>
+    <string name="l10n_063" formatted="false">Πυροβολημένος χάρτης</string>
+    <string name="l10n_064" formatted="false">Αλλαγή ταχύτητας</string>
+    <string name="l10n_065" formatted="false">Σουτ στο τέρμα</string>
+    <string name="l10n_066" formatted="false">Σουτ στο τέρμα</string>
+    <string name="l10n_067" formatted="false">Τερματοφύλακας αποκρούει</string>
+    <string name="l10n_068" formatted="false">Ομαδική τακτική</string>
+    <string name="l10n_069" formatted="false">Σπρώξτε μπροστά και ρισκάρετε μια αντεπίθεση.</string>
+    <string name="l10n_070" formatted="false">Μείνετε συμπαγείς και περιορίστε τις πιθανότητες και στις δύο πλευρές.</string>
+    <string name="l10n_071" formatted="false">Ισορροπία ευκαιριών γκολ και αμυντικό κάλυμμα.</string>
+    <string name="l10n_072" formatted="false">Παύση αγώνα</string>
+    <string name="l10n_073" formatted="false">Έναρξη αγώνα</string>
+    <string name="l10n_074" formatted="false">Συνέχιση αγώνα</string>
+    <string name="l10n_075" formatted="false">Συνέχισε να παίζεις</string>
+    <string name="l10n_076" formatted="false">Φύγε</string>
+    <string name="l10n_077" formatted="false">Παίξτε ξανά</string>
+    <string name="l10n_078" formatted="false">Επιστροφή στο σπίτι</string>
+    <string name="l10n_079" formatted="false">Απεργοί</string>
+    <string name="l10n_080" formatted="false">Ο ΑΓΩΝΑΣ ΤΕΛΕΙΩΣΕ</string>
+    <string name="l10n_081" formatted="false">Δεν είναι δυνατή η πρόσβαση στην υπηρεσία</string>
+    <string name="l10n_082" formatted="false">Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά. Η υπηρεσία ενδέχεται να είναι προσωρινά εκτός σύνδεσης.</string>
+    <string name="l10n_083" formatted="false">Προσπαθήστε ξανά</string>
+    <string name="l10n_084" formatted="false">Emerald Park</string>
+    <string name="l10n_085" formatted="false">Πρωτάρης</string>
+    <string name="l10n_086" formatted="false">Ρόβερς</string>
+    <string name="l10n_087" formatted="false">Azure Bay</string>
+    <string name="l10n_088" formatted="false">Επιδέξιος</string>
+    <string name="l10n_089" formatted="false">Καρχαρίες</string>
+    <string name="l10n_090" formatted="false">Sunset Ridge</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Μπλαζέ</string>
+    <string name="l10n_093" formatted="false">Violet Peak</string>
+    <string name="l10n_094" formatted="false">Ελίτ</string>
+    <string name="l10n_095" formatted="false">Βασιλικοί</string>
+    <string name="l10n_096" formatted="false">Υπερασπιστείτε</string>
+    <string name="l10n_097" formatted="false">Ισορροπημένο</string>
+    <string name="l10n_098" formatted="false">Επίθεση</string>
+    <string name="l10n_099" formatted="false">Επιλέξτε μια τακτική για να ξεκινήσετε</string>
+    <string name="l10n_100" formatted="false">Ημίχρονο</string>
+    <string name="l10n_101" formatted="false">Νίκη</string>
+    <string name="l10n_102" formatted="false">Ήττα</string>
+    <string name="l10n_103" formatted="false">Ισοπαλία</string>
+    <string name="l10n_104" formatted="false">Το γκολ μπήκε!</string>
+    <string name="l10n_105" formatted="false">ΕΠΙΠΕΔΟ 987654321</string>
+    <string name="l10n_106" formatted="false">Καθαρά αποτελέσματα αγώνα και ποινής για 987654321. Τα άλλα επίπεδα σας θα παραμείνουν αμετάβλητα.</string>
+    <string name="l10n_107" formatted="false">Επαναφορά 987654321</string>
+    <string name="l10n_108" formatted="false">Επαναφορά 987654321;</string>
+    <string name="l10n_109" formatted="false">Αποχώρηση από αυτόν τον αγώνα;</string>
+    <string name="l10n_110" formatted="false">Να αφήσετε αυτόν τον γύρο;</string>
+    <string name="l10n_111" formatted="false">Αυτός ο ημιτελής αγώνας δεν θα υπολογίζεται στα στατιστικά σας.</string>
+    <string name="l10n_112" formatted="false">Αυτός ο ημιτελής γύρος δεν θα υπολογίζεται στα στατιστικά σας.</string>
+    <string name="l10n_113" formatted="false">LIVE 987654321′</string>
+    <string name="l10n_114" formatted="false">ΠΑΥΣΗ 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% βαθμολογήθηκε</string>
+    <string name="l10n_116" formatted="false">987654321 σπρώξτε προς τα εμπρός</string>
+    <string name="l10n_117" formatted="false">987654321 κερδίστε ένα κόρνερ</string>
+    <string name="l10n_118" formatted="false">987654321 σπάστε το φτερό</string>
+    <string name="l10n_119" formatted="false">987654321 πιέστε ψηλά</string>
+    <string name="l10n_120" formatted="false">Στόχος για 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 σώθηκε η βολή</string>
+    <string name="l10n_122" formatted="false">987654321 σουτ άουτ</string>
+    <string name="l10n_123" formatted="false">Λήψη αρχείου...</string>
+    <string name="l10n_124" formatted="false">Η λήψη ξεκίνησε: 987654321</string>
+    <string name="l10n_125" formatted="false">Η λήψη απέτυχε</string>
+    <string name="l10n_126" formatted="false">Ο διαχειριστής αρχείων δεν βρέθηκε</string>
+    <string name="l10n_127" formatted="false">Απαιτείται άδεια αποθήκευσης για την αποθήκευση αυτού του αρχείου</string>
+    <string name="l10n_128" formatted="false">Σπίτι</string>
+    <string name="l10n_129" formatted="false">Στατιστικά στοιχεία</string>
+</resources>

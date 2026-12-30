@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">Cài đặt</string>
+    <string name="l10n_001" formatted="false">Chế độ trò chơi</string>
+    <string name="l10n_002" formatted="false">Chạy một trận đấu</string>
+    <string name="l10n_003" formatted="false">Thực hiện 5 quả đá phạt đền</string>
+    <string name="l10n_004" formatted="false">Thống kê cấp độ</string>
+    <string name="l10n_005" formatted="false">Xem tất cả</string>
+    <string name="l10n_006" formatted="false">Chọn cấp độ</string>
+    <string name="l10n_007" formatted="false">Trận đấu</string>
+    <string name="l10n_008" formatted="false">Thắng</string>
+    <string name="l10n_009" formatted="false">Bàn thắng được ghi</string>
+    <string name="l10n_010" formatted="false">Đá phạt đền</string>
+    <string name="l10n_011" formatted="false">Quay lại</string>
+    <string name="l10n_012" formatted="false">Chính sách bảo mật</string>
+    <string name="l10n_013" formatted="false">Quyền riêng tư</string>
+    <string name="l10n_014" formatted="false">Cấp độ</string>
+    <string name="l10n_015" formatted="false">Đã chọn</string>
+    <string name="l10n_016" formatted="false">Chọn cấp độ</string>
+    <string name="l10n_017" formatted="false">Mô phỏng trận đấu bóng đá</string>
+    <string name="l10n_018" formatted="false">Tỷ lệ thắng</string>
+    <string name="l10n_019" formatted="false">Hòa</string>
+    <string name="l10n_020" formatted="false">Trận thua</string>
+    <string name="l10n_021" formatted="false">Trận đấu đã chơi</string>
+    <string name="l10n_022" formatted="false">Bàn thắng được ghi</string>
+    <string name="l10n_023" formatted="false">Bàn thua</string>
+    <string name="l10n_024" formatted="false">Những trận đấu không thủng lưới bàn thắng</string>
+    <string name="l10n_025" formatted="false">Số cú sút trúng khung thành</string>
+    <string name="l10n_026" formatted="false">Kiểm soát bóng trung bình</string>
+    <string name="l10n_027" formatted="false">ghi bàn</string>
+    <string name="l10n_028" formatted="false">Được lưu bởi thủ môn</string>
+    <string name="l10n_029" formatted="false">Bỏ lỡ mục tiêu</string>
+    <string name="l10n_030" formatted="false">Số vòng đã chơi</string>
+    <string name="l10n_031" formatted="false">Đã thực hiện quả phạt đền</string>
+    <string name="l10n_032" formatted="false">Vòng hay nhất</string>
+    <string name="l10n_033" formatted="false">Vòng hoàn hảo</string>
+    <string name="l10n_034" formatted="false">Lịch sử</string>
+    <string name="l10n_035" formatted="false">Tất cả</string>
+    <string name="l10n_036" formatted="false">Chưa có kết quả</string>
+    <string name="l10n_037" formatted="false">Kết thúc trò chơi để xem kết quả của bạn tại đây.</string>
+    <string name="l10n_038" formatted="false">Chơi ngay</string>
+    <string name="l10n_039" formatted="false">đối thủ</string>
+    <string name="l10n_040" formatted="false">Sở hữu</string>
+    <string name="l10n_041" formatted="false">Thu gọn</string>
+    <string name="l10n_042" formatted="false">Chi tiết</string>
+    <string name="l10n_043" formatted="false">Tốc độ trận đấu</string>
+    <string name="l10n_044" formatted="false">Phản hồi xúc giác</string>
+    <string name="l10n_045" formatted="false">Cảm nhận từng cú sút và bàn thắng.</string>
+    <string name="l10n_046" formatted="false">Cách chơi</string>
+    <string name="l10n_047" formatted="false">Quản lý tiền đạo trong 90 phút. Tấn công để tạo cơ hội nhưng phải trả giá bằng việc để lại khoảng trống hoặc phòng thủ để bảo vệ lợi thế dẫn trước của mình. Thay đổi chiến thuật bất cứ lúc nào.</string>
+    <string name="l10n_048" formatted="false">Nhấn vào bên trong mục tiêu hoặc kéo để nhắm và thả ra để bắn. Quan sát thủ môn và nhắm vào phía sơ hở. Bạn nhận được năm bức ảnh mỗi vòng.</string>
+    <string name="l10n_049" formatted="false">Dữ liệu cấp độ</string>
+    <string name="l10n_050" formatted="false">Tất cả kết quả ở cấp độ này sẽ bị xóa vĩnh viễn.</string>
+    <string name="l10n_051" formatted="false">Đặt lại</string>
+    <string name="l10n_052" formatted="false">Hủy bỏ</string>
+    <string name="l10n_053" formatted="false">Nhắm vào mục tiêu bóng đá</string>
+    <string name="l10n_054" formatted="false">Đá bóng sang trái</string>
+    <string name="l10n_055" formatted="false">Đá bóng vào giữa</string>
+    <string name="l10n_056" formatted="false">Đá bóng sang phải</string>
+    <string name="l10n_057" formatted="false">Chạm vào mục tiêu để đá bóng</string>
+    <string name="l10n_058" formatted="false">Hoặc kéo để nhắm và thả để bắn.</string>
+    <string name="l10n_059" formatted="false">Vòng hoàn hảo</string>
+    <string name="l10n_060" formatted="false">Vòng hoàn thành</string>
+    <string name="l10n_061" formatted="false">chuyển đổi</string>
+    <string name="l10n_062" formatted="false">Cấp độ tốt nhất</string>
+    <string name="l10n_063" formatted="false">Bản đồ bắn</string>
+    <string name="l10n_064" formatted="false">Thay đổi tốc độ</string>
+    <string name="l10n_065" formatted="false">Số cú sút vào khung thành</string>
+    <string name="l10n_066" formatted="false">Số cú sút trúng khung thành</string>
+    <string name="l10n_067" formatted="false">Thủ môn cứu thua</string>
+    <string name="l10n_068" formatted="false">Chiến thuật đội</string>
+    <string name="l10n_069" formatted="false">Đẩy về phía trước và có nguy cơ phản công.</string>
+    <string name="l10n_070" formatted="false">Giữ chặt và hạn chế cơ hội cho cả hai bên.</string>
+    <string name="l10n_071" formatted="false">Cân bằng cơ hội ghi bàn và phòng ngự.</string>
+    <string name="l10n_072" formatted="false">Tạm dừng trận đấu</string>
+    <string name="l10n_073" formatted="false">Bắt đầu trận đấu</string>
+    <string name="l10n_074" formatted="false">Tiếp tục trận đấu</string>
+    <string name="l10n_075" formatted="false">Tiếp tục chơi</string>
+    <string name="l10n_076" formatted="false">Rời khỏi</string>
+    <string name="l10n_077" formatted="false">Chơi lại</string>
+    <string name="l10n_078" formatted="false">Trở về nhà</string>
+    <string name="l10n_079" formatted="false">tiền đạo</string>
+    <string name="l10n_080" formatted="false">TRẬN ĐẤU KẾT THÚC</string>
+    <string name="l10n_081" formatted="false">Không thể tiếp cận dịch vụ</string>
+    <string name="l10n_082" formatted="false">Hãy kiểm tra kết nối của bạn và thử lại. Dịch vụ có thể tạm thời ngoại tuyến.</string>
+    <string name="l10n_083" formatted="false">Thử lại</string>
+    <string name="l10n_084" formatted="false">Công viên ngọc lục bảo</string>
+    <string name="l10n_085" formatted="false">tân binh</string>
+    <string name="l10n_086" formatted="false">xe thám hiểm</string>
+    <string name="l10n_087" formatted="false">Vịnh Azure</string>
+    <string name="l10n_088" formatted="false">Có tay nghề</string>
+    <string name="l10n_089" formatted="false">cá mập</string>
+    <string name="l10n_090" formatted="false">Hoàng hôn Ridge</string>
+    <string name="l10n_091" formatted="false">chuyên nghiệp</string>
+    <string name="l10n_092" formatted="false">ngọn lửa</string>
+    <string name="l10n_093" formatted="false">Đỉnh Tím</string>
+    <string name="l10n_094" formatted="false">Ưu tú</string>
+    <string name="l10n_095" formatted="false">Hoàng gia</string>
+    <string name="l10n_096" formatted="false">Bảo vệ</string>
+    <string name="l10n_097" formatted="false">Cân bằng</string>
+    <string name="l10n_098" formatted="false">tấn công</string>
+    <string name="l10n_099" formatted="false">Chọn chiến thuật để bắt đầu</string>
+    <string name="l10n_100" formatted="false">Nửa thời gian</string>
+    <string name="l10n_101" formatted="false">Chiến thắng</string>
+    <string name="l10n_102" formatted="false">Đánh bại</string>
+    <string name="l10n_103" formatted="false">Vẽ</string>
+    <string name="l10n_104" formatted="false">Bàn thắng được ghi!</string>
+    <string name="l10n_105" formatted="false">CẤP 987654321</string>
+    <string name="l10n_106" formatted="false">Kết quả trận đấu và phạt đền rõ ràng của 987654321. Các cấp độ khác của bạn sẽ không thay đổi.</string>
+    <string name="l10n_107" formatted="false">Đặt lại 987654321</string>
+    <string name="l10n_108" formatted="false">Đặt lại 987654321\?</string>
+    <string name="l10n_109" formatted="false">Rời khỏi trận đấu này\?</string>
+    <string name="l10n_110" formatted="false">Rời khỏi vòng này\?</string>
+    <string name="l10n_111" formatted="false">Trận đấu còn dang dở này sẽ không được tính vào số liệu thống kê của bạn.</string>
+    <string name="l10n_112" formatted="false">Vòng chưa kết thúc này sẽ không được tính vào số liệu thống kê của bạn.</string>
+    <string name="l10n_113" formatted="false">TRỰC TIẾP 987654321′</string>
+    <string name="l10n_114" formatted="false">TẠM DỪNG 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% ghi điểm</string>
+    <string name="l10n_116" formatted="false">987654321 đẩy về phía trước</string>
+    <string name="l10n_117" formatted="false">987654321 được hưởng quả phạt góc</string>
+    <string name="l10n_118" formatted="false">987654321 gãy cánh</string>
+    <string name="l10n_119" formatted="false">987654321 nhấn cao</string>
+    <string name="l10n_120" formatted="false">Mục tiêu là 987654321!</string>
+    <string name="l10n_121" formatted="false">Đã lưu 987654321 lượt bắn</string>
+    <string name="l10n_122" formatted="false">987654321 bắn rộng</string>
+    <string name="l10n_123" formatted="false">Đang tải tập tin xuống...</string>
+    <string name="l10n_124" formatted="false">Bắt đầu tải xuống: 987654321</string>
+    <string name="l10n_125" formatted="false">Tải xuống không thành công</string>
+    <string name="l10n_126" formatted="false">Không tìm thấy trình quản lý tập tin</string>
+    <string name="l10n_127" formatted="false">Cần có quyền lưu trữ để lưu tệp này</string>
+    <string name="l10n_128" formatted="false">Trang chủ</string>
+    <string name="l10n_129" formatted="false">Thống kê</string>
+</resources>

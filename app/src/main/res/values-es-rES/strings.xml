@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">Configuración</string>
+    <string name="l10n_001" formatted="false">Modos de juego</string>
+    <string name="l10n_002" formatted="false">ejecutar un partido</string>
+    <string name="l10n_003" formatted="false">Lanzar 5 tiros penales.</string>
+    <string name="l10n_004" formatted="false">Estadísticas de nivel</string>
+    <string name="l10n_005" formatted="false">Ver todo</string>
+    <string name="l10n_006" formatted="false">Elige nivel</string>
+    <string name="l10n_007" formatted="false">Partidos</string>
+    <string name="l10n_008" formatted="false">gana</string>
+    <string name="l10n_009" formatted="false">Goles marcados</string>
+    <string name="l10n_010" formatted="false">Tiros de penalti</string>
+    <string name="l10n_011" formatted="false">Atrás</string>
+    <string name="l10n_012" formatted="false">Política de privacidad</string>
+    <string name="l10n_013" formatted="false">Privacidad</string>
+    <string name="l10n_014" formatted="false">Niveles</string>
+    <string name="l10n_015" formatted="false">Seleccionado</string>
+    <string name="l10n_016" formatted="false">Seleccionar nivel</string>
+    <string name="l10n_017" formatted="false">Simulación de partido de fútbol</string>
+    <string name="l10n_018" formatted="false">Tasa de ganancia</string>
+    <string name="l10n_019" formatted="false">Sorteos</string>
+    <string name="l10n_020" formatted="false">Derrotas del partido</string>
+    <string name="l10n_021" formatted="false">Partidos jugados</string>
+    <string name="l10n_022" formatted="false">Goles marcados</string>
+    <string name="l10n_023" formatted="false">Goles encajados</string>
+    <string name="l10n_024" formatted="false">Partidos sin encajar un gol</string>
+    <string name="l10n_025" formatted="false">Tiros a portería</string>
+    <string name="l10n_026" formatted="false">Posesión media</string>
+    <string name="l10n_027" formatted="false">Anotado</string>
+    <string name="l10n_028" formatted="false">Guardado por el portero</string>
+    <string name="l10n_029" formatted="false">falló el gol</string>
+    <string name="l10n_030" formatted="false">Rondas jugadas</string>
+    <string name="l10n_031" formatted="false">Tiros penales lanzados</string>
+    <string name="l10n_032" formatted="false">Mejor ronda</string>
+    <string name="l10n_033" formatted="false">rondas perfectas</string>
+    <string name="l10n_034" formatted="false">Historia</string>
+    <string name="l10n_035" formatted="false">Todos</string>
+    <string name="l10n_036" formatted="false">Aún no hay resultados</string>
+    <string name="l10n_037" formatted="false">Termina un juego para ver tus resultados aquí.</string>
+    <string name="l10n_038" formatted="false">Juega ahora</string>
+    <string name="l10n_039" formatted="false">oponente</string>
+    <string name="l10n_040" formatted="false">posesión</string>
+    <string name="l10n_041" formatted="false">Colapso</string>
+    <string name="l10n_042" formatted="false">Detalles</string>
+    <string name="l10n_043" formatted="false">Velocidad del partido</string>
+    <string name="l10n_044" formatted="false">Retroalimentación háptica</string>
+    <string name="l10n_045" formatted="false">Siente cada disparo y gol.</string>
+    <string name="l10n_046" formatted="false">como jugar</string>
+    <string name="l10n_047" formatted="false">Dirige a los Strikers durante 90 minutos. Ataca para crear oportunidades a costa de dejar huecos, o defiende para proteger tu ventaja. Cambie de táctica en cualquier momento.</string>
+    <string name="l10n_048" formatted="false">Toca dentro de la portería o arrastra para apuntar y suelta para disparar. Observa al portero y apunta al lado abierto. Obtienes cinco tiros por ronda.</string>
+    <string name="l10n_049" formatted="false">Datos de nivel</string>
+    <string name="l10n_050" formatted="false">Todos los resultados de este nivel se eliminarán permanentemente.</string>
+    <string name="l10n_051" formatted="false">Reiniciar</string>
+    <string name="l10n_052" formatted="false">Cancelar</string>
+    <string name="l10n_053" formatted="false">Apunta a la portería de fútbol.</string>
+    <string name="l10n_054" formatted="false">Patear la pelota hacia la izquierda</string>
+    <string name="l10n_055" formatted="false">Patear la pelota al centro.</string>
+    <string name="l10n_056" formatted="false">Patear la pelota hacia la derecha</string>
+    <string name="l10n_057" formatted="false">Toca la portería para patear la pelota.</string>
+    <string name="l10n_058" formatted="false">O arrastra para apuntar y suelta para disparar.</string>
+    <string name="l10n_059" formatted="false">Ronda perfecta</string>
+    <string name="l10n_060" formatted="false">Ronda completa</string>
+    <string name="l10n_061" formatted="false">Conversión</string>
+    <string name="l10n_062" formatted="false">nivel mejor</string>
+    <string name="l10n_063" formatted="false">Mapa de tiro</string>
+    <string name="l10n_064" formatted="false">Cambiar velocidad</string>
+    <string name="l10n_065" formatted="false">Tiros a portería</string>
+    <string name="l10n_066" formatted="false">Tiros a portería</string>
+    <string name="l10n_067" formatted="false">El portero salva</string>
+    <string name="l10n_068" formatted="false">Tácticas de equipo</string>
+    <string name="l10n_069" formatted="false">Avanza y arriesga un contraataque.</string>
+    <string name="l10n_070" formatted="false">Manténgase compacto y limite las posibilidades de ambos lados.</string>
+    <string name="l10n_071" formatted="false">Equilibra las oportunidades de gol y la cobertura defensiva.</string>
+    <string name="l10n_072" formatted="false">Pausar partido</string>
+    <string name="l10n_073" formatted="false">Empezar partido</string>
+    <string name="l10n_074" formatted="false">Reanudar partido</string>
+    <string name="l10n_075" formatted="false">sigue jugando</string>
+    <string name="l10n_076" formatted="false">salir</string>
+    <string name="l10n_077" formatted="false">jugar de nuevo</string>
+    <string name="l10n_078" formatted="false">De vuelta a casa</string>
+    <string name="l10n_079" formatted="false">huelguistas</string>
+    <string name="l10n_080" formatted="false">PARTIDO TERMINADO</string>
+    <string name="l10n_081" formatted="false">No se puede llegar al servicio</string>
+    <string name="l10n_082" formatted="false">Comprueba tu conexión y vuelve a intentarlo. Es posible que el servicio esté temporalmente fuera de línea.</string>
+    <string name="l10n_083" formatted="false">Inténtalo de nuevo</string>
+    <string name="l10n_084" formatted="false">parque esmeralda</string>
+    <string name="l10n_085" formatted="false">novato</string>
+    <string name="l10n_086" formatted="false">Rovers</string>
+    <string name="l10n_087" formatted="false">Bahía Azul</string>
+    <string name="l10n_088" formatted="false">Calificado</string>
+    <string name="l10n_089" formatted="false">tiburones</string>
+    <string name="l10n_090" formatted="false">Cresta del atardecer</string>
+    <string name="l10n_091" formatted="false">profesional</string>
+    <string name="l10n_092" formatted="false">resplandor</string>
+    <string name="l10n_093" formatted="false">Pico Violeta</string>
+    <string name="l10n_094" formatted="false">Élite</string>
+    <string name="l10n_095" formatted="false">Reales</string>
+    <string name="l10n_096" formatted="false">defender</string>
+    <string name="l10n_097" formatted="false">equilibrado</string>
+    <string name="l10n_098" formatted="false">ataque</string>
+    <string name="l10n_099" formatted="false">Elige una táctica para empezar</string>
+    <string name="l10n_100" formatted="false">Medio tiempo</string>
+    <string name="l10n_101" formatted="false">victoria</string>
+    <string name="l10n_102" formatted="false">Derrota</string>
+    <string name="l10n_103" formatted="false">Dibujar</string>
+    <string name="l10n_104" formatted="false">¡Gol marcado!</string>
+    <string name="l10n_105" formatted="false">NIVEL 987654321</string>
+    <string name="l10n_106" formatted="false">Borrar resultados de partidos y penalizaciones para 987654321. Tus otros niveles permanecerán sin cambios.</string>
+    <string name="l10n_107" formatted="false">Restablecer 987654321</string>
+    <string name="l10n_108" formatted="false">¿Reiniciar 987654321\?</string>
+    <string name="l10n_109" formatted="false">¿Dejar este partido\?</string>
+    <string name="l10n_110" formatted="false">¿Dejar esta ronda\?</string>
+    <string name="l10n_111" formatted="false">Esta partida inacabada no contará para tus estadísticas.</string>
+    <string name="l10n_112" formatted="false">Esta ronda inacabada no contará para tus estadísticas.</string>
+    <string name="l10n_113" formatted="false">EN VIVO 987654321′</string>
+    <string name="l10n_114" formatted="false">EN PAUSA 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% puntuado</string>
+    <string name="l10n_116" formatted="false">987654321 empuja hacia adelante</string>
+    <string name="l10n_117" formatted="false">987654321 gana un córner</string>
+    <string name="l10n_118" formatted="false">987654321 romper el ala</string>
+    <string name="l10n_119" formatted="false">987654321 pulsa alto</string>
+    <string name="l10n_120" formatted="false">Gol para 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 tiro salvado</string>
+    <string name="l10n_122" formatted="false">987654321 disparar de par en par</string>
+    <string name="l10n_123" formatted="false">Descargando archivo...</string>
+    <string name="l10n_124" formatted="false">Descarga iniciada: 987654321</string>
+    <string name="l10n_125" formatted="false">Descarga fallida</string>
+    <string name="l10n_126" formatted="false">Administrador de archivos no encontrado</string>
+    <string name="l10n_127" formatted="false">Se necesita permiso de almacenamiento para guardar este archivo.</string>
+    <string name="l10n_128" formatted="false">Inicio</string>
+    <string name="l10n_129" formatted="false">Estadísticas</string>
+</resources>

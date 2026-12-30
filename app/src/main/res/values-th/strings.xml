@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">การตั้งค่า</string>
+    <string name="l10n_001" formatted="false">โหมดเกม</string>
+    <string name="l10n_002" formatted="false">เรียกใช้การแข่งขัน</string>
+    <string name="l10n_003" formatted="false">เตะจุดโทษ 5 ครั้ง</string>
+    <string name="l10n_004" formatted="false">สถิติระดับ</string>
+    <string name="l10n_005" formatted="false">ดูทั้งหมด</string>
+    <string name="l10n_006" formatted="false">เลือกระดับ</string>
+    <string name="l10n_007" formatted="false">ไม้ขีด</string>
+    <string name="l10n_008" formatted="false">ชนะ</string>
+    <string name="l10n_009" formatted="false">ทำประตูได้</string>
+    <string name="l10n_010" formatted="false">การเตะจุดโทษ</string>
+    <string name="l10n_011" formatted="false">กลับ</string>
+    <string name="l10n_012" formatted="false">นโยบายความเป็นส่วนตัว</string>
+    <string name="l10n_013" formatted="false">ความเป็นส่วนตัว</string>
+    <string name="l10n_014" formatted="false">ระดับ</string>
+    <string name="l10n_015" formatted="false">เลือกแล้ว</string>
+    <string name="l10n_016" formatted="false">เลือกระดับ</string>
+    <string name="l10n_017" formatted="false">การจำลองการแข่งขันฟุตบอล</string>
+    <string name="l10n_018" formatted="false">อัตราการชนะ</string>
+    <string name="l10n_019" formatted="false">วาด</string>
+    <string name="l10n_020" formatted="false">แพ้การแข่งขัน</string>
+    <string name="l10n_021" formatted="false">แมตช์ที่เล่น</string>
+    <string name="l10n_022" formatted="false">ทำประตูได้</string>
+    <string name="l10n_023" formatted="false">เสียประตูแล้ว</string>
+    <string name="l10n_024" formatted="false">การแข่งขันที่ไม่เสียประตู</string>
+    <string name="l10n_025" formatted="false">ยิงเข้าประตู</string>
+    <string name="l10n_026" formatted="false">การครอบครองโดยเฉลี่ย</string>
+    <string name="l10n_027" formatted="false">ได้ประตู</string>
+    <string name="l10n_028" formatted="false">ผู้รักษาประตูเซฟไว้ได้</string>
+    <string name="l10n_029" formatted="false">พลาดเป้าหมาย</string>
+    <string name="l10n_030" formatted="false">รอบที่เล่น</string>
+    <string name="l10n_031" formatted="false">เตะจุดโทษ</string>
+    <string name="l10n_032" formatted="false">รอบที่ดีที่สุด</string>
+    <string name="l10n_033" formatted="false">รอบที่สมบูรณ์แบบ</string>
+    <string name="l10n_034" formatted="false">ประวัติศาสตร์</string>
+    <string name="l10n_035" formatted="false">ทั้งหมด</string>
+    <string name="l10n_036" formatted="false">ยังไม่มีผลลัพธ์</string>
+    <string name="l10n_037" formatted="false">จบเกมเพื่อดูผลลัพธ์ของคุณที่นี่</string>
+    <string name="l10n_038" formatted="false">เล่นเลย</string>
+    <string name="l10n_039" formatted="false">ฝ่ายตรงข้าม</string>
+    <string name="l10n_040" formatted="false">ครอบครอง</string>
+    <string name="l10n_041" formatted="false">ยุบ</string>
+    <string name="l10n_042" formatted="false">รายละเอียด</string>
+    <string name="l10n_043" formatted="false">จับคู่ความเร็ว</string>
+    <string name="l10n_044" formatted="false">การตอบสนองแบบสัมผัส</string>
+    <string name="l10n_045" formatted="false">รู้สึกถึงแต่ละช็อตและเป้าหมาย</string>
+    <string name="l10n_046" formatted="false">วิธีการเล่น</string>
+    <string name="l10n_047" formatted="false">คุมกองหน้าเป็นเวลา 90 นาที โจมตีเพื่อสร้างโอกาสโดยเสียช่องว่างหรือป้องกันเพื่อปกป้องผู้นำของคุณ เปลี่ยนกลยุทธ์ได้ตลอดเวลา</string>
+    <string name="l10n_048" formatted="false">แตะภายในเป้าหมายหรือลากเพื่อเล็งแล้วปล่อยเพื่อยิง ดูผู้รักษาประตูและเล็งไปที่ฝั่งเปิด คุณจะได้รับห้านัดต่อรอบ</string>
+    <string name="l10n_049" formatted="false">ข้อมูลระดับ</string>
+    <string name="l10n_050" formatted="false">ผลลัพธ์ทั้งหมดในระดับนี้จะถูกลบอย่างถาวร</string>
+    <string name="l10n_051" formatted="false">รีเซ็ต</string>
+    <string name="l10n_052" formatted="false">ยกเลิก</string>
+    <string name="l10n_053" formatted="false">มุ่งเป้าไปที่เป้าหมายฟุตบอล</string>
+    <string name="l10n_054" formatted="false">เตะบอลไปทางซ้าย</string>
+    <string name="l10n_055" formatted="false">เตะบอลเข้าตรงกลาง</string>
+    <string name="l10n_056" formatted="false">เตะบอลไปทางขวา</string>
+    <string name="l10n_057" formatted="false">แตะเป้าหมายเพื่อเตะบอล</string>
+    <string name="l10n_058" formatted="false">หรือลากเพื่อเล็งแล้วปล่อยเพื่อยิง</string>
+    <string name="l10n_059" formatted="false">รอบที่สมบูรณ์แบบ</string>
+    <string name="l10n_060" formatted="false">รอบเสร็จแล้ว</string>
+    <string name="l10n_061" formatted="false">การแปลง</string>
+    <string name="l10n_062" formatted="false">ระดับดีที่สุด</string>
+    <string name="l10n_063" formatted="false">แผนที่การยิง</string>
+    <string name="l10n_064" formatted="false">เปลี่ยนความเร็ว</string>
+    <string name="l10n_065" formatted="false">ยิงเข้าประตู</string>
+    <string name="l10n_066" formatted="false">ยิงเข้าประตู</string>
+    <string name="l10n_067" formatted="false">ผู้รักษาประตูเซฟได้</string>
+    <string name="l10n_068" formatted="false">แทคติกของทีม</string>
+    <string name="l10n_069" formatted="false">ผลักดันไปข้างหน้าและเสี่ยงต่อการตอบโต้</string>
+    <string name="l10n_070" formatted="false">กระชับและจำกัดโอกาสทั้งสองด้าน</string>
+    <string name="l10n_071" formatted="false">โอกาสในการทำคะแนนสมดุลและการครอบคลุมการป้องกัน</string>
+    <string name="l10n_072" formatted="false">หยุดการแข่งขันชั่วคราว</string>
+    <string name="l10n_073" formatted="false">เริ่มการแข่งขัน</string>
+    <string name="l10n_074" formatted="false">แข่งขันต่อ</string>
+    <string name="l10n_075" formatted="false">เล่นต่อไป</string>
+    <string name="l10n_076" formatted="false">ลาออก</string>
+    <string name="l10n_077" formatted="false">เล่นอีกครั้ง</string>
+    <string name="l10n_078" formatted="false">กลับบ้าน</string>
+    <string name="l10n_079" formatted="false">กองหน้า</string>
+    <string name="l10n_080" formatted="false">การแข่งขันเสร็จสิ้นแล้ว</string>
+    <string name="l10n_081" formatted="false">ไม่สามารถเข้าถึงบริการได้</string>
+    <string name="l10n_082" formatted="false">ตรวจสอบการเชื่อมต่อของคุณแล้วลองอีกครั้ง บริการอาจออฟไลน์ชั่วคราว</string>
+    <string name="l10n_083" formatted="false">ลองอีกครั้ง</string>
+    <string name="l10n_084" formatted="false">เอมเมอรัลพาร์ค</string>
+    <string name="l10n_085" formatted="false">มือใหม่</string>
+    <string name="l10n_086" formatted="false">โรเวอร์ส</string>
+    <string name="l10n_087" formatted="false">อ่าวฟ้า</string>
+    <string name="l10n_088" formatted="false">มีทักษะ</string>
+    <string name="l10n_089" formatted="false">ฉลาม</string>
+    <string name="l10n_090" formatted="false">ซันเซ็ทริดจ์</string>
+    <string name="l10n_091" formatted="false">โปร</string>
+    <string name="l10n_092" formatted="false">เบลซ</string>
+    <string name="l10n_093" formatted="false">ไวโอเล็ตพีค</string>
+    <string name="l10n_094" formatted="false">อีลิท</string>
+    <string name="l10n_095" formatted="false">ราชวงศ์</string>
+    <string name="l10n_096" formatted="false">ปกป้อง</string>
+    <string name="l10n_097" formatted="false">สมดุล</string>
+    <string name="l10n_098" formatted="false">โจมตี</string>
+    <string name="l10n_099" formatted="false">เลือกกลยุทธ์เพื่อเริ่มต้น</string>
+    <string name="l10n_100" formatted="false">พักครึ่ง</string>
+    <string name="l10n_101" formatted="false">ชัยชนะ</string>
+    <string name="l10n_102" formatted="false">พ่ายแพ้</string>
+    <string name="l10n_103" formatted="false">วาด</string>
+    <string name="l10n_104" formatted="false">ได้ประตูแล้ว!</string>
+    <string name="l10n_105" formatted="false">ระดับ 987654321</string>
+    <string name="l10n_106" formatted="false">ล้างผลการแข่งขันและการลงโทษสำหรับ 987654321 ระดับอื่นๆ ของคุณจะไม่เปลี่ยนแปลง</string>
+    <string name="l10n_107" formatted="false">รีเซ็ต 987654321</string>
+    <string name="l10n_108" formatted="false">รีเซ็ต 987654321\?</string>
+    <string name="l10n_109" formatted="false">ออกจากการแข่งขันครั้งนี้ใช่ไหม</string>
+    <string name="l10n_110" formatted="false">ออกรอบนี้เหรอ\?</string>
+    <string name="l10n_111" formatted="false">การแข่งขันที่ยังไม่เสร็จสิ้นนี้จะไม่นับรวมในสถิติของคุณ</string>
+    <string name="l10n_112" formatted="false">รอบที่ยังไม่เสร็จนี้จะไม่นับรวมในสถิติของคุณ</string>
+    <string name="l10n_113" formatted="false">สด 987654321′</string>
+    <string name="l10n_114" formatted="false">หยุดชั่วคราว 987654321′</string>
+    <string name="l10n_115" formatted="false">ได้คะแนน 987654321%</string>
+    <string name="l10n_116" formatted="false">987654321 ดันไปข้างหน้า</string>
+    <string name="l10n_117" formatted="false">987654321 ชนะลูกเตะมุม</string>
+    <string name="l10n_118" formatted="false">987654321พังปีก</string>
+    <string name="l10n_119" formatted="false">987654321 กดสูง</string>
+    <string name="l10n_120" formatted="false">ประตูสำหรับ 987654321!</string>
+    <string name="l10n_121" formatted="false">บันทึกการยิงแล้ว 987654321 นัด</string>
+    <string name="l10n_122" formatted="false">987654321 ยิงให้กว้าง</string>
+    <string name="l10n_123" formatted="false">กำลังดาวน์โหลดไฟล์...</string>
+    <string name="l10n_124" formatted="false">เริ่มดาวน์โหลด: 987654321</string>
+    <string name="l10n_125" formatted="false">การดาวน์โหลดล้มเหลว</string>
+    <string name="l10n_126" formatted="false">ไม่พบตัวจัดการไฟล์</string>
+    <string name="l10n_127" formatted="false">จำเป็นต้องได้รับอนุญาตในการจัดเก็บเพื่อบันทึกไฟล์นี้</string>
+    <string name="l10n_128" formatted="false">บ้าน</string>
+    <string name="l10n_129" formatted="false">สถิติ</string>
+</resources>

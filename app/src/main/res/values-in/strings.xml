@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">Pengaturan</string>
+    <string name="l10n_001" formatted="false">Mode permainan</string>
+    <string name="l10n_002" formatted="false">Jalankan pertandingan</string>
+    <string name="l10n_003" formatted="false">Lakukan 5 tendangan penalti</string>
+    <string name="l10n_004" formatted="false">Statistik tingkat</string>
+    <string name="l10n_005" formatted="false">Lihat semua</string>
+    <string name="l10n_006" formatted="false">Pilih tingkat</string>
+    <string name="l10n_007" formatted="false">Cocok</string>
+    <string name="l10n_008" formatted="false">Menang</string>
+    <string name="l10n_009" formatted="false">Gol dicetak</string>
+    <string name="l10n_010" formatted="false">Tendangan penalti</string>
+    <string name="l10n_011" formatted="false">Kembali</string>
+    <string name="l10n_012" formatted="false">Kebijakan Privasi</string>
+    <string name="l10n_013" formatted="false">Privasi</string>
+    <string name="l10n_014" formatted="false">Tingkat</string>
+    <string name="l10n_015" formatted="false">Dipilih</string>
+    <string name="l10n_016" formatted="false">Pilih tingkat</string>
+    <string name="l10n_017" formatted="false">Simulasi pertandingan sepak bola</string>
+    <string name="l10n_018" formatted="false">Tingkat kemenangan</string>
+    <string name="l10n_019" formatted="false">Menarik</string>
+    <string name="l10n_020" formatted="false">Kekalahan pertandingan</string>
+    <string name="l10n_021" formatted="false">Pertandingan dimainkan</string>
+    <string name="l10n_022" formatted="false">Gol dicetak</string>
+    <string name="l10n_023" formatted="false">Kebobolan gol</string>
+    <string name="l10n_024" formatted="false">Pertandingan tanpa kebobolan satu gol pun</string>
+    <string name="l10n_025" formatted="false">Tembakan tepat sasaran</string>
+    <string name="l10n_026" formatted="false">Penguasaan bola rata-rata</string>
+    <string name="l10n_027" formatted="false">Mencetak gol</string>
+    <string name="l10n_028" formatted="false">Disimpan oleh kiper</string>
+    <string name="l10n_029" formatted="false">Gagal mencetak gol</string>
+    <string name="l10n_030" formatted="false">Putaran dimainkan</string>
+    <string name="l10n_031" formatted="false">Tendangan penalti dilakukan</string>
+    <string name="l10n_032" formatted="false">Putaran terbaik</string>
+    <string name="l10n_033" formatted="false">Putaran sempurna</string>
+    <string name="l10n_034" formatted="false">Sejarah</string>
+    <string name="l10n_035" formatted="false">Semua</string>
+    <string name="l10n_036" formatted="false">Belum ada hasil</string>
+    <string name="l10n_037" formatted="false">Selesaikan permainan untuk melihat hasil Anda di sini.</string>
+    <string name="l10n_038" formatted="false">Mainkan sekarang</string>
+    <string name="l10n_039" formatted="false">Lawan</string>
+    <string name="l10n_040" formatted="false">Kepemilikan</string>
+    <string name="l10n_041" formatted="false">Runtuh</string>
+    <string name="l10n_042" formatted="false">Detail</string>
+    <string name="l10n_043" formatted="false">Kecepatan pertandingan</string>
+    <string name="l10n_044" formatted="false">Umpan balik haptik</string>
+    <string name="l10n_045" formatted="false">Rasakan setiap tembakan dan gol.</string>
+    <string name="l10n_046" formatted="false">Cara bermain</string>
+    <string name="l10n_047" formatted="false">Kelola Striker selama 90 menit. Serang untuk menciptakan peluang dengan mengorbankan celah, atau bertahan untuk melindungi keunggulan Anda. Ubah taktik kapan saja.</string>
+    <string name="l10n_048" formatted="false">Ketuk di dalam gawang atau seret untuk membidik dan lepaskan untuk menembak. Awasi penjaga dan bidik sisi terbuka. Anda mendapatkan lima tembakan per putaran.</string>
+    <string name="l10n_049" formatted="false">data tingkat</string>
+    <string name="l10n_050" formatted="false">Semua hasil untuk level ini akan dihapus secara permanen.</string>
+    <string name="l10n_051" formatted="false">Setel ulang</string>
+    <string name="l10n_052" formatted="false">Batalkan</string>
+    <string name="l10n_053" formatted="false">Bidik gawang sepak bola</string>
+    <string name="l10n_054" formatted="false">Tendang bola ke kiri</string>
+    <string name="l10n_055" formatted="false">Tendang bola ke tengah</string>
+    <string name="l10n_056" formatted="false">Tendang bola ke kanan</string>
+    <string name="l10n_057" formatted="false">Ketuk gawang untuk menendang bola</string>
+    <string name="l10n_058" formatted="false">Atau seret untuk membidik dan lepaskan untuk menembak.</string>
+    <string name="l10n_059" formatted="false">Putaran sempurna</string>
+    <string name="l10n_060" formatted="false">Putaran selesai</string>
+    <string name="l10n_061" formatted="false">Konversi</string>
+    <string name="l10n_062" formatted="false">Tingkat terbaik</string>
+    <string name="l10n_063" formatted="false">Peta tembakan</string>
+    <string name="l10n_064" formatted="false">Ubah kecepatan</string>
+    <string name="l10n_065" formatted="false">Tembakan ke gawang</string>
+    <string name="l10n_066" formatted="false">Tembakan tepat sasaran</string>
+    <string name="l10n_067" formatted="false">Penyelamatan kiper</string>
+    <string name="l10n_068" formatted="false">Taktik tim</string>
+    <string name="l10n_069" formatted="false">Dorong ke depan dan ambil risiko serangan balik.</string>
+    <string name="l10n_070" formatted="false">Tetap kompak dan batasi peluang di kedua kubu.</string>
+    <string name="l10n_071" formatted="false">Seimbangkan peluang mencetak gol dan perlindungan pertahanan.</string>
+    <string name="l10n_072" formatted="false">Jeda pertandingan</string>
+    <string name="l10n_073" formatted="false">Mulai pertandingan</string>
+    <string name="l10n_074" formatted="false">Lanjutkan pertandingan</string>
+    <string name="l10n_075" formatted="false">Teruslah bermain</string>
+    <string name="l10n_076" formatted="false">Pergi</string>
+    <string name="l10n_077" formatted="false">Mainkan lagi</string>
+    <string name="l10n_078" formatted="false">Kembali ke rumah</string>
+    <string name="l10n_079" formatted="false">Striker</string>
+    <string name="l10n_080" formatted="false">PERTANDINGAN SELESAI</string>
+    <string name="l10n_081" formatted="false">Tidak dapat menjangkau layanan tersebut</string>
+    <string name="l10n_082" formatted="false">Periksa koneksi Anda dan coba lagi. Layanan ini mungkin offline untuk sementara.</string>
+    <string name="l10n_083" formatted="false">Coba lagi</string>
+    <string name="l10n_084" formatted="false">Taman Zamrud</string>
+    <string name="l10n_085" formatted="false">Pemula</string>
+    <string name="l10n_086" formatted="false">penjelajah</string>
+    <string name="l10n_087" formatted="false">Teluk Azure</string>
+    <string name="l10n_088" formatted="false">Terampil</string>
+    <string name="l10n_089" formatted="false">Hiu</string>
+    <string name="l10n_090" formatted="false">Punggung Bukit Matahari Terbenam</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Api</string>
+    <string name="l10n_093" formatted="false">Puncak Ungu</string>
+    <string name="l10n_094" formatted="false">Elit</string>
+    <string name="l10n_095" formatted="false">Bangsawan</string>
+    <string name="l10n_096" formatted="false">Mempertahankan</string>
+    <string name="l10n_097" formatted="false">Seimbang</string>
+    <string name="l10n_098" formatted="false">Menyerang</string>
+    <string name="l10n_099" formatted="false">Pilih taktik untuk memulai</string>
+    <string name="l10n_100" formatted="false">Paruh waktu</string>
+    <string name="l10n_101" formatted="false">Kemenangan</string>
+    <string name="l10n_102" formatted="false">Kalahkan</string>
+    <string name="l10n_103" formatted="false">Menggambar</string>
+    <string name="l10n_104" formatted="false">Gol dicetak!</string>
+    <string name="l10n_105" formatted="false">TINGKAT 987654321</string>
+    <string name="l10n_106" formatted="false">Hapus hasil pertandingan dan penalti untuk 987654321. Level Anda yang lain tidak akan berubah.</string>
+    <string name="l10n_107" formatted="false">Setel ulang 987654321</string>
+    <string name="l10n_108" formatted="false">Setel ulang 987654321\?</string>
+    <string name="l10n_109" formatted="false">Tinggalkan pertandingan ini\?</string>
+    <string name="l10n_110" formatted="false">Tinggalkan babak ini\?</string>
+    <string name="l10n_111" formatted="false">Pertandingan yang belum selesai ini tidak akan dihitung dalam statistik Anda.</string>
+    <string name="l10n_112" formatted="false">Putaran yang belum selesai ini tidak akan dihitung dalam statistik Anda.</string>
+    <string name="l10n_113" formatted="false">LANGSUNG 987654321′</string>
+    <string name="l10n_114" formatted="false">DIJEDA 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% mencetak gol</string>
+    <string name="l10n_116" formatted="false">987654321 dorong ke depan</string>
+    <string name="l10n_117" formatted="false">987654321 memenangkan tendangan sudut</string>
+    <string name="l10n_118" formatted="false">987654321 mematahkan sayap</string>
+    <string name="l10n_119" formatted="false">987654321 tekan tinggi</string>
+    <string name="l10n_120" formatted="false">Sasaran untuk 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 tembakan berhasil diselamatkan</string>
+    <string name="l10n_122" formatted="false">987654321 menembak lebar</string>
+    <string name="l10n_123" formatted="false">Mengunduh berkas...</string>
+    <string name="l10n_124" formatted="false">Pengunduhan dimulai: 987654321</string>
+    <string name="l10n_125" formatted="false">Pengunduhan gagal</string>
+    <string name="l10n_126" formatted="false">Manajer file tidak ditemukan</string>
+    <string name="l10n_127" formatted="false">Izin penyimpanan diperlukan untuk menyimpan file ini</string>
+    <string name="l10n_128" formatted="false">Rumah</string>
+    <string name="l10n_129" formatted="false">Statistik</string>
+</resources>

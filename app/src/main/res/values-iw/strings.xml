@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">הגדרות</string>
+    <string name="l10n_001" formatted="false">מצבי משחק</string>
+    <string name="l10n_002" formatted="false">הפעל גפרור</string>
+    <string name="l10n_003" formatted="false">קח 5 בעיטות עונשין</string>
+    <string name="l10n_004" formatted="false">סטטיסטיקות רמות</string>
+    <string name="l10n_005" formatted="false">הצג הכל</string>
+    <string name="l10n_006" formatted="false">בחר רמה</string>
+    <string name="l10n_007" formatted="false">גפרורים</string>
+    <string name="l10n_008" formatted="false">מנצח</string>
+    <string name="l10n_009" formatted="false">שערים שהובקעו</string>
+    <string name="l10n_010" formatted="false">בעיטות עונשין</string>
+    <string name="l10n_011" formatted="false">חזרה</string>
+    <string name="l10n_012" formatted="false">מדיניות פרטיות</string>
+    <string name="l10n_013" formatted="false">פרטיות</string>
+    <string name="l10n_014" formatted="false">רמות</string>
+    <string name="l10n_015" formatted="false">נבחר</string>
+    <string name="l10n_016" formatted="false">בחר רמה</string>
+    <string name="l10n_017" formatted="false">הדמיית משחקי כדורגל</string>
+    <string name="l10n_018" formatted="false">שיעור זכייה</string>
+    <string name="l10n_019" formatted="false">ציור</string>
+    <string name="l10n_020" formatted="false">תבוסות במשחק</string>
+    <string name="l10n_021" formatted="false">משחקים ששיחקו</string>
+    <string name="l10n_022" formatted="false">שערים שהובקעו</string>
+    <string name="l10n_023" formatted="false">ספגו שערים</string>
+    <string name="l10n_024" formatted="false">משחקים בלי לספוג שער</string>
+    <string name="l10n_025" formatted="false">זריקות לשער</string>
+    <string name="l10n_026" formatted="false">החזקה ממוצעת</string>
+    <string name="l10n_027" formatted="false">הבקיע</string>
+    <string name="l10n_028" formatted="false">ניצל על ידי השוער</string>
+    <string name="l10n_029" formatted="false">פספס את המטרה</string>
+    <string name="l10n_030" formatted="false">סיבובים משוחקים</string>
+    <string name="l10n_031" formatted="false">נלקחו בעיטות עונשין</string>
+    <string name="l10n_032" formatted="false">הסיבוב הכי טוב</string>
+    <string name="l10n_033" formatted="false">סיבובים מושלמים</string>
+    <string name="l10n_034" formatted="false">היסטוריה</string>
+    <string name="l10n_035" formatted="false">הכל</string>
+    <string name="l10n_036" formatted="false">עדיין אין תוצאות</string>
+    <string name="l10n_037" formatted="false">סיים משחק כדי לראות את התוצאות שלך כאן.</string>
+    <string name="l10n_038" formatted="false">שחק עכשיו</string>
+    <string name="l10n_039" formatted="false">יריב</string>
+    <string name="l10n_040" formatted="false">החזקה</string>
+    <string name="l10n_041" formatted="false">התמוטט</string>
+    <string name="l10n_042" formatted="false">פרטים</string>
+    <string name="l10n_043" formatted="false">התאם מהירות</string>
+    <string name="l10n_044" formatted="false">משוב הפטי</string>
+    <string name="l10n_045" formatted="false">הרגישו כל זריקה ומטרה.</string>
+    <string name="l10n_046" formatted="false">איך לשחק</string>
+    <string name="l10n_047" formatted="false">נהל את הסטרייקים במשך 90 דקות. תקוף כדי ליצור הזדמנויות במחיר של השארת פערים, או הגן כדי להגן על ההובלה שלך. שנה טקטיקה בכל עת.</string>
+    <string name="l10n_048" formatted="false">הקש בתוך המטרה או גרור כדי לכוון ושחרר כדי לירות. צפה בשומר וכוון לצד הפתוח. אתה מקבל חמש זריקות בכל סיבוב.</string>
+    <string name="l10n_049" formatted="false">נתוני רמה</string>
+    <string name="l10n_050" formatted="false">כל התוצאות עבור רמה זו יימחקו לצמיתות.</string>
+    <string name="l10n_051" formatted="false">אפס</string>
+    <string name="l10n_052" formatted="false">בטל</string>
+    <string name="l10n_053" formatted="false">כוונו לשער הכדורגל</string>
+    <string name="l10n_054" formatted="false">בעט את הכדור שמאלה</string>
+    <string name="l10n_055" formatted="false">בעט את הכדור למרכז</string>
+    <string name="l10n_056" formatted="false">בעט את הכדור ימינה</string>
+    <string name="l10n_057" formatted="false">הקש על השער כדי לבעוט בכדור</string>
+    <string name="l10n_058" formatted="false">או גרור כדי לכוון ושחרר כדי לירות.</string>
+    <string name="l10n_059" formatted="false">סיבוב מושלם</string>
+    <string name="l10n_060" formatted="false">סיבוב הושלם</string>
+    <string name="l10n_061" formatted="false">המרה</string>
+    <string name="l10n_062" formatted="false">ברמה הכי טובה</string>
+    <string name="l10n_063" formatted="false">מפת צילום</string>
+    <string name="l10n_064" formatted="false">שנה מהירות</string>
+    <string name="l10n_065" formatted="false">זריקות לשער</string>
+    <string name="l10n_066" formatted="false">זריקות לשער</string>
+    <string name="l10n_067" formatted="false">שוער מציל</string>
+    <string name="l10n_068" formatted="false">טקטיקה של הקבוצה</string>
+    <string name="l10n_069" formatted="false">לדחוף קדימה ולהסתכן בהתקפת נגד.</string>
+    <string name="l10n_070" formatted="false">הישאר קומפקטי והגבלת סיכויים משני הצדדים.</string>
+    <string name="l10n_071" formatted="false">איזון הזדמנויות הבקעה וכיסוי הגנתי.</string>
+    <string name="l10n_072" formatted="false">השהה התאמה</string>
+    <string name="l10n_073" formatted="false">התחל התאמה</string>
+    <string name="l10n_074" formatted="false">המשך התאמה</string>
+    <string name="l10n_075" formatted="false">תמשיך לשחק</string>
+    <string name="l10n_076" formatted="false">עזוב</string>
+    <string name="l10n_077" formatted="false">שחק שוב</string>
+    <string name="l10n_078" formatted="false">חזרה הביתה</string>
+    <string name="l10n_079" formatted="false">חלוצים</string>
+    <string name="l10n_080" formatted="false">המשחק הסתיים</string>
+    <string name="l10n_081" formatted="false">לא ניתן להגיע לשירות</string>
+    <string name="l10n_082" formatted="false">בדוק את החיבור שלך ונסה שוב. ייתכן שהשירות לא מקוון באופן זמני.</string>
+    <string name="l10n_083" formatted="false">נסה שוב</string>
+    <string name="l10n_084" formatted="false">פארק אמרלד</string>
+    <string name="l10n_085" formatted="false">טירון</string>
+    <string name="l10n_086" formatted="false">רוברס</string>
+    <string name="l10n_087" formatted="false">מפרץ התכלת</string>
+    <string name="l10n_088" formatted="false">מיומן</string>
+    <string name="l10n_089" formatted="false">כרישים</string>
+    <string name="l10n_090" formatted="false">רכס השקיעה</string>
+    <string name="l10n_091" formatted="false">פרו</string>
+    <string name="l10n_092" formatted="false">בלייז</string>
+    <string name="l10n_093" formatted="false">פסגת ויולט</string>
+    <string name="l10n_094" formatted="false">עילית</string>
+    <string name="l10n_095" formatted="false">רויאלים</string>
+    <string name="l10n_096" formatted="false">להגן</string>
+    <string name="l10n_097" formatted="false">מאוזן</string>
+    <string name="l10n_098" formatted="false">התקפה</string>
+    <string name="l10n_099" formatted="false">בחר טקטיקה כדי להתחיל</string>
+    <string name="l10n_100" formatted="false">מחצית</string>
+    <string name="l10n_101" formatted="false">ניצחון</string>
+    <string name="l10n_102" formatted="false">תבוסה</string>
+    <string name="l10n_103" formatted="false">צייר</string>
+    <string name="l10n_104" formatted="false">כבש שער!</string>
+    <string name="l10n_105" formatted="false">רמה 987654321</string>
+    <string name="l10n_106" formatted="false">נקה תוצאות התאמה ופנדלים עבור 987654321. הרמות האחרות שלך יישארו ללא שינוי.</string>
+    <string name="l10n_107" formatted="false">אפס 987654321</string>
+    <string name="l10n_108" formatted="false">לאפס 987654321\?</string>
+    <string name="l10n_109" formatted="false">לעזוב את המשחק הזה\?</string>
+    <string name="l10n_110" formatted="false">לעזוב את הסיבוב הזה\?</string>
+    <string name="l10n_111" formatted="false">המשחק הלא גמור הזה לא ייחשב בסטטיסטיקה שלך.</string>
+    <string name="l10n_112" formatted="false">הסיבוב הלא גמור הזה לא ייחשב בסטטיסטיקה שלך.</string>
+    <string name="l10n_113" formatted="false">LIVE 987654321′</string>
+    <string name="l10n_114" formatted="false">מושהה 987654321′</string>
+    <string name="l10n_115" formatted="false">ציון של 987654321%.</string>
+    <string name="l10n_116" formatted="false">987654321 לדחוף קדימה</string>
+    <string name="l10n_117" formatted="false">987654321 לזכות בפינה</string>
+    <string name="l10n_118" formatted="false">987654321 לשבור את הכנף</string>
+    <string name="l10n_119" formatted="false">987654321 לחץ גבוה</string>
+    <string name="l10n_120" formatted="false">מטרה ל-987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 ירייה נשמרה</string>
+    <string name="l10n_122" formatted="false">987654321 לירות לרוחב</string>
+    <string name="l10n_123" formatted="false">מוריד קובץ...</string>
+    <string name="l10n_124" formatted="false">הורדה החלה: 987654321</string>
+    <string name="l10n_125" formatted="false">ההורדה נכשלה</string>
+    <string name="l10n_126" formatted="false">מנהל הקבצים לא נמצא</string>
+    <string name="l10n_127" formatted="false">יש צורך בהרשאת אחסון כדי לשמור קובץ זה</string>
+    <string name="l10n_128" formatted="false">בית</string>
+    <string name="l10n_129" formatted="false">סטטיסטיקה</string>
+</resources>

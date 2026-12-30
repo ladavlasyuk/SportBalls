@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">설정</string>
+    <string name="l10n_001" formatted="false">게임 모드</string>
+    <string name="l10n_002" formatted="false">경기를 진행하세요</string>
+    <string name="l10n_003" formatted="false">페널티킥을 5번 받아</string>
+    <string name="l10n_004" formatted="false">레벨 통계</string>
+    <string name="l10n_005" formatted="false">모두 보기</string>
+    <string name="l10n_006" formatted="false">레벨 선택</string>
+    <string name="l10n_007" formatted="false">경기</string>
+    <string name="l10n_008" formatted="false">승리</string>
+    <string name="l10n_009" formatted="false">득점한 골</string>
+    <string name="l10n_010" formatted="false">페널티킥</string>
+    <string name="l10n_011" formatted="false">뒤로</string>
+    <string name="l10n_012" formatted="false">개인 정보 보호 정책</string>
+    <string name="l10n_013" formatted="false">개인 정보 보호</string>
+    <string name="l10n_014" formatted="false">레벨</string>
+    <string name="l10n_015" formatted="false">선택됨</string>
+    <string name="l10n_016" formatted="false">레벨 선택</string>
+    <string name="l10n_017" formatted="false">축구 경기 시뮬레이션</string>
+    <string name="l10n_018" formatted="false">승률</string>
+    <string name="l10n_019" formatted="false">무승부</string>
+    <string name="l10n_020" formatted="false">경기 패배</string>
+    <string name="l10n_021" formatted="false">진행된 경기</string>
+    <string name="l10n_022" formatted="false">득점한 골</string>
+    <string name="l10n_023" formatted="false">실점한 골</string>
+    <string name="l10n_024" formatted="false">무실점 경기</string>
+    <string name="l10n_025" formatted="false">골문에 슛</string>
+    <string name="l10n_026" formatted="false">평균 점유율</string>
+    <string name="l10n_027" formatted="false">득점</string>
+    <string name="l10n_028" formatted="false">골키퍼가 저장했습니다</string>
+    <string name="l10n_029" formatted="false">목표를 놓쳤습니다</string>
+    <string name="l10n_030" formatted="false">플레이한 라운드</string>
+    <string name="l10n_031" formatted="false">페널티킥을 찼다</string>
+    <string name="l10n_032" formatted="false">베스트 라운드</string>
+    <string name="l10n_033" formatted="false">완벽한 라운드</string>
+    <string name="l10n_034" formatted="false">역사</string>
+    <string name="l10n_035" formatted="false">모두</string>
+    <string name="l10n_036" formatted="false">아직 결과가 없습니다</string>
+    <string name="l10n_037" formatted="false">여기에서 결과를 확인하려면 게임을 완료하세요.</string>
+    <string name="l10n_038" formatted="false">지금 플레이</string>
+    <string name="l10n_039" formatted="false">상대</string>
+    <string name="l10n_040" formatted="false">소유</string>
+    <string name="l10n_041" formatted="false">접기</string>
+    <string name="l10n_042" formatted="false">세부정보</string>
+    <string name="l10n_043" formatted="false">경기 속도</string>
+    <string name="l10n_044" formatted="false">햅틱 피드백</string>
+    <string name="l10n_045" formatted="false">각 샷과 목표를 느껴보세요.</string>
+    <string name="l10n_046" formatted="false">플레이 방법</string>
+    <string name="l10n_047" formatted="false">90분 동안 스트라이커를 관리하세요. 공백을 남기면서 기회를 만들기 위해 공격하거나, 리드를 보호하기 위해 방어하세요. 언제든지 전술을 바꾸십시오.</string>
+    <string name="l10n_048" formatted="false">골대 안쪽을 탭하거나 드래그하여 조준하고 손을 떼면 슛이 가해집니다. 골키퍼를 관찰하고 열린 쪽을 노리세요. 라운드당 5번의 샷을 얻을 수 있습니다.</string>
+    <string name="l10n_049" formatted="false">레벨 데이터</string>
+    <string name="l10n_050" formatted="false">이 수준의 모든 결과가 영구적으로 삭제됩니다.</string>
+    <string name="l10n_051" formatted="false">재설정</string>
+    <string name="l10n_052" formatted="false">취소</string>
+    <string name="l10n_053" formatted="false">축구 골대를 겨냥하세요</string>
+    <string name="l10n_054" formatted="false">공을 왼쪽으로 차세요.</string>
+    <string name="l10n_055" formatted="false">공을 중앙으로 차세요.</string>
+    <string name="l10n_056" formatted="false">공을 오른쪽으로 차세요.</string>
+    <string name="l10n_057" formatted="false">공을 차려면 골대를 탭하세요.</string>
+    <string name="l10n_058" formatted="false">또는 드래그하여 조준하고 놓아서 쏘세요.</string>
+    <string name="l10n_059" formatted="false">완벽한 라운드</string>
+    <string name="l10n_060" formatted="false">라운드 완료</string>
+    <string name="l10n_061" formatted="false">전환</string>
+    <string name="l10n_062" formatted="false">레벨 최고</string>
+    <string name="l10n_063" formatted="false">샷 맵</string>
+    <string name="l10n_064" formatted="false">속도 변경</string>
+    <string name="l10n_065" formatted="false">골문에서의 슛</string>
+    <string name="l10n_066" formatted="false">골문에 슛</string>
+    <string name="l10n_067" formatted="false">골키퍼가 막아낸다</string>
+    <string name="l10n_068" formatted="false">팀 전술</string>
+    <string name="l10n_069" formatted="false">앞으로 나아가 반격의 위험을 감수하세요.</string>
+    <string name="l10n_070" formatted="false">컴팩트하게 유지하고 양쪽에서 기회를 제한하십시오.</string>
+    <string name="l10n_071" formatted="false">득점 기회와 수비 커버의 균형을 맞추세요.</string>
+    <string name="l10n_072" formatted="false">경기 일시중지</string>
+    <string name="l10n_073" formatted="false">경기 시작</string>
+    <string name="l10n_074" formatted="false">경기 재개</string>
+    <string name="l10n_075" formatted="false">계속 플레이하세요</string>
+    <string name="l10n_076" formatted="false">휴가</string>
+    <string name="l10n_077" formatted="false">다시 플레이</string>
+    <string name="l10n_078" formatted="false">집으로 돌아가기</string>
+    <string name="l10n_079" formatted="false">스트라이커</string>
+    <string name="l10n_080" formatted="false">경기 종료</string>
+    <string name="l10n_081" formatted="false">서비스에 연결할 수 없습니다.</string>
+    <string name="l10n_082" formatted="false">연결을 확인하고 다시 시도하세요. 서비스가 일시적으로 오프라인 상태일 수 있습니다.</string>
+    <string name="l10n_083" formatted="false">다시 시도하세요</string>
+    <string name="l10n_084" formatted="false">에메랄드 파크</string>
+    <string name="l10n_085" formatted="false">루키</string>
+    <string name="l10n_086" formatted="false">로버스</string>
+    <string name="l10n_087" formatted="false">아주르 베이</string>
+    <string name="l10n_088" formatted="false">숙련된</string>
+    <string name="l10n_089" formatted="false">상어</string>
+    <string name="l10n_090" formatted="false">선셋 리지</string>
+    <string name="l10n_091" formatted="false">프로</string>
+    <string name="l10n_092" formatted="false">블레이즈</string>
+    <string name="l10n_093" formatted="false">바이올렛 피크</string>
+    <string name="l10n_094" formatted="false">엘리트</string>
+    <string name="l10n_095" formatted="false">로얄스</string>
+    <string name="l10n_096" formatted="false">방어하다</string>
+    <string name="l10n_097" formatted="false">균형 잡힌</string>
+    <string name="l10n_098" formatted="false">공격</string>
+    <string name="l10n_099" formatted="false">시작하려면 전략을 선택하세요.</string>
+    <string name="l10n_100" formatted="false">하프타임</string>
+    <string name="l10n_101" formatted="false">승리</string>
+    <string name="l10n_102" formatted="false">패배</string>
+    <string name="l10n_103" formatted="false">무승부</string>
+    <string name="l10n_104" formatted="false">득점!</string>
+    <string name="l10n_105" formatted="false">레벨 987654321</string>
+    <string name="l10n_106" formatted="false">987654321에 대한 매치 및 페널티 결과를 삭제하세요. 다른 레벨은 변경되지 않습니다.</string>
+    <string name="l10n_107" formatted="false">987654321 재설정</string>
+    <string name="l10n_108" formatted="false">987654321을 재설정하시겠습니까\?</string>
+    <string name="l10n_109" formatted="false">이 경기에서 나가시겠습니까\?</string>
+    <string name="l10n_110" formatted="false">이번 라운드에서 나가시겠습니까\?</string>
+    <string name="l10n_111" formatted="false">완료되지 않은 이 경기는 통계에 포함되지 않습니다.</string>
+    <string name="l10n_112" formatted="false">완료되지 않은 이 라운드는 통계에 포함되지 않습니다.</string>
+    <string name="l10n_113" formatted="false">라이브 987654321′</string>
+    <string name="l10n_114" formatted="false">일시중지됨 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% 득점</string>
+    <string name="l10n_116" formatted="false">987654321 앞으로 밀다</string>
+    <string name="l10n_117" formatted="false">987654321 코너킥 승리</string>
+    <string name="l10n_118" formatted="false">987654321 날개를 부수다</string>
+    <string name="l10n_119" formatted="false">987654321 프레스 하이</string>
+    <string name="l10n_120" formatted="false">987654321 목표!</string>
+    <string name="l10n_121" formatted="false">987654321개의 샷이 저장되었습니다.</string>
+    <string name="l10n_122" formatted="false">987654321 와이드 촬영</string>
+    <string name="l10n_123" formatted="false">파일 다운로드 중...</string>
+    <string name="l10n_124" formatted="false">다운로드 시작됨: 987654321</string>
+    <string name="l10n_125" formatted="false">다운로드 실패</string>
+    <string name="l10n_126" formatted="false">파일 관리자를 찾을 수 없습니다</string>
+    <string name="l10n_127" formatted="false">이 파일을 저장하려면 저장소 권한이 필요합니다.</string>
+    <string name="l10n_128" formatted="false">홈</string>
+    <string name="l10n_129" formatted="false">통계</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <color name="entry_background">#FFFFFF</color>
+    <color name="entry_surface">#FFFFFF</color>
+    <color name="entry_loader">#000000</color>
+</resources>

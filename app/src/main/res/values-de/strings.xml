@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sportbälle</string>
+    <string name="l10n_000" formatted="false">Einstellungen</string>
+    <string name="l10n_001" formatted="false">Spielmodi</string>
+    <string name="l10n_002" formatted="false">Führen Sie ein Match durch</string>
+    <string name="l10n_003" formatted="false">Führen Sie 5 Strafstöße aus</string>
+    <string name="l10n_004" formatted="false">Level-Statistiken</string>
+    <string name="l10n_005" formatted="false">Alle anzeigen</string>
+    <string name="l10n_006" formatted="false">Wählen Sie die Ebene</string>
+    <string name="l10n_007" formatted="false">Streichhölzer</string>
+    <string name="l10n_008" formatted="false">Siege</string>
+    <string name="l10n_009" formatted="false">Erzielte Tore</string>
+    <string name="l10n_010" formatted="false">Strafstöße</string>
+    <string name="l10n_011" formatted="false">Zurück</string>
+    <string name="l10n_012" formatted="false">Datenschutzrichtlinie</string>
+    <string name="l10n_013" formatted="false">Privatsphäre</string>
+    <string name="l10n_014" formatted="false">Ebenen</string>
+    <string name="l10n_015" formatted="false">Ausgewählt</string>
+    <string name="l10n_016" formatted="false">Ebene auswählen</string>
+    <string name="l10n_017" formatted="false">Fußballspielsimulation</string>
+    <string name="l10n_018" formatted="false">Gewinnrate</string>
+    <string name="l10n_019" formatted="false">Zieht</string>
+    <string name="l10n_020" formatted="false">Match-Niederlagen</string>
+    <string name="l10n_021" formatted="false">Gespielte Spiele</string>
+    <string name="l10n_022" formatted="false">Erzielte Tore</string>
+    <string name="l10n_023" formatted="false">Gegentore</string>
+    <string name="l10n_024" formatted="false">Spiele ohne Gegentor</string>
+    <string name="l10n_025" formatted="false">Schüsse aufs Tor</string>
+    <string name="l10n_026" formatted="false">Durchschnittlicher Ballbesitz</string>
+    <string name="l10n_027" formatted="false">Gepunktet</string>
+    <string name="l10n_028" formatted="false">Vom Torwart gerettet</string>
+    <string name="l10n_029" formatted="false">Das Ziel verfehlt</string>
+    <string name="l10n_030" formatted="false">Runden gespielt</string>
+    <string name="l10n_031" formatted="false">Es werden Strafstöße ausgeführt</string>
+    <string name="l10n_032" formatted="false">Beste Runde</string>
+    <string name="l10n_033" formatted="false">Perfekte Runden</string>
+    <string name="l10n_034" formatted="false">Geschichte</string>
+    <string name="l10n_035" formatted="false">Alle</string>
+    <string name="l10n_036" formatted="false">Noch keine Ergebnisse</string>
+    <string name="l10n_037" formatted="false">Beenden Sie ein Spiel, um Ihre Ergebnisse hier zu sehen.</string>
+    <string name="l10n_038" formatted="false">Jetzt spielen</string>
+    <string name="l10n_039" formatted="false">Gegner</string>
+    <string name="l10n_040" formatted="false">Besitz</string>
+    <string name="l10n_041" formatted="false">Zusammenbruch</string>
+    <string name="l10n_042" formatted="false">Einzelheiten</string>
+    <string name="l10n_043" formatted="false">Spielgeschwindigkeit</string>
+    <string name="l10n_044" formatted="false">Haptisches Feedback</string>
+    <string name="l10n_045" formatted="false">Spüren Sie jeden Schuss und jedes Tor.</string>
+    <string name="l10n_046" formatted="false">Wie man spielt</string>
+    <string name="l10n_047" formatted="false">Verwalten Sie die Strikers 90 Minuten lang. Greifen Sie an, um Chancen zu schaffen, lassen Sie aber Lücken, oder verteidigen Sie, um Ihren Vorsprung zu sichern. Ändern Sie die Taktik jederzeit.</string>
+    <string name="l10n_048" formatted="false">Tippen Sie in das Tor oder ziehen Sie, um zu zielen, und lassen Sie es los, um zu schießen. Beobachten Sie den Torwart und zielen Sie auf die offene Seite. Sie erhalten fünf Schüsse pro Runde.</string>
+    <string name="l10n_049" formatted="false">Level-Daten</string>
+    <string name="l10n_050" formatted="false">Alle Ergebnisse für dieses Level werden dauerhaft gelöscht.</string>
+    <string name="l10n_051" formatted="false">Zurücksetzen</string>
+    <string name="l10n_052" formatted="false">Abbrechen</string>
+    <string name="l10n_053" formatted="false">Zielen Sie auf das Fußballtor</string>
+    <string name="l10n_054" formatted="false">Schieße den Ball nach links</string>
+    <string name="l10n_055" formatted="false">Schieße den Ball in die Mitte</string>
+    <string name="l10n_056" formatted="false">Schieße den Ball nach rechts</string>
+    <string name="l10n_057" formatted="false">Tippen Sie auf das Tor, um den Ball zu schießen</string>
+    <string name="l10n_058" formatted="false">Oder ziehen Sie zum Zielen und lassen Sie los, um zu schießen.</string>
+    <string name="l10n_059" formatted="false">Perfekte Runde</string>
+    <string name="l10n_060" formatted="false">Runde abgeschlossen</string>
+    <string name="l10n_061" formatted="false">Konvertierung</string>
+    <string name="l10n_062" formatted="false">Level am besten</string>
+    <string name="l10n_063" formatted="false">Schusskarte</string>
+    <string name="l10n_064" formatted="false">Geschwindigkeit ändern</string>
+    <string name="l10n_065" formatted="false">Torschüsse</string>
+    <string name="l10n_066" formatted="false">Schüsse aufs Tor</string>
+    <string name="l10n_067" formatted="false">Torwart rettet</string>
+    <string name="l10n_068" formatted="false">Teamtaktik</string>
+    <string name="l10n_069" formatted="false">Drücke vorwärts und riskiere einen Gegenangriff.</string>
+    <string name="l10n_070" formatted="false">Bleiben Sie kompakt und begrenzen Sie die Chancen auf beiden Seiten.</string>
+    <string name="l10n_071" formatted="false">Balance zwischen Torchancen und defensiver Deckung.</string>
+    <string name="l10n_072" formatted="false">Spiel pausieren</string>
+    <string name="l10n_073" formatted="false">Spiel starten</string>
+    <string name="l10n_074" formatted="false">Spiel fortsetzen</string>
+    <string name="l10n_075" formatted="false">Spielen Sie weiter</string>
+    <string name="l10n_076" formatted="false">Geh</string>
+    <string name="l10n_077" formatted="false">Spielen Sie noch einmal</string>
+    <string name="l10n_078" formatted="false">Zurück nach Hause</string>
+    <string name="l10n_079" formatted="false">Streikende</string>
+    <string name="l10n_080" formatted="false">SPIEL BEENDET</string>
+    <string name="l10n_081" formatted="false">Der Dienst kann nicht erreicht werden</string>
+    <string name="l10n_082" formatted="false">Überprüfen Sie Ihre Verbindung und versuchen Sie es erneut. Der Dienst ist möglicherweise vorübergehend offline.</string>
+    <string name="l10n_083" formatted="false">Versuchen Sie es erneut</string>
+    <string name="l10n_084" formatted="false">Smaragdpark</string>
+    <string name="l10n_085" formatted="false">Neuling</string>
+    <string name="l10n_086" formatted="false">Rover</string>
+    <string name="l10n_087" formatted="false">Azure Bay</string>
+    <string name="l10n_088" formatted="false">Geschickt</string>
+    <string name="l10n_089" formatted="false">Haie</string>
+    <string name="l10n_090" formatted="false">Sunset Ridge</string>
+    <string name="l10n_091" formatted="false">Profi</string>
+    <string name="l10n_092" formatted="false">Blaze</string>
+    <string name="l10n_093" formatted="false">Violetter Gipfel</string>
+    <string name="l10n_094" formatted="false">Elite</string>
+    <string name="l10n_095" formatted="false">Royals</string>
+    <string name="l10n_096" formatted="false">Verteidigen</string>
+    <string name="l10n_097" formatted="false">Ausgewogen</string>
+    <string name="l10n_098" formatted="false">Angriff</string>
+    <string name="l10n_099" formatted="false">Wählen Sie eine Taktik, um loszulegen</string>
+    <string name="l10n_100" formatted="false">Halbzeit</string>
+    <string name="l10n_101" formatted="false">Sieg</string>
+    <string name="l10n_102" formatted="false">Niederlage</string>
+    <string name="l10n_103" formatted="false">Zeichnen</string>
+    <string name="l10n_104" formatted="false">Tor geschossen!</string>
+    <string name="l10n_105" formatted="false">EBENE 987654321</string>
+    <string name="l10n_106" formatted="false">Klare Spiel- und Strafergebnisse für 987654321. Ihre anderen Level bleiben unverändert.</string>
+    <string name="l10n_107" formatted="false">Zurücksetzen auf 987654321</string>
+    <string name="l10n_108" formatted="false">987654321 zurücksetzen\?</string>
+    <string name="l10n_109" formatted="false">Dieses Spiel verlassen\?</string>
+    <string name="l10n_110" formatted="false">Diese Runde verlassen\?</string>
+    <string name="l10n_111" formatted="false">Dieses unvollendete Spiel zählt nicht zu Ihren Statistiken.</string>
+    <string name="l10n_112" formatted="false">Diese noch nicht abgeschlossene Runde zählt nicht zu Ihren Statistiken.</string>
+    <string name="l10n_113" formatted="false">LIVE 987654321′</string>
+    <string name="l10n_114" formatted="false">PAUSIERT 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321 % erzielt</string>
+    <string name="l10n_116" formatted="false">987654321 nach vorne schieben</string>
+    <string name="l10n_117" formatted="false">987654321 gewinne eine Ecke</string>
+    <string name="l10n_118" formatted="false">987654321 Den Flügel zerlegen</string>
+    <string name="l10n_119" formatted="false">987654321 Hoch drücken</string>
+    <string name="l10n_120" formatted="false">Ziel für 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 Schuss gespeichert</string>
+    <string name="l10n_122" formatted="false">987654321 weit schießen</string>
+    <string name="l10n_123" formatted="false">Datei wird heruntergeladen...</string>
+    <string name="l10n_124" formatted="false">Download gestartet: 987654321</string>
+    <string name="l10n_125" formatted="false">Der Download ist fehlgeschlagen</string>
+    <string name="l10n_126" formatted="false">Dateimanager nicht gefunden</string>
+    <string name="l10n_127" formatted="false">Zum Speichern dieser Datei ist eine Speicherberechtigung erforderlich</string>
+    <string name="l10n_128" formatted="false">Zuhause</string>
+    <string name="l10n_129" formatted="false">Statistiken</string>
+</resources>

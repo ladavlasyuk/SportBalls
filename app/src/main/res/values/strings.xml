@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sport Balls</string>
+    <string name="l10n_000" formatted="false">Settings</string>
+    <string name="l10n_001" formatted="false">Game modes</string>
+    <string name="l10n_002" formatted="false">Run a match</string>
+    <string name="l10n_003" formatted="false">Take 5 shots</string>
+    <string name="l10n_004" formatted="false">Level stats</string>
+    <string name="l10n_005" formatted="false">View all</string>
+    <string name="l10n_006" formatted="false">Choose level</string>
+    <string name="l10n_007" formatted="false">Matches</string>
+    <string name="l10n_008" formatted="false">Wins</string>
+    <string name="l10n_009" formatted="false">Goals</string>
+    <string name="l10n_010" formatted="false">Penalties</string>
+    <string name="l10n_011" formatted="false">Back</string>
+    <string name="l10n_012" formatted="false">Privacy Policy</string>
+    <string name="l10n_013" formatted="false">Privacy</string>
+    <string name="l10n_014" formatted="false">Levels</string>
+    <string name="l10n_015" formatted="false">Selected</string>
+    <string name="l10n_016" formatted="false">Select level</string>
+    <string name="l10n_017" formatted="false">Match Sim</string>
+    <string name="l10n_018" formatted="false">Win rate</string>
+    <string name="l10n_019" formatted="false">Draws</string>
+    <string name="l10n_020" formatted="false">Losses</string>
+    <string name="l10n_021" formatted="false">Matches played</string>
+    <string name="l10n_022" formatted="false">Goals scored</string>
+    <string name="l10n_023" formatted="false">Goals conceded</string>
+    <string name="l10n_024" formatted="false">Clean sheets</string>
+    <string name="l10n_025" formatted="false">Shots on target</string>
+    <string name="l10n_026" formatted="false">Average possession</string>
+    <string name="l10n_027" formatted="false">Scored</string>
+    <string name="l10n_028" formatted="false">Saved</string>
+    <string name="l10n_029" formatted="false">Off target</string>
+    <string name="l10n_030" formatted="false">Rounds played</string>
+    <string name="l10n_031" formatted="false">Penalties taken</string>
+    <string name="l10n_032" formatted="false">Best round</string>
+    <string name="l10n_033" formatted="false">Perfect rounds</string>
+    <string name="l10n_034" formatted="false">History</string>
+    <string name="l10n_035" formatted="false">All</string>
+    <string name="l10n_036" formatted="false">No results yet</string>
+    <string name="l10n_037" formatted="false">Finish a game to see your results here.</string>
+    <string name="l10n_038" formatted="false">Play now</string>
+    <string name="l10n_039" formatted="false">Opponent</string>
+    <string name="l10n_040" formatted="false">Possession</string>
+    <string name="l10n_041" formatted="false">Collapse</string>
+    <string name="l10n_042" formatted="false">Details</string>
+    <string name="l10n_043" formatted="false">Match speed</string>
+    <string name="l10n_044" formatted="false">Haptic feedback</string>
+    <string name="l10n_045" formatted="false">Feel each shot and goal.</string>
+    <string name="l10n_046" formatted="false">How to play</string>
+    <string name="l10n_047" formatted="false">Manage the Strikers for 90 minutes. Attack to create chances at the cost of leaving gaps, or defend to protect your lead. Change tactics at any time.</string>
+    <string name="l10n_048" formatted="false">Tap inside the goal or drag to aim and release to shoot. Watch the keeper and aim for the open side. You get five shots per round.</string>
+    <string name="l10n_049" formatted="false">Level data</string>
+    <string name="l10n_050" formatted="false">All results for this level will be permanently deleted.</string>
+    <string name="l10n_051" formatted="false">Reset</string>
+    <string name="l10n_052" formatted="false">Cancel</string>
+    <string name="l10n_053" formatted="false">Aim at the goal</string>
+    <string name="l10n_054" formatted="false">Shoot left</string>
+    <string name="l10n_055" formatted="false">Shoot center</string>
+    <string name="l10n_056" formatted="false">Shoot right</string>
+    <string name="l10n_057" formatted="false">Tap the goal to shoot</string>
+    <string name="l10n_058" formatted="false">Or drag to aim and release to shoot.</string>
+    <string name="l10n_059" formatted="false">Perfect round</string>
+    <string name="l10n_060" formatted="false">Round complete</string>
+    <string name="l10n_061" formatted="false">Conversion</string>
+    <string name="l10n_062" formatted="false">Level best</string>
+    <string name="l10n_063" formatted="false">Shot map</string>
+    <string name="l10n_064" formatted="false">Change speed</string>
+    <string name="l10n_065" formatted="false">Shots</string>
+    <string name="l10n_066" formatted="false">On target</string>
+    <string name="l10n_067" formatted="false">Saves</string>
+    <string name="l10n_068" formatted="false">Team tactics</string>
+    <string name="l10n_069" formatted="false">Push forward and risk a counterattack.</string>
+    <string name="l10n_070" formatted="false">Stay compact and limit chances on both sides.</string>
+    <string name="l10n_071" formatted="false">Balance scoring chances and defensive cover.</string>
+    <string name="l10n_072" formatted="false">Pause match</string>
+    <string name="l10n_073" formatted="false">Start match</string>
+    <string name="l10n_074" formatted="false">Resume match</string>
+    <string name="l10n_075" formatted="false">Keep playing</string>
+    <string name="l10n_076" formatted="false">Leave</string>
+    <string name="l10n_077" formatted="false">Play again</string>
+    <string name="l10n_078" formatted="false">Back to home</string>
+    <string name="l10n_079" formatted="false">Strikers</string>
+    <string name="l10n_080" formatted="false">FULL TIME</string>
+    <string name="l10n_081" formatted="false">Unable to reach the service</string>
+    <string name="l10n_082" formatted="false">Check your connection and try again. The service may be temporarily offline.</string>
+    <string name="l10n_083" formatted="false">Try again</string>
+    <string name="l10n_084" formatted="false">Emerald Park</string>
+    <string name="l10n_085" formatted="false">Rookie</string>
+    <string name="l10n_086" formatted="false">Rovers</string>
+    <string name="l10n_087" formatted="false">Azure Bay</string>
+    <string name="l10n_088" formatted="false">Skilled</string>
+    <string name="l10n_089" formatted="false">Sharks</string>
+    <string name="l10n_090" formatted="false">Sunset Ridge</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Blaze</string>
+    <string name="l10n_093" formatted="false">Violet Peak</string>
+    <string name="l10n_094" formatted="false">Elite</string>
+    <string name="l10n_095" formatted="false">Royals</string>
+    <string name="l10n_096" formatted="false">Defend</string>
+    <string name="l10n_097" formatted="false">Balanced</string>
+    <string name="l10n_098" formatted="false">Attack</string>
+    <string name="l10n_099" formatted="false">Choose a tactic to get started</string>
+    <string name="l10n_100" formatted="false">Half-time</string>
+    <string name="l10n_101" formatted="false">Victory</string>
+    <string name="l10n_102" formatted="false">Defeat</string>
+    <string name="l10n_103" formatted="false">Draw</string>
+    <string name="l10n_104" formatted="false">Goal!</string>
+    <string name="l10n_105" formatted="false">LEVEL 987654321</string>
+    <string name="l10n_106" formatted="false">Clear match and penalty results for 987654321. Your other levels will stay unchanged.</string>
+    <string name="l10n_107" formatted="false">Reset 987654321</string>
+    <string name="l10n_108" formatted="false">Reset 987654321\?</string>
+    <string name="l10n_109" formatted="false">Leave this match\?</string>
+    <string name="l10n_110" formatted="false">Leave this round\?</string>
+    <string name="l10n_111" formatted="false">This unfinished match won’t count toward your stats.</string>
+    <string name="l10n_112" formatted="false">This unfinished round won’t count toward your stats.</string>
+    <string name="l10n_113" formatted="false">LIVE 987654321′</string>
+    <string name="l10n_114" formatted="false">PAUSED 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% scored</string>
+    <string name="l10n_116" formatted="false">987654321 push forward</string>
+    <string name="l10n_117" formatted="false">987654321 win a corner</string>
+    <string name="l10n_118" formatted="false">987654321 break down the wing</string>
+    <string name="l10n_119" formatted="false">987654321 press high</string>
+    <string name="l10n_120" formatted="false">Goal for 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 shot saved</string>
+    <string name="l10n_122" formatted="false">987654321 shoot wide</string>
+    <string name="l10n_123" formatted="false">Downloading file...</string>
+    <string name="l10n_124" formatted="false">Download started: 987654321</string>
+    <string name="l10n_125" formatted="false">Download failed</string>
+    <string name="l10n_126" formatted="false">File manager not found</string>
+    <string name="l10n_127" formatted="false">Storage permission is needed to save this file</string>
+    <string name="l10n_128" formatted="false">Home</string>
+    <string name="l10n_129" formatted="false">Stats</string>
+</resources>

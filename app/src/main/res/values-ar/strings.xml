@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">الإعدادات</string>
+    <string name="l10n_001" formatted="false">أوضاع اللعبة</string>
+    <string name="l10n_002" formatted="false">تشغيل مباراة</string>
+    <string name="l10n_003" formatted="false">تنفيذ 5 ركلات جزاء</string>
+    <string name="l10n_004" formatted="false">إحصائيات المستوى</string>
+    <string name="l10n_005" formatted="false">عرض الكل</string>
+    <string name="l10n_006" formatted="false">اختر المستوى</string>
+    <string name="l10n_007" formatted="false">مباريات</string>
+    <string name="l10n_008" formatted="false">انتصارات</string>
+    <string name="l10n_009" formatted="false">تم تسجيل الأهداف</string>
+    <string name="l10n_010" formatted="false">ركلات الجزاء</string>
+    <string name="l10n_011" formatted="false">العودة</string>
+    <string name="l10n_012" formatted="false">سياسة الخصوصية</string>
+    <string name="l10n_013" formatted="false">الخصوصية</string>
+    <string name="l10n_014" formatted="false">المستويات</string>
+    <string name="l10n_015" formatted="false">مختارة</string>
+    <string name="l10n_016" formatted="false">اختر المستوى</string>
+    <string name="l10n_017" formatted="false">محاكاة مباراة كرة القدم</string>
+    <string name="l10n_018" formatted="false">معدل الفوز</string>
+    <string name="l10n_019" formatted="false">يرسم</string>
+    <string name="l10n_020" formatted="false">هزائم المباراة</string>
+    <string name="l10n_021" formatted="false">المباريات التي لعبت</string>
+    <string name="l10n_022" formatted="false">تم تسجيل الأهداف</string>
+    <string name="l10n_023" formatted="false">تم قبول الأهداف</string>
+    <string name="l10n_024" formatted="false">مباريات دون أن تهتز شباكه</string>
+    <string name="l10n_025" formatted="false">تسديدات على المرمى</string>
+    <string name="l10n_026" formatted="false">متوسط الاستحواذ</string>
+    <string name="l10n_027" formatted="false">سجل</string>
+    <string name="l10n_028" formatted="false">أنقذه حارس المرمى</string>
+    <string name="l10n_029" formatted="false">أضاع الهدف</string>
+    <string name="l10n_030" formatted="false">لعبت جولات</string>
+    <string name="l10n_031" formatted="false">تنفيذ ركلات الجزاء</string>
+    <string name="l10n_032" formatted="false">أفضل جولة</string>
+    <string name="l10n_033" formatted="false">جولات مثالية</string>
+    <string name="l10n_034" formatted="false">التاريخ</string>
+    <string name="l10n_035" formatted="false">الكل</string>
+    <string name="l10n_036" formatted="false">لا توجد نتائج حتى الآن</string>
+    <string name="l10n_037" formatted="false">قم بإنهاء اللعبة لترى نتائجك هنا.</string>
+    <string name="l10n_038" formatted="false">العب الآن</string>
+    <string name="l10n_039" formatted="false">الخصم</string>
+    <string name="l10n_040" formatted="false">حيازة</string>
+    <string name="l10n_041" formatted="false">طي</string>
+    <string name="l10n_042" formatted="false">التفاصيل</string>
+    <string name="l10n_043" formatted="false">سرعة المباراة</string>
+    <string name="l10n_044" formatted="false">ردود الفعل اللمسية</string>
+    <string name="l10n_045" formatted="false">اشعر بكل لقطة وهدف.</string>
+    <string name="l10n_046" formatted="false">كيف تلعب</string>
+    <string name="l10n_047" formatted="false">إدارة المهاجمين لمدة 90 دقيقة. قم بالهجوم لخلق الفرص على حساب ترك الثغرات، أو الدفاع لحماية تقدمك. تغيير التكتيكات في أي وقت.</string>
+    <string name="l10n_048" formatted="false">اضغط داخل المرمى أو اسحب للتصويب ثم حرره للتسديد. انتبه للحارس وصوب نحو الجانب المفتوح. تحصل على خمس طلقات في كل جولة.</string>
+    <string name="l10n_049" formatted="false">بيانات المستوى</string>
+    <string name="l10n_050" formatted="false">سيتم حذف جميع النتائج لهذا المستوى نهائيًا.</string>
+    <string name="l10n_051" formatted="false">إعادة تعيين</string>
+    <string name="l10n_052" formatted="false">إلغاء</string>
+    <string name="l10n_053" formatted="false">تهدف إلى هدف كرة القدم</string>
+    <string name="l10n_054" formatted="false">ركل الكرة إلى اليسار</string>
+    <string name="l10n_055" formatted="false">ركل الكرة إلى الوسط</string>
+    <string name="l10n_056" formatted="false">ركل الكرة إلى اليمين</string>
+    <string name="l10n_057" formatted="false">اضغط على المرمى لركلة الكرة</string>
+    <string name="l10n_058" formatted="false">أو اسحب للتصويب ثم أطلق النار لإطلاق النار.</string>
+    <string name="l10n_059" formatted="false">جولة مثالية</string>
+    <string name="l10n_060" formatted="false">الجولة كاملة</string>
+    <string name="l10n_061" formatted="false">التحويل</string>
+    <string name="l10n_062" formatted="false">المستوى الأفضل</string>
+    <string name="l10n_063" formatted="false">خريطة النار</string>
+    <string name="l10n_064" formatted="false">تغيير السرعة</string>
+    <string name="l10n_065" formatted="false">تسديدات على المرمى</string>
+    <string name="l10n_066" formatted="false">تسديدات على المرمى</string>
+    <string name="l10n_067" formatted="false">حارس المرمى يتصدى</string>
+    <string name="l10n_068" formatted="false">تكتيكات الفريق</string>
+    <string name="l10n_069" formatted="false">ادفع للأمام وخاطر بهجوم مضاد.</string>
+    <string name="l10n_070" formatted="false">حافظ على تماسكك وقلل من الفرص على كلا الجانبين.</string>
+    <string name="l10n_071" formatted="false">موازنة فرص التهديف والغطاء الدفاعي.</string>
+    <string name="l10n_072" formatted="false">مباراة وقفة</string>
+    <string name="l10n_073" formatted="false">ابدأ المباراة</string>
+    <string name="l10n_074" formatted="false">استئناف المباراة</string>
+    <string name="l10n_075" formatted="false">استمر في اللعب</string>
+    <string name="l10n_076" formatted="false">غادر</string>
+    <string name="l10n_077" formatted="false">العب مرة أخرى</string>
+    <string name="l10n_078" formatted="false">العودة إلى المنزل</string>
+    <string name="l10n_079" formatted="false">المهاجمون</string>
+    <string name="l10n_080" formatted="false">انتهت المباراة</string>
+    <string name="l10n_081" formatted="false">غير قادر على الوصول إلى الخدمة</string>
+    <string name="l10n_082" formatted="false">تحقق من اتصالك وحاول مرة أخرى. قد تكون الخدمة غير متصلة بالإنترنت مؤقتًا.</string>
+    <string name="l10n_083" formatted="false">حاول مرة أخرى</string>
+    <string name="l10n_084" formatted="false">حديقة الزمرد</string>
+    <string name="l10n_085" formatted="false">مبتدئ</string>
+    <string name="l10n_086" formatted="false">روفرز</string>
+    <string name="l10n_087" formatted="false">خليج أزور</string>
+    <string name="l10n_088" formatted="false">ماهر</string>
+    <string name="l10n_089" formatted="false">أسماك القرش</string>
+    <string name="l10n_090" formatted="false">صن سيت ريدج</string>
+    <string name="l10n_091" formatted="false">برو</string>
+    <string name="l10n_092" formatted="false">الحريق</string>
+    <string name="l10n_093" formatted="false">قمة البنفسج</string>
+    <string name="l10n_094" formatted="false">النخبة</string>
+    <string name="l10n_095" formatted="false">العائلة المالكة</string>
+    <string name="l10n_096" formatted="false">الدفاع</string>
+    <string name="l10n_097" formatted="false">متوازن</string>
+    <string name="l10n_098" formatted="false">هجوم</string>
+    <string name="l10n_099" formatted="false">اختر تكتيكًا للبدء</string>
+    <string name="l10n_100" formatted="false">نصف الوقت</string>
+    <string name="l10n_101" formatted="false">النصر</string>
+    <string name="l10n_102" formatted="false">هزيمة</string>
+    <string name="l10n_103" formatted="false">ارسم</string>
+    <string name="l10n_104" formatted="false">تم تسجيل الهدف!</string>
+    <string name="l10n_105" formatted="false">المستوى 987654321</string>
+    <string name="l10n_106" formatted="false">امسح نتائج المباراة وركلات الجزاء لـ 987654321. وستبقى مستوياتك الأخرى دون تغيير.</string>
+    <string name="l10n_107" formatted="false">إعادة تعيين 987654321</string>
+    <string name="l10n_108" formatted="false">إعادة تعيين 987654321؟</string>
+    <string name="l10n_109" formatted="false">ترك هذه المباراة؟</string>
+    <string name="l10n_110" formatted="false">ترك هذه الجولة؟</string>
+    <string name="l10n_111" formatted="false">لن يتم احتساب هذه المباراة غير المكتملة ضمن إحصائياتك.</string>
+    <string name="l10n_112" formatted="false">لن يتم احتساب هذه الجولة غير المكتملة ضمن إحصائياتك.</string>
+    <string name="l10n_113" formatted="false">مباشر 987654321\'</string>
+    <string name="l10n_114" formatted="false">متوقف مؤقتًا 987654321\'</string>
+    <string name="l10n_115" formatted="false">تم تسجيل 987654321%</string>
+    <string name="l10n_116" formatted="false">987654321 ادفع للأمام</string>
+    <string name="l10n_117" formatted="false">987654321 يفوز بركنية</string>
+    <string name="l10n_118" formatted="false">987654321 كسر الجناح</string>
+    <string name="l10n_119" formatted="false">987654321 اضغط عاليا</string>
+    <string name="l10n_120" formatted="false">الهدف 987654321!</string>
+    <string name="l10n_121" formatted="false">تم حفظ 987654321 لقطة</string>
+    <string name="l10n_122" formatted="false">987654321 تبادل لاطلاق النار على نطاق واسع</string>
+    <string name="l10n_123" formatted="false">جارٍ تنزيل الملف...</string>
+    <string name="l10n_124" formatted="false">بدأ التنزيل: 987654321</string>
+    <string name="l10n_125" formatted="false">فشل التنزيل</string>
+    <string name="l10n_126" formatted="false">لم يتم العثور على مدير الملفات</string>
+    <string name="l10n_127" formatted="false">هناك حاجة إلى إذن التخزين لحفظ هذا الملف</string>
+    <string name="l10n_128" formatted="false">الصفحة الرئيسية</string>
+    <string name="l10n_129" formatted="false">الإحصائيات</string>
+</resources>

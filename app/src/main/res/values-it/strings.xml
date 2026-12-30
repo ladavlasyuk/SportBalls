@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Palloni sportivi</string>
+    <string name="l10n_000" formatted="false">Impostazioni</string>
+    <string name="l10n_001" formatted="false">Modalità di gioco</string>
+    <string name="l10n_002" formatted="false">Esegui una partita</string>
+    <string name="l10n_003" formatted="false">Tira 5 calci di rigore</string>
+    <string name="l10n_004" formatted="false">Statistiche di livello</string>
+    <string name="l10n_005" formatted="false">Visualizza tutto</string>
+    <string name="l10n_006" formatted="false">Scegli il livello</string>
+    <string name="l10n_007" formatted="false">Partite</string>
+    <string name="l10n_008" formatted="false">Vince</string>
+    <string name="l10n_009" formatted="false">Gol segnati</string>
+    <string name="l10n_010" formatted="false">Calci di rigore</string>
+    <string name="l10n_011" formatted="false">Indietro</string>
+    <string name="l10n_012" formatted="false">Informativa sulla privacy</string>
+    <string name="l10n_013" formatted="false">Privacy</string>
+    <string name="l10n_014" formatted="false">Livelli</string>
+    <string name="l10n_015" formatted="false">Selezionato</string>
+    <string name="l10n_016" formatted="false">Seleziona il livello</string>
+    <string name="l10n_017" formatted="false">Simulazione di partite di calcio</string>
+    <string name="l10n_018" formatted="false">Tasso di vincita</string>
+    <string name="l10n_019" formatted="false">Disegna</string>
+    <string name="l10n_020" formatted="false">Sconfitte in partita</string>
+    <string name="l10n_021" formatted="false">Partite giocate</string>
+    <string name="l10n_022" formatted="false">Gol segnati</string>
+    <string name="l10n_023" formatted="false">Gol subiti</string>
+    <string name="l10n_024" formatted="false">Partite senza subire gol</string>
+    <string name="l10n_025" formatted="false">Tiri in porta</string>
+    <string name="l10n_026" formatted="false">Possesso medio</string>
+    <string name="l10n_027" formatted="false">Segnato</string>
+    <string name="l10n_028" formatted="false">Salvato dal portiere</string>
+    <string name="l10n_029" formatted="false">Mancato il gol</string>
+    <string name="l10n_030" formatted="false">Turni giocati</string>
+    <string name="l10n_031" formatted="false">Calci di rigore presi</string>
+    <string name="l10n_032" formatted="false">Il miglior giro</string>
+    <string name="l10n_033" formatted="false">Giri perfetti</string>
+    <string name="l10n_034" formatted="false">Storia</string>
+    <string name="l10n_035" formatted="false">Tutto</string>
+    <string name="l10n_036" formatted="false">Nessun risultato ancora</string>
+    <string name="l10n_037" formatted="false">Termina una partita per vedere i tuoi risultati qui.</string>
+    <string name="l10n_038" formatted="false">Gioca ora</string>
+    <string name="l10n_039" formatted="false">Avversario</string>
+    <string name="l10n_040" formatted="false">Possesso</string>
+    <string name="l10n_041" formatted="false">Crollo</string>
+    <string name="l10n_042" formatted="false">Dettagli</string>
+    <string name="l10n_043" formatted="false">Velocità della partita</string>
+    <string name="l10n_044" formatted="false">Feedback tattile</string>
+    <string name="l10n_045" formatted="false">Senti ogni tiro e goal.</string>
+    <string name="l10n_046" formatted="false">Come giocare</string>
+    <string name="l10n_047" formatted="false">Gestisci gli Striker per 90 minuti. Attacca per creare occasioni a costo di lasciare spazi vuoti o difendi per proteggere il tuo vantaggio. Cambia tattica in qualsiasi momento.</string>
+    <string name="l10n_048" formatted="false">Tocca all\'interno dell\'obiettivo o trascina per mirare e rilascia per tirare. Osserva il portiere e punta al lato aperto. Ottieni cinque colpi per round.</string>
+    <string name="l10n_049" formatted="false">Dati di livello</string>
+    <string name="l10n_050" formatted="false">Tutti i risultati per questo livello verranno eliminati definitivamente.</string>
+    <string name="l10n_051" formatted="false">Ripristina</string>
+    <string name="l10n_052" formatted="false">Annulla</string>
+    <string name="l10n_053" formatted="false">Mirare alla porta di calcio</string>
+    <string name="l10n_054" formatted="false">Calcia la palla a sinistra</string>
+    <string name="l10n_055" formatted="false">Calcia la palla al centro</string>
+    <string name="l10n_056" formatted="false">Calcia la palla a destra</string>
+    <string name="l10n_057" formatted="false">Tocca l\'obiettivo per calciare il pallone</string>
+    <string name="l10n_058" formatted="false">Oppure trascina per mirare e rilascia per sparare.</string>
+    <string name="l10n_059" formatted="false">Giro perfetto</string>
+    <string name="l10n_060" formatted="false">Giro completato</string>
+    <string name="l10n_061" formatted="false">Conversione</string>
+    <string name="l10n_062" formatted="false">Livello migliore</string>
+    <string name="l10n_063" formatted="false">Mappa delle riprese</string>
+    <string name="l10n_064" formatted="false">Cambia velocità</string>
+    <string name="l10n_065" formatted="false">Tiri in porta</string>
+    <string name="l10n_066" formatted="false">Tiri in porta</string>
+    <string name="l10n_067" formatted="false">Il portiere salva</string>
+    <string name="l10n_068" formatted="false">Tattiche di squadra</string>
+    <string name="l10n_069" formatted="false">Spingi in avanti e rischia un contrattacco.</string>
+    <string name="l10n_070" formatted="false">Rimanere compatti e limitare le occasioni da entrambe le parti.</string>
+    <string name="l10n_071" formatted="false">Bilanciare le occasioni da gol e la copertura difensiva.</string>
+    <string name="l10n_072" formatted="false">Metti in pausa la partita</string>
+    <string name="l10n_073" formatted="false">Inizia la partita</string>
+    <string name="l10n_074" formatted="false">Riprendi la partita</string>
+    <string name="l10n_075" formatted="false">Continua a giocare</string>
+    <string name="l10n_076" formatted="false">Lascia</string>
+    <string name="l10n_077" formatted="false">Gioca di nuovo</string>
+    <string name="l10n_078" formatted="false">Ritorno a casa</string>
+    <string name="l10n_079" formatted="false">Attaccanti</string>
+    <string name="l10n_080" formatted="false">PARTITA FINITA</string>
+    <string name="l10n_081" formatted="false">Impossibile raggiungere il servizio</string>
+    <string name="l10n_082" formatted="false">Controlla la connessione e riprova. Il servizio potrebbe essere temporaneamente offline.</string>
+    <string name="l10n_083" formatted="false">Riprova</string>
+    <string name="l10n_084" formatted="false">Parco Smeraldo</string>
+    <string name="l10n_085" formatted="false">Principiante</string>
+    <string name="l10n_086" formatted="false">Rover</string>
+    <string name="l10n_087" formatted="false">Baia Azzurra</string>
+    <string name="l10n_088" formatted="false">Abile</string>
+    <string name="l10n_089" formatted="false">Squali</string>
+    <string name="l10n_090" formatted="false">Cresta del tramonto</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Fiammata</string>
+    <string name="l10n_093" formatted="false">Picco Viola</string>
+    <string name="l10n_094" formatted="false">Elite</string>
+    <string name="l10n_095" formatted="false">Reali</string>
+    <string name="l10n_096" formatted="false">Difendere</string>
+    <string name="l10n_097" formatted="false">Equilibrato</string>
+    <string name="l10n_098" formatted="false">Attacco</string>
+    <string name="l10n_099" formatted="false">Scegli una tattica per iniziare</string>
+    <string name="l10n_100" formatted="false">A metà tempo</string>
+    <string name="l10n_101" formatted="false">Vittoria</string>
+    <string name="l10n_102" formatted="false">Sconfitta</string>
+    <string name="l10n_103" formatted="false">Disegna</string>
+    <string name="l10n_104" formatted="false">Gol segnato!</string>
+    <string name="l10n_105" formatted="false">LIVELLO 987654321</string>
+    <string name="l10n_106" formatted="false">Cancella i risultati delle partite e dei rigori per 987654321. Gli altri livelli rimarranno invariati.</string>
+    <string name="l10n_107" formatted="false">Reimposta 987654321</string>
+    <string name="l10n_108" formatted="false">Reimpostare 987654321\?</string>
+    <string name="l10n_109" formatted="false">Lasciare questa partita\?</string>
+    <string name="l10n_110" formatted="false">Lasciare questo giro\?</string>
+    <string name="l10n_111" formatted="false">Questa partita incompiuta non conterà ai fini delle tue statistiche.</string>
+    <string name="l10n_112" formatted="false">Questo round non terminato non conterà ai fini delle tue statistiche.</string>
+    <string name="l10n_113" formatted="false">DAL VIVO 987654321′</string>
+    <string name="l10n_114" formatted="false">IN PAUSA 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% segnato</string>
+    <string name="l10n_116" formatted="false">987654321 spingi avanti</string>
+    <string name="l10n_117" formatted="false">987654321 conquista un corner</string>
+    <string name="l10n_118" formatted="false">987654321 abbattere l\'ala</string>
+    <string name="l10n_119" formatted="false">987654321 premere alto</string>
+    <string name="l10n_120" formatted="false">Obiettivo per 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 tiro parato</string>
+    <string name="l10n_122" formatted="false">987654321 spara a largo</string>
+    <string name="l10n_123" formatted="false">Download del file...</string>
+    <string name="l10n_124" formatted="false">Download iniziato: 987654321</string>
+    <string name="l10n_125" formatted="false">Download non riuscito</string>
+    <string name="l10n_126" formatted="false">File manager non trovato</string>
+    <string name="l10n_127" formatted="false">Per salvare questo file è necessaria l\'autorizzazione di archiviazione</string>
+    <string name="l10n_128" formatted="false">Casa</string>
+    <string name="l10n_129" formatted="false">Statistiche</string>
+</resources>

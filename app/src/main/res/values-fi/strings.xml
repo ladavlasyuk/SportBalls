@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sport Balls</string>
+    <string name="l10n_000" formatted="false">Asetukset</string>
+    <string name="l10n_001" formatted="false">Pelitilat</string>
+    <string name="l10n_002" formatted="false">Juokse ottelu</string>
+    <string name="l10n_003" formatted="false">Tee 5 rangaistuspotkua</string>
+    <string name="l10n_004" formatted="false">Tasotilastot</string>
+    <string name="l10n_005" formatted="false">Näytä kaikki</string>
+    <string name="l10n_006" formatted="false">Valitse taso</string>
+    <string name="l10n_007" formatted="false">Ottelut</string>
+    <string name="l10n_008" formatted="false">Voittoja</string>
+    <string name="l10n_009" formatted="false">Tehtyjä maaleja</string>
+    <string name="l10n_010" formatted="false">Rangaistuspotkuja</string>
+    <string name="l10n_011" formatted="false">Takaisin</string>
+    <string name="l10n_012" formatted="false">Tietosuojakäytäntö</string>
+    <string name="l10n_013" formatted="false">Yksityisyys</string>
+    <string name="l10n_014" formatted="false">Tasot</string>
+    <string name="l10n_015" formatted="false">Valittu</string>
+    <string name="l10n_016" formatted="false">Valitse taso</string>
+    <string name="l10n_017" formatted="false">Jalkapallo-ottelun simulaatio</string>
+    <string name="l10n_018" formatted="false">Voittoprosentti</string>
+    <string name="l10n_019" formatted="false">Piirtää</string>
+    <string name="l10n_020" formatted="false">Ottelun tappiot</string>
+    <string name="l10n_021" formatted="false">Pelatut ottelut</string>
+    <string name="l10n_022" formatted="false">Tehtyjä maaleja</string>
+    <string name="l10n_023" formatted="false">Päästetyt maalit</string>
+    <string name="l10n_024" formatted="false">Ottelut päästämättä maalia</string>
+    <string name="l10n_025" formatted="false">Laukaukset maaliin</string>
+    <string name="l10n_026" formatted="false">Keskimääräinen hallussapito</string>
+    <string name="l10n_027" formatted="false">Tehty</string>
+    <string name="l10n_028" formatted="false">Maalivahti pelasti</string>
+    <string name="l10n_029" formatted="false">Maali jäi tekemättä</string>
+    <string name="l10n_030" formatted="false">Kierroksia pelattu</string>
+    <string name="l10n_031" formatted="false">Tehty rangaistuspotkuja</string>
+    <string name="l10n_032" formatted="false">Paras kierros</string>
+    <string name="l10n_033" formatted="false">Täydelliset kierrokset</string>
+    <string name="l10n_034" formatted="false">Historia</string>
+    <string name="l10n_035" formatted="false">Kaikki</string>
+    <string name="l10n_036" formatted="false">Ei tuloksia vielä</string>
+    <string name="l10n_037" formatted="false">Viimeistele peli nähdäksesi tulokset täällä.</string>
+    <string name="l10n_038" formatted="false">Pelaa nyt</string>
+    <string name="l10n_039" formatted="false">Vastustaja</string>
+    <string name="l10n_040" formatted="false">Hallussapito</string>
+    <string name="l10n_041" formatted="false">Kutista</string>
+    <string name="l10n_042" formatted="false">Yksityiskohdat</string>
+    <string name="l10n_043" formatted="false">Ottelun nopeus</string>
+    <string name="l10n_044" formatted="false">Haptinen palaute</string>
+    <string name="l10n_045" formatted="false">Tunne jokainen laukaus ja maali.</string>
+    <string name="l10n_046" formatted="false">Kuinka pelata</string>
+    <string name="l10n_047" formatted="false">Hallitse Strikereita 90 minuuttia. Hyökkää luodaksesi mahdollisuuksia aukkojen jättämisen kustannuksella tai puolustaudu suojellaksesi johtoasi. Muuta taktiikkaa milloin tahansa.</string>
+    <string name="l10n_048" formatted="false">Napauta maalin sisällä tai tähtää vetämällä ja vapauta ampuaksesi. Tarkkaile maalivahtia ja tähtää avoimelle puolelle. Saat viisi laukausta per kierros.</string>
+    <string name="l10n_049" formatted="false">Tasotiedot</string>
+    <string name="l10n_050" formatted="false">Kaikki tämän tason tulokset poistetaan pysyvästi.</string>
+    <string name="l10n_051" formatted="false">Nollaa</string>
+    <string name="l10n_052" formatted="false">Peruuta</string>
+    <string name="l10n_053" formatted="false">Tähtää jalkapallomaaliin</string>
+    <string name="l10n_054" formatted="false">Potkaise palloa vasemmalle</string>
+    <string name="l10n_055" formatted="false">Potkaise palloa keskelle</string>
+    <string name="l10n_056" formatted="false">Potkaise palloa oikealle</string>
+    <string name="l10n_057" formatted="false">Napauta maalia potkaistaksesi palloa</string>
+    <string name="l10n_058" formatted="false">Tai tähtää vetämällä ja ampua vapauttamalla.</string>
+    <string name="l10n_059" formatted="false">Täydellinen pyöreä</string>
+    <string name="l10n_060" formatted="false">Kierros valmis</string>
+    <string name="l10n_061" formatted="false">Muuntaminen</string>
+    <string name="l10n_062" formatted="false">Taso paras</string>
+    <string name="l10n_063" formatted="false">Laukattu kartta</string>
+    <string name="l10n_064" formatted="false">Muuta nopeutta</string>
+    <string name="l10n_065" formatted="false">Laukaukset maaliin</string>
+    <string name="l10n_066" formatted="false">Laukaukset maaliin</string>
+    <string name="l10n_067" formatted="false">Maalivahti pelastaa</string>
+    <string name="l10n_068" formatted="false">Joukkueen taktiikka</string>
+    <string name="l10n_069" formatted="false">Työnnä eteenpäin ja ota vastaan vastahyökkäys.</string>
+    <string name="l10n_070" formatted="false">Pysy kompaktina ja rajaa mahdollisuuksia molemmilla puolilla.</string>
+    <string name="l10n_071" formatted="false">Tasapainoa maalintekomahdollisuudet ja puolustuskansi.</string>
+    <string name="l10n_072" formatted="false">Keskeytä ottelu</string>
+    <string name="l10n_073" formatted="false">Aloita ottelu</string>
+    <string name="l10n_074" formatted="false">Jatka ottelua</string>
+    <string name="l10n_075" formatted="false">Jatka pelaamista</string>
+    <string name="l10n_076" formatted="false">Lähde</string>
+    <string name="l10n_077" formatted="false">Pelaa uudelleen</string>
+    <string name="l10n_078" formatted="false">Takaisin kotiin</string>
+    <string name="l10n_079" formatted="false">Hyökkääjät</string>
+    <string name="l10n_080" formatted="false">OTTELU PÄÄTTYNYT</string>
+    <string name="l10n_081" formatted="false">Palveluun ei saada yhteyttä</string>
+    <string name="l10n_082" formatted="false">Tarkista yhteys ja yritä uudelleen. Palvelu saattaa olla tilapäisesti offline-tilassa.</string>
+    <string name="l10n_083" formatted="false">Yritä uudelleen</string>
+    <string name="l10n_084" formatted="false">Emerald Park</string>
+    <string name="l10n_085" formatted="false">Rookie</string>
+    <string name="l10n_086" formatted="false">Rovers</string>
+    <string name="l10n_087" formatted="false">Azure Bay</string>
+    <string name="l10n_088" formatted="false">Taitava</string>
+    <string name="l10n_089" formatted="false">Hait</string>
+    <string name="l10n_090" formatted="false">Sunset Ridge</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Blaze</string>
+    <string name="l10n_093" formatted="false">Violetti Peak</string>
+    <string name="l10n_094" formatted="false">Elite</string>
+    <string name="l10n_095" formatted="false">Kuninkaalliset</string>
+    <string name="l10n_096" formatted="false">Puolusta</string>
+    <string name="l10n_097" formatted="false">Tasapainoinen</string>
+    <string name="l10n_098" formatted="false">Hyökkäys</string>
+    <string name="l10n_099" formatted="false">Valitse taktiikka aloittaaksesi</string>
+    <string name="l10n_100" formatted="false">Puoliaika</string>
+    <string name="l10n_101" formatted="false">Voitto</string>
+    <string name="l10n_102" formatted="false">Tappio</string>
+    <string name="l10n_103" formatted="false">Piirrä</string>
+    <string name="l10n_104" formatted="false">Maali tehty!</string>
+    <string name="l10n_105" formatted="false">TASO 987654321</string>
+    <string name="l10n_106" formatted="false">Tyhjennä ottelu- ja rangaistustulokset kohteelle 987654321. Muut tasosi pysyvät ennallaan.</string>
+    <string name="l10n_107" formatted="false">Nollaa 987654321</string>
+    <string name="l10n_108" formatted="false">Nollaa 987654321\?</string>
+    <string name="l10n_109" formatted="false">Poistutaanko tästä ottelusta\?</string>
+    <string name="l10n_110" formatted="false">Jätä tämä kierros\?</string>
+    <string name="l10n_111" formatted="false">Tätä keskeneräistä ottelua ei oteta huomioon tilastoissasi.</string>
+    <string name="l10n_112" formatted="false">Tätä keskeneräistä kierrosta ei oteta huomioon tilastoissasi.</string>
+    <string name="l10n_113" formatted="false">LIVE 987654321′</string>
+    <string name="l10n_114" formatted="false">KESKEYTETTY 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321 % pisteitä</string>
+    <string name="l10n_116" formatted="false">987654321 työnnä eteenpäin</string>
+    <string name="l10n_117" formatted="false">987654321 voita kulman</string>
+    <string name="l10n_118" formatted="false">987654321 rikkoa siipi</string>
+    <string name="l10n_119" formatted="false">987654321 paina korkea</string>
+    <string name="l10n_120" formatted="false">Tavoite 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 laukaus pelastettu</string>
+    <string name="l10n_122" formatted="false">987654321 ampua leveästi</string>
+    <string name="l10n_123" formatted="false">Ladataan tiedostoa...</string>
+    <string name="l10n_124" formatted="false">Lataus aloitettu: 987654321</string>
+    <string name="l10n_125" formatted="false">Lataus epäonnistui</string>
+    <string name="l10n_126" formatted="false">Tiedostonhallintaa ei löydy</string>
+    <string name="l10n_127" formatted="false">Tämän tiedoston tallentamiseen tarvitaan tallennuslupa</string>
+    <string name="l10n_128" formatted="false">Kotiin</string>
+    <string name="l10n_129" formatted="false">Tilastot</string>
+</resources>

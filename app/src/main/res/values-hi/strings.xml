@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">सेटिंग्स</string>
+    <string name="l10n_001" formatted="false">गेम मोड</string>
+    <string name="l10n_002" formatted="false">एक मैच चलाओ</string>
+    <string name="l10n_003" formatted="false">5 पेनल्टी किक लें</string>
+    <string name="l10n_004" formatted="false">स्तर के आँकड़े</string>
+    <string name="l10n_005" formatted="false">सभी देखें</string>
+    <string name="l10n_006" formatted="false">स्तर चुनें</string>
+    <string name="l10n_007" formatted="false">माचिस</string>
+    <string name="l10n_008" formatted="false">जीतता है</string>
+    <string name="l10n_009" formatted="false">गोल किये गये</string>
+    <string name="l10n_010" formatted="false">पेनाल्टी किक</string>
+    <string name="l10n_011" formatted="false">वापस</string>
+    <string name="l10n_012" formatted="false">गोपनीयता नीति</string>
+    <string name="l10n_013" formatted="false">गोपनीयता</string>
+    <string name="l10n_014" formatted="false">स्तर</string>
+    <string name="l10n_015" formatted="false">चयनित</string>
+    <string name="l10n_016" formatted="false">स्तर चुनें</string>
+    <string name="l10n_017" formatted="false">फुटबॉल मैच अनुकरण</string>
+    <string name="l10n_018" formatted="false">जीत दर</string>
+    <string name="l10n_019" formatted="false">खींचता है</string>
+    <string name="l10n_020" formatted="false">मैच में हार</string>
+    <string name="l10n_021" formatted="false">मैच खेले गए</string>
+    <string name="l10n_022" formatted="false">गोल किये गये</string>
+    <string name="l10n_023" formatted="false">लक्ष्य स्वीकार किये गये</string>
+    <string name="l10n_024" formatted="false">बिना कोई गोल खाए मैच</string>
+    <string name="l10n_025" formatted="false">गोल पर शॉट</string>
+    <string name="l10n_026" formatted="false">औसत कब्ज़ा</string>
+    <string name="l10n_027" formatted="false">स्कोर किया</string>
+    <string name="l10n_028" formatted="false">गोलकीपर द्वारा बचाया गया</string>
+    <string name="l10n_029" formatted="false">लक्ष्य चूक गया</string>
+    <string name="l10n_030" formatted="false">राउंड खेले गए</string>
+    <string name="l10n_031" formatted="false">पेनल्टी किक ली गई</string>
+    <string name="l10n_032" formatted="false">सर्वोत्तम दौर</string>
+    <string name="l10n_033" formatted="false">बिल्कुल सही दौर</string>
+    <string name="l10n_034" formatted="false">इतिहास</string>
+    <string name="l10n_035" formatted="false">सब</string>
+    <string name="l10n_036" formatted="false">अभी तक कोई परिणाम नहीं</string>
+    <string name="l10n_037" formatted="false">अपने परिणाम यहां देखने के लिए गेम समाप्त करें।</string>
+    <string name="l10n_038" formatted="false">अभी खेलें</string>
+    <string name="l10n_039" formatted="false">प्रतिद्वंद्वी</string>
+    <string name="l10n_040" formatted="false">कब्ज़ा</string>
+    <string name="l10n_041" formatted="false">पतन</string>
+    <string name="l10n_042" formatted="false">विवरण</string>
+    <string name="l10n_043" formatted="false">गति का मिलान करें</string>
+    <string name="l10n_044" formatted="false">हैप्टिक फीडबैक</string>
+    <string name="l10n_045" formatted="false">प्रत्येक शॉट और गोल को महसूस करें।</string>
+    <string name="l10n_046" formatted="false">कैसे खेलें</string>
+    <string name="l10n_047" formatted="false">90 मिनट के लिए स्ट्राइकरों को प्रबंधित करें। अंतराल छोड़ने की कीमत पर मौके बनाने के लिए हमला करें, या अपनी बढ़त की रक्षा के लिए बचाव करें। किसी भी समय रणनीति बदलें.</string>
+    <string name="l10n_048" formatted="false">लक्ष्य के अंदर टैप करें या निशाना लगाने के लिए खींचें और शूट करने के लिए छोड़ें। कीपर पर नजर रखें और खुले हिस्से पर निशाना साधें। आपको प्रति राउंड पांच शॉट मिलते हैं।</string>
+    <string name="l10n_049" formatted="false">स्तर डेटा</string>
+    <string name="l10n_050" formatted="false">इस स्तर के सभी परिणाम स्थायी रूप से हटा दिए जाएंगे।</string>
+    <string name="l10n_051" formatted="false">रीसेट करें</string>
+    <string name="l10n_052" formatted="false">रद्द करें</string>
+    <string name="l10n_053" formatted="false">फुटबॉल गोल पर निशाना लगाओ</string>
+    <string name="l10n_054" formatted="false">गेंद को बाईं ओर किक करें</string>
+    <string name="l10n_055" formatted="false">गेंद को केंद्र की ओर किक करें</string>
+    <string name="l10n_056" formatted="false">गेंद को दाईं ओर किक करें</string>
+    <string name="l10n_057" formatted="false">गेंद को किक करने के लिए गोल पर टैप करें</string>
+    <string name="l10n_058" formatted="false">या निशाना लगाने के लिए खींचें और गोली चलाने के लिए छोड़ें।</string>
+    <string name="l10n_059" formatted="false">बिल्कुल सही दौर</string>
+    <string name="l10n_060" formatted="false">गोल पूरा</string>
+    <string name="l10n_061" formatted="false">रूपांतरण</string>
+    <string name="l10n_062" formatted="false">स्तर सर्वोत्तम</string>
+    <string name="l10n_063" formatted="false">शॉट मानचित्र</string>
+    <string name="l10n_064" formatted="false">गति बदलें</string>
+    <string name="l10n_065" formatted="false">गोल पर शॉट</string>
+    <string name="l10n_066" formatted="false">गोल पर शॉट</string>
+    <string name="l10n_067" formatted="false">गोलकीपर बचाता है</string>
+    <string name="l10n_068" formatted="false">टीम रणनीति</string>
+    <string name="l10n_069" formatted="false">आगे बढ़ें और पलटवार का जोखिम उठाएं।</string>
+    <string name="l10n_070" formatted="false">कॉम्पैक्ट रहें और दोनों तरफ संभावनाएं सीमित करें।</string>
+    <string name="l10n_071" formatted="false">स्कोरिंग अवसरों और रक्षात्मक कवर को संतुलित करें।</string>
+    <string name="l10n_072" formatted="false">मैच रोकें</string>
+    <string name="l10n_073" formatted="false">मैच प्रारंभ करें</string>
+    <string name="l10n_074" formatted="false">मैच फिर से शुरू करें</string>
+    <string name="l10n_075" formatted="false">खेलते रहो</string>
+    <string name="l10n_076" formatted="false">छोड़ो</string>
+    <string name="l10n_077" formatted="false">फिर से खेलें</string>
+    <string name="l10n_078" formatted="false">घर वापस</string>
+    <string name="l10n_079" formatted="false">स्ट्राइकर</string>
+    <string name="l10n_080" formatted="false">मैच ख़त्म</string>
+    <string name="l10n_081" formatted="false">सेवा तक पहुंचने में असमर्थ</string>
+    <string name="l10n_082" formatted="false">अपना कनेक्शन जांचें और पुनः प्रयास करें। सेवा अस्थायी रूप से ऑफ़लाइन हो सकती है.</string>
+    <string name="l10n_083" formatted="false">पुनः प्रयास करें</string>
+    <string name="l10n_084" formatted="false">एमराल्ड पार्क</string>
+    <string name="l10n_085" formatted="false">नौसिखिया</string>
+    <string name="l10n_086" formatted="false">रोवर्स</string>
+    <string name="l10n_087" formatted="false">अज़ूर खाड़ी</string>
+    <string name="l10n_088" formatted="false">कुशल</string>
+    <string name="l10n_089" formatted="false">शार्क</string>
+    <string name="l10n_090" formatted="false">सूर्यास्त रिज</string>
+    <string name="l10n_091" formatted="false">प्रो</string>
+    <string name="l10n_092" formatted="false">ज्वाला</string>
+    <string name="l10n_093" formatted="false">बैंगनी चोटी</string>
+    <string name="l10n_094" formatted="false">संभ्रांत</string>
+    <string name="l10n_095" formatted="false">रॉयल्स</string>
+    <string name="l10n_096" formatted="false">बचाव करें</string>
+    <string name="l10n_097" formatted="false">संतुलित</string>
+    <string name="l10n_098" formatted="false">हमला</string>
+    <string name="l10n_099" formatted="false">आरंभ करने के लिए एक युक्ति चुनें</string>
+    <string name="l10n_100" formatted="false">आधा समय</string>
+    <string name="l10n_101" formatted="false">विजय</string>
+    <string name="l10n_102" formatted="false">हार</string>
+    <string name="l10n_103" formatted="false">ड्रा</string>
+    <string name="l10n_104" formatted="false">गोल हो गया!</string>
+    <string name="l10n_105" formatted="false">स्तर 987654321</string>
+    <string name="l10n_106" formatted="false">987654321 के लिए स्पष्ट मैच और पेनल्टी परिणाम। आपके अन्य स्तर अपरिवर्तित रहेंगे।</string>
+    <string name="l10n_107" formatted="false">987654321 रीसेट करें</string>
+    <string name="l10n_108" formatted="false">987654321 रीसेट करें\?</string>
+    <string name="l10n_109" formatted="false">यह मैच छोड़ें\?</string>
+    <string name="l10n_110" formatted="false">यह दौर छोड़ें\?</string>
+    <string name="l10n_111" formatted="false">यह अधूरा मैच आपके आँकड़ों में नहीं गिना जाएगा।</string>
+    <string name="l10n_112" formatted="false">यह अधूरा दौर आपके आँकड़ों में नहीं गिना जाएगा।</string>
+    <string name="l10n_113" formatted="false">लाइव 987654321′</string>
+    <string name="l10n_114" formatted="false">रोका गया 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% अंक प्राप्त हुए</string>
+    <string name="l10n_116" formatted="false">987654321 आगे बढ़ाएँ</string>
+    <string name="l10n_117" formatted="false">987654321 एक कोना जीतो</string>
+    <string name="l10n_118" formatted="false">987654321 पंख तोड़ो</string>
+    <string name="l10n_119" formatted="false">987654321 ऊंचा दबाएँ</string>
+    <string name="l10n_120" formatted="false">987654321 के लिए लक्ष्य!</string>
+    <string name="l10n_121" formatted="false">987654321 शॉट बचाया गया</string>
+    <string name="l10n_122" formatted="false">987654321 शूट वाइड</string>
+    <string name="l10n_123" formatted="false">फ़ाइल डाउनलोड हो रही है...</string>
+    <string name="l10n_124" formatted="false">डाउनलोड प्रारंभ: 987654321</string>
+    <string name="l10n_125" formatted="false">डाउनलोड विफल रहा</string>
+    <string name="l10n_126" formatted="false">फ़ाइल प्रबंधक नहीं मिला</string>
+    <string name="l10n_127" formatted="false">इस फ़ाइल को सहेजने के लिए संग्रहण अनुमति की आवश्यकता है</string>
+    <string name="l10n_128" formatted="false">घर</string>
+    <string name="l10n_129" formatted="false">सांख्यिकी</string>
+</resources>

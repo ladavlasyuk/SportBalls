@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="l10n_000" formatted="false">设置</string>
+    <string name="l10n_001" formatted="false">游戏模式</string>
+    <string name="l10n_002" formatted="false">进行一场比赛</string>
+    <string name="l10n_003" formatted="false">罚5个点球</string>
+    <string name="l10n_004" formatted="false">等级统计</string>
+    <string name="l10n_005" formatted="false">查看全部</string>
+    <string name="l10n_006" formatted="false">选择级别</string>
+    <string name="l10n_007" formatted="false">火柴</string>
+    <string name="l10n_008" formatted="false">胜利</string>
+    <string name="l10n_009" formatted="false">进球数</string>
+    <string name="l10n_010" formatted="false">点球</string>
+    <string name="l10n_011" formatted="false">返回</string>
+    <string name="l10n_012" formatted="false">隐私政策</string>
+    <string name="l10n_013" formatted="false">隐私</string>
+    <string name="l10n_014" formatted="false">级别</string>
+    <string name="l10n_015" formatted="false">已选择</string>
+    <string name="l10n_016" formatted="false">选择级别</string>
+    <string name="l10n_017" formatted="false">足球比赛模拟</string>
+    <string name="l10n_018" formatted="false">胜率</string>
+    <string name="l10n_019" formatted="false">抽奖</string>
+    <string name="l10n_020" formatted="false">比赛失利</string>
+    <string name="l10n_021" formatted="false">比赛次数</string>
+    <string name="l10n_022" formatted="false">进球数</string>
+    <string name="l10n_023" formatted="false">失球数</string>
+    <string name="l10n_024" formatted="false">比赛不失球</string>
+    <string name="l10n_025" formatted="false">射门</string>
+    <string name="l10n_026" formatted="false">平均控球率</string>
+    <string name="l10n_027" formatted="false">得分</string>
+    <string name="l10n_028" formatted="false">被守门员扑出</string>
+    <string name="l10n_029" formatted="false">错过了目标</string>
+    <string name="l10n_030" formatted="false">已打轮数</string>
+    <string name="l10n_031" formatted="false">罚球数</string>
+    <string name="l10n_032" formatted="false">最佳回合</string>
+    <string name="l10n_033" formatted="false">完美回合</string>
+    <string name="l10n_034" formatted="false">历史</string>
+    <string name="l10n_035" formatted="false">全部</string>
+    <string name="l10n_036" formatted="false">还没有结果</string>
+    <string name="l10n_037" formatted="false">完成游戏即可在此处查看您的结果。</string>
+    <string name="l10n_038" formatted="false">立即播放</string>
+    <string name="l10n_039" formatted="false">对手</string>
+    <string name="l10n_040" formatted="false">占有</string>
+    <string name="l10n_041" formatted="false">崩溃</string>
+    <string name="l10n_042" formatted="false">详情</string>
+    <string name="l10n_043" formatted="false">匹配速度</string>
+    <string name="l10n_044" formatted="false">触觉反馈</string>
+    <string name="l10n_045" formatted="false">感受每一次射门和进球。</string>
+    <string name="l10n_046" formatted="false">怎么玩</string>
+    <string name="l10n_047" formatted="false">管理前锋 90 分钟。进攻是为了创造机会，但要留下差距，而防守则是为了保护领先优势。随时改变策略。</string>
+    <string name="l10n_048" formatted="false">点击球门内部或拖动以瞄准并释放以射门。观察守门员并瞄准空位。每轮你有五次射击机会。</string>
+    <string name="l10n_049" formatted="false">水平数据</string>
+    <string name="l10n_050" formatted="false">该级别的所有结果都将被永久删除。</string>
+    <string name="l10n_051" formatted="false">重置</string>
+    <string name="l10n_052" formatted="false">取消</string>
+    <string name="l10n_053" formatted="false">瞄准足球目标</string>
+    <string name="l10n_054" formatted="false">把球踢到左边</string>
+    <string name="l10n_055" formatted="false">将球踢到中心</string>
+    <string name="l10n_056" formatted="false">把球踢到右边</string>
+    <string name="l10n_057" formatted="false">点击球门即可踢球</string>
+    <string name="l10n_058" formatted="false">或者拖动瞄准并松开进行射击。</string>
+    <string name="l10n_059" formatted="false">完美的圆形</string>
+    <string name="l10n_060" formatted="false">回合完成</string>
+    <string name="l10n_061" formatted="false">转换</string>
+    <string name="l10n_062" formatted="false">水平最佳</string>
+    <string name="l10n_063" formatted="false">拍摄图</string>
+    <string name="l10n_064" formatted="false">改变速度</string>
+    <string name="l10n_065" formatted="false">射门</string>
+    <string name="l10n_066" formatted="false">射门</string>
+    <string name="l10n_067" formatted="false">守门员扑救</string>
+    <string name="l10n_068" formatted="false">团队战术</string>
+    <string name="l10n_069" formatted="false">向前推进并冒着反击的风险。</string>
+    <string name="l10n_070" formatted="false">保持紧凑并限制双方的机会。</string>
+    <string name="l10n_071" formatted="false">平衡得分机会和防守掩护。</string>
+    <string name="l10n_072" formatted="false">暂停比赛</string>
+    <string name="l10n_073" formatted="false">开始比赛</string>
+    <string name="l10n_074" formatted="false">恢复比赛</string>
+    <string name="l10n_075" formatted="false">继续玩</string>
+    <string name="l10n_076" formatted="false">离开</string>
+    <string name="l10n_077" formatted="false">再玩一次</string>
+    <string name="l10n_078" formatted="false">回到家</string>
+    <string name="l10n_079" formatted="false">前锋</string>
+    <string name="l10n_080" formatted="false">比赛结束</string>
+    <string name="l10n_081" formatted="false">无法访问服务</string>
+    <string name="l10n_082" formatted="false">检查您的连接并重试。该服务可能会暂时离线。</string>
+    <string name="l10n_083" formatted="false">再试一次</string>
+    <string name="l10n_084" formatted="false">翡翠公园</string>
+    <string name="l10n_085" formatted="false">新秀</string>
+    <string name="l10n_086" formatted="false">流浪者队</string>
+    <string name="l10n_087" formatted="false">蔚蓝湾</string>
+    <string name="l10n_088" formatted="false">熟练</string>
+    <string name="l10n_089" formatted="false">鲨鱼</string>
+    <string name="l10n_090" formatted="false">日落岭</string>
+    <string name="l10n_091" formatted="false">专业版</string>
+    <string name="l10n_092" formatted="false">火焰</string>
+    <string name="l10n_093" formatted="false">紫峰</string>
+    <string name="l10n_094" formatted="false">精英</string>
+    <string name="l10n_095" formatted="false">皇家队</string>
+    <string name="l10n_096" formatted="false">保卫</string>
+    <string name="l10n_097" formatted="false">平衡</string>
+    <string name="l10n_098" formatted="false">攻击</string>
+    <string name="l10n_099" formatted="false">选择一种策略开始</string>
+    <string name="l10n_100" formatted="false">半场休息</string>
+    <string name="l10n_101" formatted="false">胜利</string>
+    <string name="l10n_102" formatted="false">失败</string>
+    <string name="l10n_103" formatted="false">抽奖</string>
+    <string name="l10n_104" formatted="false">进球了！</string>
+    <string name="l10n_105" formatted="false">级别 987654321</string>
+    <string name="l10n_106" formatted="false">清除 987654321 的比赛和处罚结果。您的其他级别将保持不变。</string>
+    <string name="l10n_107" formatted="false">重置 987654321</string>
+    <string name="l10n_108" formatted="false">重置987654321？</string>
+    <string name="l10n_109" formatted="false">离开这场比赛吗？</string>
+    <string name="l10n_110" formatted="false">离开这一轮？</string>
+    <string name="l10n_111" formatted="false">这场未完成的比赛不会计入您的统计数据。</string>
+    <string name="l10n_112" formatted="false">此未完成的回合不会计入您的统计数据。</string>
+    <string name="l10n_113" formatted="false">直播987654321′</string>
+    <string name="l10n_114" formatted="false">暂停 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% 已得分</string>
+    <string name="l10n_116" formatted="false">987654321 转发</string>
+    <string name="l10n_117" formatted="false">987654321 赢得角球</string>
+    <string name="l10n_118" formatted="false">987654321 断翼</string>
+    <string name="l10n_119" formatted="false">987654321 按高</string>
+    <string name="l10n_120" formatted="false">目标987654321！</string>
+    <string name="l10n_121" formatted="false">987654321 镜头已保存</string>
+    <string name="l10n_122" formatted="false">987654321 拍摄广角</string>
+    <string name="l10n_123" formatted="false">正在下载文件...</string>
+    <string name="l10n_124" formatted="false">下载开始：987654321</string>
+    <string name="l10n_125" formatted="false">下载失败</string>
+    <string name="l10n_126" formatted="false">找不到文件管理器</string>
+    <string name="l10n_127" formatted="false">需要存储权限才能保存此文件</string>
+    <string name="l10n_128" formatted="false">首页</string>
+    <string name="l10n_129" formatted="false">统计数据</string>
+</resources>

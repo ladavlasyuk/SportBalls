@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sport</string>
+    <string name="l10n_000" formatted="false">Настройки</string>
+    <string name="l10n_001" formatted="false">Режимы игры</string>
+    <string name="l10n_002" formatted="false">Запустить матч</string>
+    <string name="l10n_003" formatted="false">Пробейте 5 ударов</string>
+    <string name="l10n_004" formatted="false">Статистика уровня</string>
+    <string name="l10n_005" formatted="false">Посмотреть все</string>
+    <string name="l10n_006" formatted="false">Выберите уровень</string>
+    <string name="l10n_007" formatted="false">Матчи</string>
+    <string name="l10n_008" formatted="false">Победы</string>
+    <string name="l10n_009" formatted="false">Голы</string>
+    <string name="l10n_010" formatted="false">Пенальти</string>
+    <string name="l10n_011" formatted="false">Назад</string>
+    <string name="l10n_012" formatted="false">Политика конфиденциальности</string>
+    <string name="l10n_013" formatted="false">Конфиденциальность</string>
+    <string name="l10n_014" formatted="false">Уровни</string>
+    <string name="l10n_015" formatted="false">Выбрано</string>
+    <string name="l10n_016" formatted="false">Выберите уровень</string>
+    <string name="l10n_017" formatted="false">Симулятор матча</string>
+    <string name="l10n_018" formatted="false">Процент побед</string>
+    <string name="l10n_019" formatted="false">Ничьи</string>
+    <string name="l10n_020" formatted="false">Поражения</string>
+    <string name="l10n_021" formatted="false">Сыграно матчей</string>
+    <string name="l10n_022" formatted="false">Забитые голы</string>
+    <string name="l10n_023" formatted="false">Пропущенные голы</string>
+    <string name="l10n_024" formatted="false">Матчи без пропущенных голов</string>
+    <string name="l10n_025" formatted="false">Удары в створ</string>
+    <string name="l10n_026" formatted="false">Среднее владение</string>
+    <string name="l10n_027" formatted="false">Забито</string>
+    <string name="l10n_028" formatted="false">Отбито</string>
+    <string name="l10n_029" formatted="false">Мимо ворот</string>
+    <string name="l10n_030" formatted="false">Сыграно раундов</string>
+    <string name="l10n_031" formatted="false">Пробито пенальти</string>
+    <string name="l10n_032" formatted="false">Лучший раунд</string>
+    <string name="l10n_033" formatted="false">Идеальные раунды</string>
+    <string name="l10n_034" formatted="false">История</string>
+    <string name="l10n_035" formatted="false">Все</string>
+    <string name="l10n_036" formatted="false">Пока нет результатов</string>
+    <string name="l10n_037" formatted="false">Завершите игру, чтобы увидеть свои результаты здесь.</string>
+    <string name="l10n_038" formatted="false">Играть сейчас</string>
+    <string name="l10n_039" formatted="false">Противник</string>
+    <string name="l10n_040" formatted="false">Владение</string>
+    <string name="l10n_041" formatted="false">Свернуть</string>
+    <string name="l10n_042" formatted="false">Подробности</string>
+    <string name="l10n_043" formatted="false">Скорость матча</string>
+    <string name="l10n_044" formatted="false">Тактильная обратная связь</string>
+    <string name="l10n_045" formatted="false">Почувствуйте каждый удар и гол.</string>
+    <string name="l10n_046" formatted="false">Как играть</string>
+    <string name="l10n_047" formatted="false">Управляйте командой «Страйкерс» 90 минут. Атакуйте, чтобы создавать моменты, рискуя оставить свободные зоны, или защищайтесь, чтобы удержать преимущество. Меняйте тактику в любой момент.</string>
+    <string name="l10n_048" formatted="false">Коснитесь ворот или проведите пальцем, чтобы прицелиться, и отпустите, чтобы ударить. Следите за вратарём и цельтесь в свободную часть ворот. В каждом раунде у вас пять ударов.</string>
+    <string name="l10n_049" formatted="false">Данные уровня</string>
+    <string name="l10n_050" formatted="false">Все результаты для этого уровня будут удалены без возможности восстановления.</string>
+    <string name="l10n_051" formatted="false">Сброс</string>
+    <string name="l10n_052" formatted="false">Отмена</string>
+    <string name="l10n_053" formatted="false">Прицельтесь в ворота</string>
+    <string name="l10n_054" formatted="false">Удар влево</string>
+    <string name="l10n_055" formatted="false">Удар по центру</string>
+    <string name="l10n_056" formatted="false">Удар вправо</string>
+    <string name="l10n_057" formatted="false">Коснитесь ворот, чтобы ударить</string>
+    <string name="l10n_058" formatted="false">Или проведите пальцем, чтобы прицелиться, и отпустите для удара.</string>
+    <string name="l10n_059" formatted="false">Идеальный раунд</string>
+    <string name="l10n_060" formatted="false">Раунд завершен</string>
+    <string name="l10n_061" formatted="false">Реализация</string>
+    <string name="l10n_062" formatted="false">Рекорд уровня</string>
+    <string name="l10n_063" formatted="false">Карта ударов</string>
+    <string name="l10n_064" formatted="false">Изменить скорость</string>
+    <string name="l10n_065" formatted="false">Удары</string>
+    <string name="l10n_066" formatted="false">В створ</string>
+    <string name="l10n_067" formatted="false">Сейвы</string>
+    <string name="l10n_068" formatted="false">Командная тактика</string>
+    <string name="l10n_069" formatted="false">Идите вперёд, рискуя пропустить контратаку.</string>
+    <string name="l10n_070" formatted="false">Держите оборону и ограничивайте моменты с обеих сторон.</string>
+    <string name="l10n_071" formatted="false">Соблюдайте баланс между атакой и обороной.</string>
+    <string name="l10n_072" formatted="false">Приостановить матч</string>
+    <string name="l10n_073" formatted="false">Начать матч</string>
+    <string name="l10n_074" formatted="false">Возобновить матч</string>
+    <string name="l10n_075" formatted="false">Продолжить игру</string>
+    <string name="l10n_076" formatted="false">Уйти</string>
+    <string name="l10n_077" formatted="false">Играть снова</string>
+    <string name="l10n_078" formatted="false">На главный экран</string>
+    <string name="l10n_079" formatted="false">Страйкерс</string>
+    <string name="l10n_080" formatted="false">МАТЧ ОКОНЧЕН</string>
+    <string name="l10n_081" formatted="false">Не удалось связаться с сервисом</string>
+    <string name="l10n_082" formatted="false">Проверьте подключение и повторите попытку. Сервис может быть временно отключен.</string>
+    <string name="l10n_083" formatted="false">Попробуйте еще раз</string>
+    <string name="l10n_084" formatted="false">Изумрудный парк</string>
+    <string name="l10n_085" formatted="false">Новичок</string>
+    <string name="l10n_086" formatted="false">Роверс</string>
+    <string name="l10n_087" formatted="false">Лазурный залив</string>
+    <string name="l10n_088" formatted="false">Опытный</string>
+    <string name="l10n_089" formatted="false">Акулы</string>
+    <string name="l10n_090" formatted="false">Сансет Ридж</string>
+    <string name="l10n_091" formatted="false">Профи</string>
+    <string name="l10n_092" formatted="false">Блейз</string>
+    <string name="l10n_093" formatted="false">Фиолетовый Пик</string>
+    <string name="l10n_094" formatted="false">Элита</string>
+    <string name="l10n_095" formatted="false">Роялс</string>
+    <string name="l10n_096" formatted="false">Защита</string>
+    <string name="l10n_097" formatted="false">Баланс</string>
+    <string name="l10n_098" formatted="false">Атака</string>
+    <string name="l10n_099" formatted="false">Выберите тактику, чтобы начать</string>
+    <string name="l10n_100" formatted="false">Перерыв</string>
+    <string name="l10n_101" formatted="false">Победа</string>
+    <string name="l10n_102" formatted="false">Поражение</string>
+    <string name="l10n_103" formatted="false">Ничья</string>
+    <string name="l10n_104" formatted="false">Гол!</string>
+    <string name="l10n_105" formatted="false">УРОВЕНЬ 987654321</string>
+    <string name="l10n_106" formatted="false">Очистить результаты матчей и пенальти для 987654321. Остальные ваши уровни останутся неизменными.</string>
+    <string name="l10n_107" formatted="false">Сбросить 987654321</string>
+    <string name="l10n_108" formatted="false">Сбросить 987654321\?</string>
+    <string name="l10n_109" formatted="false">Покинуть этот матч\?</string>
+    <string name="l10n_110" formatted="false">Покинуть этот раунд\?</string>
+    <string name="l10n_111" formatted="false">Этот незавершенный матч не будет учитываться в вашей статистике.</string>
+    <string name="l10n_112" formatted="false">Этот незавершенный раунд не будет учитываться в вашей статистике.</string>
+    <string name="l10n_113" formatted="false">МАТЧ 987654321′</string>
+    <string name="l10n_114" formatted="false">ПАУЗА 987654321′</string>
+    <string name="l10n_115" formatted="false">Забито: 987654321%</string>
+    <string name="l10n_116" formatted="false">987654321 идут вперёд</string>
+    <string name="l10n_117" formatted="false">987654321 зарабатывают угловой</string>
+    <string name="l10n_118" formatted="false">987654321 прорываются по флангу</string>
+    <string name="l10n_119" formatted="false">987654321 высоко прессингуют</string>
+    <string name="l10n_120" formatted="false">Гол команды 987654321!</string>
+    <string name="l10n_121" formatted="false">Удар команды 987654321 отражён</string>
+    <string name="l10n_122" formatted="false">987654321 бьют мимо ворот</string>
+    <string name="l10n_123" formatted="false">Загрузка файла...</string>
+    <string name="l10n_124" formatted="false">Загрузка началась: 987654321</string>
+    <string name="l10n_125" formatted="false">Загрузка не удалась</string>
+    <string name="l10n_126" formatted="false">Файловый менеджер не найден</string>
+    <string name="l10n_127" formatted="false">Для сохранения этого файла требуется разрешение на хранение</string>
+    <string name="l10n_128" formatted="false">Главная</string>
+    <string name="l10n_129" formatted="false">Статистика</string>
+</resources>

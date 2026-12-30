@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spor Topları</string>
+    <string name="l10n_000" formatted="false">Ayarlar</string>
+    <string name="l10n_001" formatted="false">Oyun modları</string>
+    <string name="l10n_002" formatted="false">Bir maç çalıştırın</string>
+    <string name="l10n_003" formatted="false">5 penaltı vuruşu yapın</string>
+    <string name="l10n_004" formatted="false">Seviye istatistikleri</string>
+    <string name="l10n_005" formatted="false">Tümünü görüntüle</string>
+    <string name="l10n_006" formatted="false">Seviye seçin</string>
+    <string name="l10n_007" formatted="false">Maçlar</string>
+    <string name="l10n_008" formatted="false">galibiyet</string>
+    <string name="l10n_009" formatted="false">Atılan goller</string>
+    <string name="l10n_010" formatted="false">Penaltı vuruşları</string>
+    <string name="l10n_011" formatted="false">Geri</string>
+    <string name="l10n_012" formatted="false">Gizlilik Politikası</string>
+    <string name="l10n_013" formatted="false">Gizlilik</string>
+    <string name="l10n_014" formatted="false">Seviyeler</string>
+    <string name="l10n_015" formatted="false">Seçildi</string>
+    <string name="l10n_016" formatted="false">Seviye seçin</string>
+    <string name="l10n_017" formatted="false">Futbol maçı simülasyonu</string>
+    <string name="l10n_018" formatted="false">Kazanma oranı</string>
+    <string name="l10n_019" formatted="false">Beraberlik</string>
+    <string name="l10n_020" formatted="false">Maç yenilgileri</string>
+    <string name="l10n_021" formatted="false">Oynanan maçlar</string>
+    <string name="l10n_022" formatted="false">Atılan goller</string>
+    <string name="l10n_023" formatted="false">Yenilen goller</string>
+    <string name="l10n_024" formatted="false">Gol yemeden maçlar</string>
+    <string name="l10n_025" formatted="false">Kaleye şutlar</string>
+    <string name="l10n_026" formatted="false">Ortalama topa sahip olma</string>
+    <string name="l10n_027" formatted="false">Puanlandı</string>
+    <string name="l10n_028" formatted="false">Kaleci kurtardı</string>
+    <string name="l10n_029" formatted="false">Golü kaçırdım</string>
+    <string name="l10n_030" formatted="false">Oynanan turlar</string>
+    <string name="l10n_031" formatted="false">Penaltı vuruşları yapıldı</string>
+    <string name="l10n_032" formatted="false">En iyi tur</string>
+    <string name="l10n_033" formatted="false">Mükemmel turlar</string>
+    <string name="l10n_034" formatted="false">Tarih</string>
+    <string name="l10n_035" formatted="false">Hepsi</string>
+    <string name="l10n_036" formatted="false">Henüz sonuç yok</string>
+    <string name="l10n_037" formatted="false">Sonuçlarınızı burada görmek için bir oyunu bitirin.</string>
+    <string name="l10n_038" formatted="false">Şimdi oyna</string>
+    <string name="l10n_039" formatted="false">Rakip</string>
+    <string name="l10n_040" formatted="false">Topa sahip olma</string>
+    <string name="l10n_041" formatted="false">Daralt</string>
+    <string name="l10n_042" formatted="false">Ayrıntılar</string>
+    <string name="l10n_043" formatted="false">Maç hızı</string>
+    <string name="l10n_044" formatted="false">Dokunsal geribildirim</string>
+    <string name="l10n_045" formatted="false">Her şutu ve golü hissedin.</string>
+    <string name="l10n_046" formatted="false">Nasıl oynanır</string>
+    <string name="l10n_047" formatted="false">Strikers\'ı 90 dakika boyunca yönetin. Boşluk bırakma pahasına şans yaratmak için saldırın veya liderliğinizi korumak için savunma yapın. Taktiklerinizi istediğiniz zaman değiştirin.</string>
+    <string name="l10n_048" formatted="false">Hedefin içine dokunun veya nişan almak için sürükleyin ve ateş etmek için bırakın. Kaleciyi izleyin ve açık tarafı hedefleyin. Her turda beş atış hakkınız var.</string>
+    <string name="l10n_049" formatted="false">Seviye verileri</string>
+    <string name="l10n_050" formatted="false">Bu seviyeye ait tüm sonuçlar kalıcı olarak silinecektir.</string>
+    <string name="l10n_051" formatted="false">Sıfırla</string>
+    <string name="l10n_052" formatted="false">İptal</string>
+    <string name="l10n_053" formatted="false">Futbol kalesine nişan al</string>
+    <string name="l10n_054" formatted="false">Topu sola doğru vur</string>
+    <string name="l10n_055" formatted="false">Topu merkeze doğru vurun</string>
+    <string name="l10n_056" formatted="false">Topu sağa doğru vurun</string>
+    <string name="l10n_057" formatted="false">Topa vurmak için kaleye dokunun</string>
+    <string name="l10n_058" formatted="false">Veya nişan almak için sürükleyin ve ateş etmek için bırakın.</string>
+    <string name="l10n_059" formatted="false">Mükemmel tur</string>
+    <string name="l10n_060" formatted="false">Tur tamamlandı</string>
+    <string name="l10n_061" formatted="false">Dönüşüm</string>
+    <string name="l10n_062" formatted="false">En iyi seviye</string>
+    <string name="l10n_063" formatted="false">Haritayı vurdu</string>
+    <string name="l10n_064" formatted="false">Hızı değiştir</string>
+    <string name="l10n_065" formatted="false">Kaleye şut</string>
+    <string name="l10n_066" formatted="false">Kaleye şutlar</string>
+    <string name="l10n_067" formatted="false">Kaleci kurtarıyor</string>
+    <string name="l10n_068" formatted="false">Takım taktikleri</string>
+    <string name="l10n_069" formatted="false">İleriye doğru ilerleyin ve karşı saldırı riskini alın.</string>
+    <string name="l10n_070" formatted="false">Kompakt kalın ve her iki tarafın şansını sınırlayın.</string>
+    <string name="l10n_071" formatted="false">Gol atma şansını ve savunma korumasını dengeleyin.</string>
+    <string name="l10n_072" formatted="false">Maçı duraklat</string>
+    <string name="l10n_073" formatted="false">Maçı başlat</string>
+    <string name="l10n_074" formatted="false">Maça devam et</string>
+    <string name="l10n_075" formatted="false">Oynamaya devam et</string>
+    <string name="l10n_076" formatted="false">Ayrıl</string>
+    <string name="l10n_077" formatted="false">Tekrar oyna</string>
+    <string name="l10n_078" formatted="false">Eve dön</string>
+    <string name="l10n_079" formatted="false">Forvetler</string>
+    <string name="l10n_080" formatted="false">MAÇ BİTTİ</string>
+    <string name="l10n_081" formatted="false">Servise ulaşılamıyor</string>
+    <string name="l10n_082" formatted="false">Bağlantınızı kontrol edip tekrar deneyin. Hizmet geçici olarak çevrimdışı olabilir.</string>
+    <string name="l10n_083" formatted="false">Tekrar dene</string>
+    <string name="l10n_084" formatted="false">Zümrüt Parkı</string>
+    <string name="l10n_085" formatted="false">Çaylak</string>
+    <string name="l10n_086" formatted="false">Rover\'lar</string>
+    <string name="l10n_087" formatted="false">Azure Körfezi</string>
+    <string name="l10n_088" formatted="false">yetenekli</string>
+    <string name="l10n_089" formatted="false">Köpekbalıkları</string>
+    <string name="l10n_090" formatted="false">Gün Batımı Sırtı</string>
+    <string name="l10n_091" formatted="false">Profesyonel</string>
+    <string name="l10n_092" formatted="false">Alev</string>
+    <string name="l10n_093" formatted="false">Menekşe Zirvesi</string>
+    <string name="l10n_094" formatted="false">Elit</string>
+    <string name="l10n_095" formatted="false">Kraliyet ailesi</string>
+    <string name="l10n_096" formatted="false">Savunma</string>
+    <string name="l10n_097" formatted="false">Dengeli</string>
+    <string name="l10n_098" formatted="false">Saldırı</string>
+    <string name="l10n_099" formatted="false">Başlamak için bir taktik seçin</string>
+    <string name="l10n_100" formatted="false">İlk yarı</string>
+    <string name="l10n_101" formatted="false">Zafer</string>
+    <string name="l10n_102" formatted="false">Yenilgi</string>
+    <string name="l10n_103" formatted="false">Beraberlik</string>
+    <string name="l10n_104" formatted="false">Gol atıldı!</string>
+    <string name="l10n_105" formatted="false">SEVİYE 987654321</string>
+    <string name="l10n_106" formatted="false">987654321 için net maç ve penaltı sonuçları. Diğer seviyeleriniz değişmeden kalacak.</string>
+    <string name="l10n_107" formatted="false">987654321\'i sıfırla</string>
+    <string name="l10n_108" formatted="false">987654321 sıfırlansın mı\?</string>
+    <string name="l10n_109" formatted="false">Bu maçı bırakalım mı\?</string>
+    <string name="l10n_110" formatted="false">Bu turu bırakalım mı\?</string>
+    <string name="l10n_111" formatted="false">Bu tamamlanmamış maç, istatistiklerinize dahil edilmeyecektir.</string>
+    <string name="l10n_112" formatted="false">Bu tamamlanmamış tur, istatistiklerinize dahil edilmeyecektir.</string>
+    <string name="l10n_113" formatted="false">CANLI 987654321′</string>
+    <string name="l10n_114" formatted="false">DURAKLATILDI 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% puan</string>
+    <string name="l10n_116" formatted="false">987654321 ileri it</string>
+    <string name="l10n_117" formatted="false">987654321 korneri kazan</string>
+    <string name="l10n_118" formatted="false">987654321 kanadı kır</string>
+    <string name="l10n_119" formatted="false">987654321 yüksek basın</string>
+    <string name="l10n_120" formatted="false">987654321 için hedef!</string>
+    <string name="l10n_121" formatted="false">987654321 atış kaydedildi</string>
+    <string name="l10n_122" formatted="false">987654321 geniş çekim yapın</string>
+    <string name="l10n_123" formatted="false">Dosya indiriliyor...</string>
+    <string name="l10n_124" formatted="false">İndirme başladı: 987654321</string>
+    <string name="l10n_125" formatted="false">İndirme başarısız oldu</string>
+    <string name="l10n_126" formatted="false">Dosya yöneticisi bulunamadı</string>
+    <string name="l10n_127" formatted="false">Bu dosyayı kaydetmek için depolama izni gerekiyor</string>
+    <string name="l10n_128" formatted="false">Ana Sayfa</string>
+    <string name="l10n_129" formatted="false">İstatistikler</string>
+</resources>

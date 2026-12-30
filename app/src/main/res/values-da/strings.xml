@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sport Balls</string>
+    <string name="l10n_000" formatted="false">Indstillinger</string>
+    <string name="l10n_001" formatted="false">Spiltilstande</string>
+    <string name="l10n_002" formatted="false">Kør en kamp</string>
+    <string name="l10n_003" formatted="false">Tag 5 straffespark</string>
+    <string name="l10n_004" formatted="false">Niveaustatistik</string>
+    <string name="l10n_005" formatted="false">Se alle</string>
+    <string name="l10n_006" formatted="false">Vælg niveau</string>
+    <string name="l10n_007" formatted="false">Matcher</string>
+    <string name="l10n_008" formatted="false">Vinder</string>
+    <string name="l10n_009" formatted="false">Mål scoret</string>
+    <string name="l10n_010" formatted="false">Straffespark</string>
+    <string name="l10n_011" formatted="false">Tilbage</string>
+    <string name="l10n_012" formatted="false">Privatlivspolitik</string>
+    <string name="l10n_013" formatted="false">Privatliv</string>
+    <string name="l10n_014" formatted="false">Niveauer</string>
+    <string name="l10n_015" formatted="false">Valgt</string>
+    <string name="l10n_016" formatted="false">Vælg niveau</string>
+    <string name="l10n_017" formatted="false">Simulering af fodboldkampe</string>
+    <string name="l10n_018" formatted="false">Gevinst rate</string>
+    <string name="l10n_019" formatted="false">Tegner</string>
+    <string name="l10n_020" formatted="false">Kamp nederlag</string>
+    <string name="l10n_021" formatted="false">Spillede kampe</string>
+    <string name="l10n_022" formatted="false">Mål scoret</string>
+    <string name="l10n_023" formatted="false">Mål lukket ind</string>
+    <string name="l10n_024" formatted="false">Kampe uden at lukke mål ind</string>
+    <string name="l10n_025" formatted="false">Skud på mål</string>
+    <string name="l10n_026" formatted="false">Gennemsnitlig besiddelse</string>
+    <string name="l10n_027" formatted="false">Scorede</string>
+    <string name="l10n_028" formatted="false">Reddet af målmand</string>
+    <string name="l10n_029" formatted="false">Missede målet</string>
+    <string name="l10n_030" formatted="false">Spillede runder</string>
+    <string name="l10n_031" formatted="false">Straffespark taget</string>
+    <string name="l10n_032" formatted="false">Bedste runde</string>
+    <string name="l10n_033" formatted="false">Perfekte runder</string>
+    <string name="l10n_034" formatted="false">Historie</string>
+    <string name="l10n_035" formatted="false">Alle</string>
+    <string name="l10n_036" formatted="false">Ingen resultater endnu</string>
+    <string name="l10n_037" formatted="false">Afslut et spil for at se dine resultater her.</string>
+    <string name="l10n_038" formatted="false">Spil nu</string>
+    <string name="l10n_039" formatted="false">Modstander</string>
+    <string name="l10n_040" formatted="false">Besiddelse</string>
+    <string name="l10n_041" formatted="false">Kollaps</string>
+    <string name="l10n_042" formatted="false">Detaljer</string>
+    <string name="l10n_043" formatted="false">Match hastighed</string>
+    <string name="l10n_044" formatted="false">Haptisk feedback</string>
+    <string name="l10n_045" formatted="false">Mærk hvert skud og mål.</string>
+    <string name="l10n_046" formatted="false">Hvordan man spiller</string>
+    <string name="l10n_047" formatted="false">Administrer Strikers i 90 minutter. Angreb for at skabe chancer på bekostning af at efterlade huller, eller forsvar for at beskytte din føring. Skift taktik til enhver tid.</string>
+    <string name="l10n_048" formatted="false">Tryk inde i målet, eller træk for at sigte og slip for at skyde. Hold øje med målmanden og sigt efter den åbne side. Du får fem skud pr. runde.</string>
+    <string name="l10n_049" formatted="false">Niveau data</string>
+    <string name="l10n_050" formatted="false">Alle resultater for dette niveau slettes permanent.</string>
+    <string name="l10n_051" formatted="false">Nulstil</string>
+    <string name="l10n_052" formatted="false">Annuller</string>
+    <string name="l10n_053" formatted="false">Sigt mod fodboldmålet</string>
+    <string name="l10n_054" formatted="false">Sparke bolden til venstre</string>
+    <string name="l10n_055" formatted="false">Sparke bolden til midten</string>
+    <string name="l10n_056" formatted="false">Sparke bolden til højre</string>
+    <string name="l10n_057" formatted="false">Tryk på målet for at sparke bolden</string>
+    <string name="l10n_058" formatted="false">Eller træk for at sigte og slip for at skyde.</string>
+    <string name="l10n_059" formatted="false">Perfekt runde</string>
+    <string name="l10n_060" formatted="false">Runde færdig</string>
+    <string name="l10n_061" formatted="false">Konvertering</string>
+    <string name="l10n_062" formatted="false">Niveau bedst</string>
+    <string name="l10n_063" formatted="false">Skud kort</string>
+    <string name="l10n_064" formatted="false">Skift hastighed</string>
+    <string name="l10n_065" formatted="false">Skud på mål</string>
+    <string name="l10n_066" formatted="false">Skud på mål</string>
+    <string name="l10n_067" formatted="false">Målmand redder</string>
+    <string name="l10n_068" formatted="false">Team taktik</string>
+    <string name="l10n_069" formatted="false">Skub fremad og risiker et modangreb.</string>
+    <string name="l10n_070" formatted="false">Hold dig kompakt og begræns chancerne på begge sider.</string>
+    <string name="l10n_071" formatted="false">Balancer scoringschancer og forsvarsdækning.</string>
+    <string name="l10n_072" formatted="false">Sæt kampen på pause</string>
+    <string name="l10n_073" formatted="false">Start kamp</string>
+    <string name="l10n_074" formatted="false">Genoptag kampen</string>
+    <string name="l10n_075" formatted="false">Fortsæt med at spille</string>
+    <string name="l10n_076" formatted="false">Forlad</string>
+    <string name="l10n_077" formatted="false">Spil igen</string>
+    <string name="l10n_078" formatted="false">Tilbage til hjemmet</string>
+    <string name="l10n_079" formatted="false">Angribere</string>
+    <string name="l10n_080" formatted="false">KAMP SLUT</string>
+    <string name="l10n_081" formatted="false">Kan ikke nå tjenesten</string>
+    <string name="l10n_082" formatted="false">Tjek din forbindelse, og prøv igen. Tjenesten kan være midlertidigt offline.</string>
+    <string name="l10n_083" formatted="false">Prøv igen</string>
+    <string name="l10n_084" formatted="false">Emerald Park</string>
+    <string name="l10n_085" formatted="false">Rookie</string>
+    <string name="l10n_086" formatted="false">Rovers</string>
+    <string name="l10n_087" formatted="false">Azurbugten</string>
+    <string name="l10n_088" formatted="false">Dygtig</string>
+    <string name="l10n_089" formatted="false">Hajer</string>
+    <string name="l10n_090" formatted="false">Sunset Ridge</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Blaze</string>
+    <string name="l10n_093" formatted="false">Violet Peak</string>
+    <string name="l10n_094" formatted="false">Elite</string>
+    <string name="l10n_095" formatted="false">Kongelige</string>
+    <string name="l10n_096" formatted="false">Forsvar</string>
+    <string name="l10n_097" formatted="false">Balanceret</string>
+    <string name="l10n_098" formatted="false">Angreb</string>
+    <string name="l10n_099" formatted="false">Vælg en taktik for at komme i gang</string>
+    <string name="l10n_100" formatted="false">Halvtid</string>
+    <string name="l10n_101" formatted="false">Sejr</string>
+    <string name="l10n_102" formatted="false">nederlag</string>
+    <string name="l10n_103" formatted="false">Tegn</string>
+    <string name="l10n_104" formatted="false">Mål scoret!</string>
+    <string name="l10n_105" formatted="false">NIVEAU 987654321</string>
+    <string name="l10n_106" formatted="false">Ryd kamp- og strafferesultater for 987654321. Dine andre niveauer forbliver uændrede.</string>
+    <string name="l10n_107" formatted="false">Nulstil 987654321</string>
+    <string name="l10n_108" formatted="false">Nulstil 987654321\?</string>
+    <string name="l10n_109" formatted="false">Vil du forlade denne kamp\?</string>
+    <string name="l10n_110" formatted="false">Forlade denne runde\?</string>
+    <string name="l10n_111" formatted="false">Denne uafsluttede kamp tæller ikke med i din statistik.</string>
+    <string name="l10n_112" formatted="false">Denne uafsluttede runde tæller ikke med i din statistik.</string>
+    <string name="l10n_113" formatted="false">LIVE 987654321′</string>
+    <string name="l10n_114" formatted="false">PAUSEDE 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% scoret</string>
+    <string name="l10n_116" formatted="false">987654321 skub fremad</string>
+    <string name="l10n_117" formatted="false">987654321 vind et hjørne</string>
+    <string name="l10n_118" formatted="false">987654321 brække vingen ned</string>
+    <string name="l10n_119" formatted="false">987654321 tryk høj</string>
+    <string name="l10n_120" formatted="false">Mål for 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 skud gemt</string>
+    <string name="l10n_122" formatted="false">987654321 skyd bredt</string>
+    <string name="l10n_123" formatted="false">Downloader fil...</string>
+    <string name="l10n_124" formatted="false">Download startet: 987654321</string>
+    <string name="l10n_125" formatted="false">Download mislykkedes</string>
+    <string name="l10n_126" formatted="false">Filhåndtering ikke fundet</string>
+    <string name="l10n_127" formatted="false">Lagringstilladelse er nødvendig for at gemme denne fil</string>
+    <string name="l10n_128" formatted="false">Hjem</string>
+    <string name="l10n_129" formatted="false">Statistik</string>
+</resources>

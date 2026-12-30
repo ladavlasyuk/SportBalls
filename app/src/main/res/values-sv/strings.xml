@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sport Balls</string>
+    <string name="l10n_000" formatted="false">Inställningar</string>
+    <string name="l10n_001" formatted="false">Spellägen</string>
+    <string name="l10n_002" formatted="false">Kör en match</string>
+    <string name="l10n_003" formatted="false">Ta 5 straffar</string>
+    <string name="l10n_004" formatted="false">Nivåstatistik</string>
+    <string name="l10n_005" formatted="false">Visa alla</string>
+    <string name="l10n_006" formatted="false">Välj nivå</string>
+    <string name="l10n_007" formatted="false">Matcher</string>
+    <string name="l10n_008" formatted="false">Vinner</string>
+    <string name="l10n_009" formatted="false">Gjorda mål</string>
+    <string name="l10n_010" formatted="false">Straffsparkar</string>
+    <string name="l10n_011" formatted="false">Tillbaka</string>
+    <string name="l10n_012" formatted="false">Sekretesspolicy</string>
+    <string name="l10n_013" formatted="false">Sekretess</string>
+    <string name="l10n_014" formatted="false">Nivåer</string>
+    <string name="l10n_015" formatted="false">Vald</string>
+    <string name="l10n_016" formatted="false">Välj nivå</string>
+    <string name="l10n_017" formatted="false">Simulering av fotbollsmatcher</string>
+    <string name="l10n_018" formatted="false">Vinsthastighet</string>
+    <string name="l10n_019" formatted="false">Ritar</string>
+    <string name="l10n_020" formatted="false">Matchförluster</string>
+    <string name="l10n_021" formatted="false">Spelade matcher</string>
+    <string name="l10n_022" formatted="false">Gjorda mål</string>
+    <string name="l10n_023" formatted="false">Insläppta mål</string>
+    <string name="l10n_024" formatted="false">Matcher utan att släppa in mål</string>
+    <string name="l10n_025" formatted="false">Skott på mål</string>
+    <string name="l10n_026" formatted="false">Genomsnittlig innehav</string>
+    <string name="l10n_027" formatted="false">Gjorde poäng</string>
+    <string name="l10n_028" formatted="false">Räddad av målvakten</string>
+    <string name="l10n_029" formatted="false">Missade målet</string>
+    <string name="l10n_030" formatted="false">Spelade omgångar</string>
+    <string name="l10n_031" formatted="false">Straffsparkar tagna</string>
+    <string name="l10n_032" formatted="false">Bästa rundan</string>
+    <string name="l10n_033" formatted="false">Perfekta rundor</string>
+    <string name="l10n_034" formatted="false">Historia</string>
+    <string name="l10n_035" formatted="false">Alla</string>
+    <string name="l10n_036" formatted="false">Inga resultat ännu</string>
+    <string name="l10n_037" formatted="false">Avsluta ett spel för att se dina resultat här.</string>
+    <string name="l10n_038" formatted="false">Spela nu</string>
+    <string name="l10n_039" formatted="false">Motståndare</string>
+    <string name="l10n_040" formatted="false">Besittning</string>
+    <string name="l10n_041" formatted="false">Kollapsa</string>
+    <string name="l10n_042" formatted="false">Detaljer</string>
+    <string name="l10n_043" formatted="false">Matcha hastighet</string>
+    <string name="l10n_044" formatted="false">Haptisk feedback</string>
+    <string name="l10n_045" formatted="false">Känn varje skott och mål.</string>
+    <string name="l10n_046" formatted="false">Hur man spelar</string>
+    <string name="l10n_047" formatted="false">Hantera anfallarna i 90 minuter. Attackera för att skapa chanser till priset av att lämna luckor, eller försvara för att skydda din ledning. Ändra taktik när som helst.</string>
+    <string name="l10n_048" formatted="false">Tryck inuti målet eller dra för att sikta och släpp för att skjuta. Titta på målvakten och sikta på den öppna sidan. Du får fem skott per runda.</string>
+    <string name="l10n_049" formatted="false">Nivådata</string>
+    <string name="l10n_050" formatted="false">Alla resultat för denna nivå kommer att raderas permanent.</string>
+    <string name="l10n_051" formatted="false">Återställ</string>
+    <string name="l10n_052" formatted="false">Avbryt</string>
+    <string name="l10n_053" formatted="false">Sikta på fotbollsmålet</string>
+    <string name="l10n_054" formatted="false">Sparka bollen till vänster</string>
+    <string name="l10n_055" formatted="false">Sparka bollen till mitten</string>
+    <string name="l10n_056" formatted="false">Sparka bollen till höger</string>
+    <string name="l10n_057" formatted="false">Tryck på målet för att sparka bollen</string>
+    <string name="l10n_058" formatted="false">Eller dra för att sikta och släpp för att skjuta.</string>
+    <string name="l10n_059" formatted="false">Perfekt runda</string>
+    <string name="l10n_060" formatted="false">Omgången klar</string>
+    <string name="l10n_061" formatted="false">Konvertering</string>
+    <string name="l10n_062" formatted="false">Nivå bäst</string>
+    <string name="l10n_063" formatted="false">Skott karta</string>
+    <string name="l10n_064" formatted="false">Ändra hastighet</string>
+    <string name="l10n_065" formatted="false">Skott på mål</string>
+    <string name="l10n_066" formatted="false">Skott på mål</string>
+    <string name="l10n_067" formatted="false">Målvakten räddar</string>
+    <string name="l10n_068" formatted="false">Lagets taktik</string>
+    <string name="l10n_069" formatted="false">Tryck framåt och riskera en motattack.</string>
+    <string name="l10n_070" formatted="false">Håll dig kompakt och begränsa chanserna på båda sidor.</string>
+    <string name="l10n_071" formatted="false">Balansera målchanser och defensiv täckning.</string>
+    <string name="l10n_072" formatted="false">Pausa matchen</string>
+    <string name="l10n_073" formatted="false">Starta matchen</string>
+    <string name="l10n_074" formatted="false">Återuppta matchen</string>
+    <string name="l10n_075" formatted="false">Fortsätt spela</string>
+    <string name="l10n_076" formatted="false">Lämna</string>
+    <string name="l10n_077" formatted="false">Spela igen</string>
+    <string name="l10n_078" formatted="false">Tillbaka till hemmet</string>
+    <string name="l10n_079" formatted="false">Anfallare</string>
+    <string name="l10n_080" formatted="false">MATCH AVSLUTAD</string>
+    <string name="l10n_081" formatted="false">Det gick inte att nå tjänsten</string>
+    <string name="l10n_082" formatted="false">Kontrollera din anslutning och försök igen. Tjänsten kan vara tillfälligt offline.</string>
+    <string name="l10n_083" formatted="false">Försök igen</string>
+    <string name="l10n_084" formatted="false">Emerald Park</string>
+    <string name="l10n_085" formatted="false">Rookie</string>
+    <string name="l10n_086" formatted="false">Rovers</string>
+    <string name="l10n_087" formatted="false">Azure Bay</string>
+    <string name="l10n_088" formatted="false">Skicklig</string>
+    <string name="l10n_089" formatted="false">Hajar</string>
+    <string name="l10n_090" formatted="false">Sunset Ridge</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Blaze</string>
+    <string name="l10n_093" formatted="false">Violet Peak</string>
+    <string name="l10n_094" formatted="false">Elit</string>
+    <string name="l10n_095" formatted="false">Royals</string>
+    <string name="l10n_096" formatted="false">Försvara</string>
+    <string name="l10n_097" formatted="false">Balanserad</string>
+    <string name="l10n_098" formatted="false">Attack</string>
+    <string name="l10n_099" formatted="false">Välj en taktik för att komma igång</string>
+    <string name="l10n_100" formatted="false">Halvtid</string>
+    <string name="l10n_101" formatted="false">Seger</string>
+    <string name="l10n_102" formatted="false">nederlag</string>
+    <string name="l10n_103" formatted="false">Rita</string>
+    <string name="l10n_104" formatted="false">Gjorda mål!</string>
+    <string name="l10n_105" formatted="false">NIVÅ 987654321</string>
+    <string name="l10n_106" formatted="false">Rensa match- och straffresultat för 987654321. Dina andra nivåer kommer att förbli oförändrade.</string>
+    <string name="l10n_107" formatted="false">Återställ 987654321</string>
+    <string name="l10n_108" formatted="false">Återställa 987654321\?</string>
+    <string name="l10n_109" formatted="false">Lämna den här matchen\?</string>
+    <string name="l10n_110" formatted="false">Lämna den här omgången\?</string>
+    <string name="l10n_111" formatted="false">Denna oavslutade match räknas inte mot din statistik.</string>
+    <string name="l10n_112" formatted="false">Denna oavslutade omgång räknas inte mot din statistik.</string>
+    <string name="l10n_113" formatted="false">LIVE 987654321′</string>
+    <string name="l10n_114" formatted="false">PAUSAD 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% fick poäng</string>
+    <string name="l10n_116" formatted="false">987654321 tryck framåt</string>
+    <string name="l10n_117" formatted="false">987654321 vinn en hörna</string>
+    <string name="l10n_118" formatted="false">987654321 bryta ner vingen</string>
+    <string name="l10n_119" formatted="false">987654321 tryck hög</string>
+    <string name="l10n_120" formatted="false">Mål för 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 skott räddat</string>
+    <string name="l10n_122" formatted="false">987654321 skjut brett</string>
+    <string name="l10n_123" formatted="false">Laddar ned fil...</string>
+    <string name="l10n_124" formatted="false">Nedladdning påbörjad: 987654321</string>
+    <string name="l10n_125" formatted="false">Nedladdningen misslyckades</string>
+    <string name="l10n_126" formatted="false">Filhanteraren hittades inte</string>
+    <string name="l10n_127" formatted="false">Lagringsbehörighet krävs för att spara den här filen</string>
+    <string name="l10n_128" formatted="false">Hem</string>
+    <string name="l10n_129" formatted="false">Statistik</string>
+</resources>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sport Balls</string>
+    <string name="l10n_000" formatted="false">Setări</string>
+    <string name="l10n_001" formatted="false">Moduri de joc</string>
+    <string name="l10n_002" formatted="false">Rulați un meci</string>
+    <string name="l10n_003" formatted="false">Efectuați 5 lovituri de departajare</string>
+    <string name="l10n_004" formatted="false">Statistici de nivel</string>
+    <string name="l10n_005" formatted="false">Vezi toate</string>
+    <string name="l10n_006" formatted="false">Alegeți nivelul</string>
+    <string name="l10n_007" formatted="false">Chibrituri</string>
+    <string name="l10n_008" formatted="false">Câștigă</string>
+    <string name="l10n_009" formatted="false">Goluri marcate</string>
+    <string name="l10n_010" formatted="false">Lovituri de pedeapsă</string>
+    <string name="l10n_011" formatted="false">Înapoi</string>
+    <string name="l10n_012" formatted="false">Politica de confidențialitate</string>
+    <string name="l10n_013" formatted="false">Confidențialitate</string>
+    <string name="l10n_014" formatted="false">Niveluri</string>
+    <string name="l10n_015" formatted="false">Selectat</string>
+    <string name="l10n_016" formatted="false">Selectați nivelul</string>
+    <string name="l10n_017" formatted="false">Simulare de meci de fotbal</string>
+    <string name="l10n_018" formatted="false">Rata de câștig</string>
+    <string name="l10n_019" formatted="false">Remiză</string>
+    <string name="l10n_020" formatted="false">Înfrângeri în meci</string>
+    <string name="l10n_021" formatted="false">Meciuri jucate</string>
+    <string name="l10n_022" formatted="false">Goluri marcate</string>
+    <string name="l10n_023" formatted="false">Goluri primite</string>
+    <string name="l10n_024" formatted="false">Meciuri fără a primi gol</string>
+    <string name="l10n_025" formatted="false">Şuturi pe poartă</string>
+    <string name="l10n_026" formatted="false">Posesiune medie</string>
+    <string name="l10n_027" formatted="false">A marcat</string>
+    <string name="l10n_028" formatted="false">Salvat de portar</string>
+    <string name="l10n_029" formatted="false">A ratat golul</string>
+    <string name="l10n_030" formatted="false">Runde jucate</string>
+    <string name="l10n_031" formatted="false">Lovituri de pedeapsă executate</string>
+    <string name="l10n_032" formatted="false">Cea mai bună rundă</string>
+    <string name="l10n_033" formatted="false">Runde perfecte</string>
+    <string name="l10n_034" formatted="false">istorie</string>
+    <string name="l10n_035" formatted="false">Toate</string>
+    <string name="l10n_036" formatted="false">Niciun rezultat încă</string>
+    <string name="l10n_037" formatted="false">Termină un joc pentru a vedea rezultatele aici.</string>
+    <string name="l10n_038" formatted="false">Joacă acum</string>
+    <string name="l10n_039" formatted="false">Adversar</string>
+    <string name="l10n_040" formatted="false">Posesia</string>
+    <string name="l10n_041" formatted="false">Colaps</string>
+    <string name="l10n_042" formatted="false">Detalii</string>
+    <string name="l10n_043" formatted="false">Viteza meciului</string>
+    <string name="l10n_044" formatted="false">Feedback haptic</string>
+    <string name="l10n_045" formatted="false">Simțiți fiecare lovitură și gol.</string>
+    <string name="l10n_046" formatted="false">Cum să joci</string>
+    <string name="l10n_047" formatted="false">Gestionează Strikers timp de 90 de minute. Atacă pentru a crea șanse cu prețul de a lăsa goluri sau apără pentru a-ți proteja avantajul. Schimbați tactica în orice moment.</string>
+    <string name="l10n_048" formatted="false">Atingeți în interiorul obiectivului sau trageți pentru a ținti și eliberați pentru a trage. Urmărește portarul și țintește spre partea deschisă. Primești cinci lovituri pe rundă.</string>
+    <string name="l10n_049" formatted="false">Date de nivel</string>
+    <string name="l10n_050" formatted="false">Toate rezultatele pentru acest nivel vor fi șterse definitiv.</string>
+    <string name="l10n_051" formatted="false">Resetați</string>
+    <string name="l10n_052" formatted="false">Anulează</string>
+    <string name="l10n_053" formatted="false">Țintește poarta de fotbal</string>
+    <string name="l10n_054" formatted="false">Loviți mingea spre stânga</string>
+    <string name="l10n_055" formatted="false">Loviți mingea în centru</string>
+    <string name="l10n_056" formatted="false">Loviți mingea spre dreapta</string>
+    <string name="l10n_057" formatted="false">Atingeți poarta pentru a lovi mingea</string>
+    <string name="l10n_058" formatted="false">Sau trageți pentru a ținti și eliberați pentru a trage.</string>
+    <string name="l10n_059" formatted="false">rotund perfect</string>
+    <string name="l10n_060" formatted="false">Runda completă</string>
+    <string name="l10n_061" formatted="false">Conversie</string>
+    <string name="l10n_062" formatted="false">Nivelul cel mai bun</string>
+    <string name="l10n_063" formatted="false">Harta filmată</string>
+    <string name="l10n_064" formatted="false">Schimbați viteza</string>
+    <string name="l10n_065" formatted="false">Şuturi la poartă</string>
+    <string name="l10n_066" formatted="false">Şuturi pe poartă</string>
+    <string name="l10n_067" formatted="false">Portarul salvează</string>
+    <string name="l10n_068" formatted="false">Tactica echipei</string>
+    <string name="l10n_069" formatted="false">Împingeți înainte și riscați un contraatac.</string>
+    <string name="l10n_070" formatted="false">Rămâneți compact și limitați șansele de ambele părți.</string>
+    <string name="l10n_071" formatted="false">Echilibrați șansele de gol și acoperirea defensivă.</string>
+    <string name="l10n_072" formatted="false">Întrerupeți meciul</string>
+    <string name="l10n_073" formatted="false">Începe meciul</string>
+    <string name="l10n_074" formatted="false">Reluați meciul</string>
+    <string name="l10n_075" formatted="false">Continuați să jucați</string>
+    <string name="l10n_076" formatted="false">Pleacă</string>
+    <string name="l10n_077" formatted="false">Joacă din nou</string>
+    <string name="l10n_078" formatted="false">Înapoi acasă</string>
+    <string name="l10n_079" formatted="false">Atacanti</string>
+    <string name="l10n_080" formatted="false">MECIUL TERMINAT</string>
+    <string name="l10n_081" formatted="false">Nu se poate ajunge la serviciu</string>
+    <string name="l10n_082" formatted="false">Verificați conexiunea și încercați din nou. Serviciul poate fi temporar offline.</string>
+    <string name="l10n_083" formatted="false">Încercați din nou</string>
+    <string name="l10n_084" formatted="false">Parcul Smaraldului</string>
+    <string name="l10n_085" formatted="false">Începător</string>
+    <string name="l10n_086" formatted="false">Roverele</string>
+    <string name="l10n_087" formatted="false">Azure Bay</string>
+    <string name="l10n_088" formatted="false">priceput</string>
+    <string name="l10n_089" formatted="false">rechini</string>
+    <string name="l10n_090" formatted="false">Sunset Ridge</string>
+    <string name="l10n_091" formatted="false">Pro</string>
+    <string name="l10n_092" formatted="false">Blaze</string>
+    <string name="l10n_093" formatted="false">Vârful Violet</string>
+    <string name="l10n_094" formatted="false">Elita</string>
+    <string name="l10n_095" formatted="false">Royals</string>
+    <string name="l10n_096" formatted="false">Apără-te</string>
+    <string name="l10n_097" formatted="false">Echilibrat</string>
+    <string name="l10n_098" formatted="false">Atacul</string>
+    <string name="l10n_099" formatted="false">Alegeți o tactică pentru a începe</string>
+    <string name="l10n_100" formatted="false">La jumătatea timpului</string>
+    <string name="l10n_101" formatted="false">Victorie</string>
+    <string name="l10n_102" formatted="false">Înfrângere</string>
+    <string name="l10n_103" formatted="false">Desenați</string>
+    <string name="l10n_104" formatted="false">Gol marcat!</string>
+    <string name="l10n_105" formatted="false">NIVEL 987654321</string>
+    <string name="l10n_106" formatted="false">Ștergeți rezultatele meciului și ale penalităților pentru 987654321. Celelalte niveluri vor rămâne neschimbate.</string>
+    <string name="l10n_107" formatted="false">Resetează 987654321</string>
+    <string name="l10n_108" formatted="false">Resetați 987654321\?</string>
+    <string name="l10n_109" formatted="false">Părăsi acest meci\?</string>
+    <string name="l10n_110" formatted="false">Lasă această rundă\?</string>
+    <string name="l10n_111" formatted="false">Acest meci neterminat nu va lua în considerare statisticile tale.</string>
+    <string name="l10n_112" formatted="false">Această rundă neterminată nu va lua în calcul statisticile tale.</string>
+    <string name="l10n_113" formatted="false">LIVE 987654321′</string>
+    <string name="l10n_114" formatted="false">PAUZĂ 987654321′</string>
+    <string name="l10n_115" formatted="false">987654321% au marcat</string>
+    <string name="l10n_116" formatted="false">987654321 împinge înainte</string>
+    <string name="l10n_117" formatted="false">987654321 câștigă un corner</string>
+    <string name="l10n_118" formatted="false">987654321 sparge aripa</string>
+    <string name="l10n_119" formatted="false">987654321 apăsați sus</string>
+    <string name="l10n_120" formatted="false">Obiectiv pentru 987654321!</string>
+    <string name="l10n_121" formatted="false">987654321 lovitura salvata</string>
+    <string name="l10n_122" formatted="false">987654321 trage larg</string>
+    <string name="l10n_123" formatted="false">Se descarcă fișierul...</string>
+    <string name="l10n_124" formatted="false">Descărcarea a început: 987654321</string>
+    <string name="l10n_125" formatted="false">Descărcarea a eșuat</string>
+    <string name="l10n_126" formatted="false">Managerul de fișiere nu a fost găsit</string>
+    <string name="l10n_127" formatted="false">Este nevoie de permisiunea de stocare pentru a salva acest fișier</string>
+    <string name="l10n_128" formatted="false">Acasă</string>
+    <string name="l10n_129" formatted="false">Statistici</string>
+</resources>
