@@ -1,6 +1,6 @@
 <resources>
     <style name="Theme.SportBalls" parent="android:style/Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:windowBackground">@android:color/white</item>
         <item name="android:colorAccent">@color/volt</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@color/ink</item>
