@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.SportBalls" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@android:color/white</item>
+    </style>
+</resources>
